@@ -19,11 +19,11 @@ on the 9070 XT than on the 7800 XT.
 
 ## Reports
 
-- GROMACS issue (crash): _link_
-- GROMACS merge request (fixed-point PME spread): _link_
-- ROCm/TheRock (crash): _link_
-- ROCm/TheRock (findings A and B): _link_
-- ROCm/TheRock #9483 (float atomics) and #9297 (queues)
+- GROMACS issue (crash): https://gitlab.com/gromacs/gromacs/-/issues/5853
+- ROCm/TheRock (crash): https://github.com/ROCm/TheRock/issues/10537
+- ROCm/TheRock (findings A and B): https://github.com/ROCm/TheRock/issues/10538
+- ROCm/TheRock follow-ups: https://github.com/ROCm/TheRock/issues/9483 (float atomics), https://github.com/ROCm/TheRock/issues/9297 (queues)
+- GROMACS merge request (fixed-point PME spread): coming soon
 - GROMACS forum thread: https://gromacs.bioexcel.eu/t/problems-installing-gromacs-2025-2-on-amd-9070xt-gpu-with-hip/12165
 
 ## Setup
