@@ -23,6 +23,8 @@ on the 9070 XT than on the 7800 XT.
 - ROCm/TheRock (crash): https://github.com/ROCm/TheRock/issues/10537
 - ROCm/TheRock (findings A and B): https://github.com/ROCm/TheRock/issues/10538
 - ROCm/TheRock follow-ups: https://github.com/ROCm/TheRock/issues/9483 (float atomics), https://github.com/ROCm/TheRock/issues/9297 (queues)
+- HIP runtime, default GPU_MAX_HW_QUEUES on gfx12: https://github.com/ROCm/rocm-systems/issues/17696
+- drm/amd (MEC pipe layout, one-off MES hang): https://gitlab.freedesktop.org/drm/amd/-/issues/6267
 - GROMACS merge request (fixed-point PME spread): coming soon
 - GROMACS forum thread: https://gromacs.bioexcel.eu/t/problems-installing-gromacs-2025-2-on-amd-9070xt-gpu-with-hip/12165
 
