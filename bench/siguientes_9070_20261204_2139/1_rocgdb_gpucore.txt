@@ -1,0 +1,20 @@
+
+warning: core file may not match specified executable file.
+
+warning: Selected architecture i386:x86-64 is not compatible with reported target architecture i386
+
+warning: Architecture rejected target-supplied description
+
+warning: Couldn't find general-purpose registers in core file.
+
+warning: Couldn't find general-purpose registers in core file.
+#0  <unavailable> in ?? ()
+  Id State Target Id                 Architecture Device Name           Cores Threads Location 
+  1  A     AMDGPU Agent (GPUID 5917) gfx1201      AMD Radeon RX 9070 XT 128   2048    0000:09:00.0 
+  Id   Target Id         Frame 
+* 1    process 1         <unavailable> in ?? ()
+#0  <unavailable> in ?? ()
+Backtrace stopped: not enough registers or memory available to unwind further
+pc             <unavailable>
+value is not available
+No dispatches are currently active.

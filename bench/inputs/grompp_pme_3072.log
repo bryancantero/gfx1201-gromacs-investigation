@@ -1,0 +1,60 @@
+          :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/inputs/water-cut1.0_GMX50_bare/3072
+Command line:
+  gmx grompp -f pme.mdp -c conf.gro -p topol.top -o '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_3072.tpr' -po mdout_pme.mdp -maxwarn 2
+
+Ignoring obsolete mdp entry 'title'
+Ignoring obsolete mdp entry 'cpp'
+Ignoring obsolete mdp entry 'ns_type'
+Replacing old mdp entry 'nstxtcout' by 'nstxout-compressed'
+Generating 1-4 interactions: fudge = 0.5
+
+NOTE 1 [file unknown]:
+  You are using constraints on all bonds, whereas the forcefield has been
+  parametrized only with constraints involving hydrogen atoms. We suggest
+  using constraints = h-bonds instead, this will also improve performance.
+
+Number of degrees of freedom in T-Coupling group System is 6143997.00
+
+There was 1 NOTE
+
+GROMACS reminds you: "A method is more important than a discovery, since the right method will lead to new and even more important discoveries." (Lev Landau)
+
+Setting the LD random seed to -4196551
+
+Generated 330891 of the 330891 non-bonded parameter combinations
+
+Generated 330891 of the 330891 1-4 parameter combinations
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+turning all bonds into constraints...
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+Taking velocities from 'conf.gro'
+Analysing residue names:
+There are: 1024000      Water residues
+
+The largest distance between excluded atoms is 0.165 nm between atom 2677112 and 2677113
+
+Determining Verlet buffer for a tolerance of 0.005 kJ/mol/ps at 300 K
+
+Calculated rlist for 1x1 atom pair-list as 1.036 nm, buffer size 0.036 nm
+
+Set rlist, assuming 4x4 atom pair-list, to 1.000 nm, buffer size 0.000 nm
+
+Note that mdrun will redetermine rlist based on the actual pair-list setup
+Calculating fourier grid dimensions for X Y Z
+Using a fourier grid of 400x200x200, spacing 0.125 0.125 0.125
+
+Estimate for the relative computational load of the PME mesh part: 0.27
+
+This run will generate roughly 234 Mb of data

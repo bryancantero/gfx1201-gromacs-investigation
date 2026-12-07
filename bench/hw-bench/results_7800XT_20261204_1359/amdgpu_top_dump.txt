@@ -1,0 +1,173 @@
+amdgpu_top v0.11.5
+
+--------
+#0 DevicePath {
+    render: "/dev/dri/renderD128",
+    card: "/dev/dri/card1",
+    accel: "",
+    pci: "0000:09:00.0",
+    sysfs_path: "/sys/bus/pci/devices/0000:09:00.0",
+    device_id: Some(
+        0x747E,
+    ),
+    revision_id: Some(
+        0xC8,
+    ),
+    device_name: "AMD Radeon RX 7800 XT",
+    device_type: AMDGPU,
+}
+drm version: 3.64.0
+
+Device Name              : [AMD Radeon RX 7800 XT]
+PCI (domain:bus:dev.func): 0000:09:00.0
+DeviceID.RevID           : 0x747E.0xC8
+gfx_target_version       : gfx1101
+
+GPU Type  : dGPU
+Family    : GC 11.0.0
+ASIC Name : GFX1101/Navi32
+Chip Class: GFX11
+
+Shader Engine (SE)         :   3
+Shader Array (SA/SH) per SE:   2
+CU per SA                  :  10
+Total Compute Unit         :  60
+RenderBackendPlus (RB+)    :  12 (96 ROPs)
+Peak Pixel Fill-Rate       : 203 GP/s
+
+GPU Clock: 500-2124 MHz
+Peak FP32: 32624 GFLOPS
+
+VRAM Type     : GDDR6
+VRAM Bit Width: 256-bit
+VRAM Vendor   : samsung
+Memory Clock  : 96-1218 MHz
+Peak Memory BW: 623 GB/s
+ResizableBAR  : Enabled
+
+VRAM              : usage   620 MiB, total 16368 MiB (usable 16176 MiB)
+CPU-Visible VRAM  : usage   620 MiB, total 16368 MiB (usable 16176 MiB)
+GTT               : usage    45 MiB, total 15491 MiB (usable 15476 MiB)
+
+Edge Temp.      :  54 C (Current), 100 C (Critical), 105 C (Emergency)
+Junction Temp.  :  59 C (Current), 110 C (Critical), 115 C (Emergency)
+Memory Temp.    :  56 C (Current), 108 C (Critical), 113 C (Emergency)
+
+Power (Average)     :  10 W
+Power Cap.          : 212 W (190-280 W)
+Power Cap. (Default): 212 W
+Fan RPM (Max)       : 3300 RPM
+Fan RPM (Current)   : 614 RPM
+PCIe Link Speed (DPM, Min-Max): Gen1x1  - Gen4x16
+PCIe Link Speed (GPU, Max)    : Gen4x16
+PCIe Link Speed (System, Max) : Gen4x16
+
+  FCLK (DPM): 1000MHz ( 601-2301MHz)
+SOCCLK (DPM):  600MHz ( 300-1500MHz)
+
+Supported Power Profiles: ["BOOTUP_DEFAULT", "3D_FULL_SCREEN", "POWER_SAVING", "VIDEO", "VR", "COMPUTE", "CUSTOM", "WINDOW_3D"]
+
+L1 Cache (per CU)    :   32 KiB
+GL1 Cache (per SA/SH):  256 KiB
+L2 Cache             : 4096 KiB (16 Banks)
+L3 Cache             :   64 MiB
+
+Hardware IP info:
+    GFX      count: 1, ver: 11.0, queues: 1
+    COMPUTE  count: 1, ver: 11.0, queues: 4
+    DMA      count: 2, ver:  6.0, queues: 2
+    VCN_DEC  count: 2, ver:  4.0, queues: 0
+    VCN_ENC  count: 2, ver:  4.0, queues: 1
+    VCN_JPEG count: 1, ver:  4.0, queues: 1
+
+IP Discovery table:
+    die_id:  0
+        MP1        num: 1, ver:  13.0.10
+        THM        num: 5, ver:  13.0.0
+        SMUIO      num: 1, ver:  13.0.6
+        FUSE       num: 5, ver:  13.0.0
+        CLKA       num: 5, ver:  13.0.0
+        PWR        num: 1, ver:   9.0.0
+        GC         num: 1, ver:  11.0.3
+        UVD        num: 2, ver:   4.0.0
+        MMHUB      num: 1, ver:   3.0.0
+        ATHUB      num: 1, ver:   3.0.0
+        DBGU_NBIO  num: 1, ver:   3.0.0
+        DFX        num: 1, ver:   5.0.0
+        OSSSYS     num: 1, ver:   6.0.0
+        HDP        num: 1, ver:   6.0.0
+        SDMA0      num: 1, ver:   6.0.3
+        SDMA1      num: 1, ver:   6.0.3
+        DF         num: 5, ver:   4.3.0
+        DFX_DAP    num: 1, ver:   2.0.0
+        PCIE       num: 1, ver:   7.4.0
+        PCS        num: 1, ver:   4.1.0
+        LSDMA      num: 1, ver:   6.0.3
+        NBIF       num: 1, ver:   4.3.0
+        SYSTEMHUB  num: 1, ver:   2.3.0
+        UMC        num: 4, ver:   8.10.0
+        USB        num: 1, ver:   4.12.0
+        MP0        num: 1, ver:  13.0.10
+        DMU        num: 1, ver:   3.2.0
+        DIO        num: 1, ver: 127.127.63
+        DAZ        num: 1, ver: 127.127.63
+        Unknown(282) num: 1, ver:  13.0.3
+        Unknown(286) num: 1, ver:   4.0.0
+
+Firmware info:
+    GFX_ME   feature:  29, ver:      0x9A6
+    GFX_PFP  feature:  29, ver:      0xA50
+    GFX_RLC  feature:   1, ver:       0x64
+    GFX_MEC  feature:  29, ver:      0xA78
+    SMC      feature:   0, ver:   0x505600
+    SDMA     feature:  60, ver:       0x1D
+    SOS      feature: 3282711, ver:   0x321717
+    ASD      feature: 553648393, ver: 0x21000109
+    VCN      feature:   0, ver:  0x9118010
+    DMCUB    feature:   0, ver:  0x7002F00
+    TOC      feature:  16, ver:       0x10
+    GFX_RLCP feature:   1, ver:       0x17
+    GFX_RLCV feature:   1, ver:       0x32
+    MES_KIQ  feature:   6, ver:      0x108
+    MES      feature:   1, ver:       0x86
+    IMU      feature:   0, ver:  0xB204700
+
+Video caps (WIDTHxHEIGHT):
+    MPEG2     :          N/A (Decode),          N/A (Encode)
+    MPEG4     :          N/A (Decode),          N/A (Encode)
+    VC1       :          N/A (Decode),          N/A (Encode)
+    MPEG4_AVC :    4096x4096 (Decode),    4096x4096 (Encode)
+    HEVC      :    8192x4352 (Decode),    8192x4352 (Encode)
+    JPEG      :  16384x16384 (Decode),          N/A (Encode)
+    VP9       :    8192x4352 (Decode),          N/A (Encode)
+    AV1       :    8192x4352 (Decode),    8192x4352 (Encode)
+
+VBIOS info:
+    name   : [XFX XFX_D71202_NAVI32_XTX_16GB_PS_APM6799]
+    pn     : [113-EXT104128-100]
+    ver_str: [022.002.001.027.000001]
+    date   : [2024/09/02 05:48]
+
+pp_feature_mask: [
+    PP_SCLK_DPM_MASK,
+    PP_MCLK_DPM_MASK,
+    PP_PCIE_DPM_MASK,
+    PP_SCLK_DEEP_SLEEP_MASK,
+    PP_POWER_CONTAINMENT_MASK,
+    PP_UVD_HANDSHAKE_MASK,
+    PP_SMC_VOLTAGE_CONTROL_MASK,
+    PP_VBI_TIME_SUPPORT_MASK,
+    PP_ULV_MASK,
+    PP_ENABLE_GFX_CG_THRU_SMU,
+    PP_CLOCK_STRETCH_MASK,
+    PP_OD_FUZZY_FAN_CONTROL_MASK,
+    PP_SOCCLK_DPM_MASK,
+    PP_DCEFCLK_DPM_MASK,
+    PP_OVERDRIVE_MASK,
+    PP_GFXOFF_MASK,
+    PP_ACG_MASK,
+    PP_STUTTER_MODE,
+    PP_AVFS_MASK,
+]
+
+GPU Metrics Version: v1.3

@@ -1,0 +1,10 @@
+amdgpu_top v0.11.5
+
+
+--------
+#0
+AMD Radeon RX 9070 XT (0000:09:00.0, 0x7550:0xC0)
+    SMU (MP1) version: 14.0.3
+    from sysfs: N/A
+    from VBIOS: N/A
+

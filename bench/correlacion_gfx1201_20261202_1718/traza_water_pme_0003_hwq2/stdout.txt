@@ -1,0 +1,46 @@
+W1202 17:18:10.659709   61564 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.004047 sec
+W1202 17:18:10.661075   61564 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log' ::     0.000000 sec
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-fixed
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0003_hwq2
+Command line:
+  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0003.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log
+
+W1202 17:18:10.662576   61564 tool.cpp:3776] HIP (runtime) version 7.17.0 initialized (instance=0)
+W1202 17:18:10.671124   61564 tool.cpp:3776] HSA version 1.21.0 initialized (instance=0)
+W1202 17:18:10.687415   61564 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 103430272587488; priority and CU mask from the descriptor are not preserved
+Reading file /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: 3000 steps, 6 ps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+W1202 17:18:10.715357   61564 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 103430272587488; priority and CU mask from the descriptor are not preserved
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Water'
+3000 steps,      6.0 ps.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:        9.050        1.135      797.7
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:      457.086        0.053        0.378            7.936 
+
+GROMACS reminds you: "Here's something fun to do: Next time you approach a conversation say 'I want to talk to someone technical... Oh! There's a woman!' and walk straight over to her." (Patty Lopez)
+
+W1202 17:18:12.056627   61564 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log' ::     1.395552 sec
+E1202 17:18:12.069278   61564 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0003_hwq2/trace/run_kernel_trace.csv
+E1202 17:18:12.241616   61564 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0003_hwq2/trace/run_hip_api_trace.csv
+E1202 17:18:12.533220   61564 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0003_hwq2/trace/run_memory_copy_trace.csv
+E1202 17:18:12.548095   61564 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0003_hwq2/trace/run_agent_info.csv
+W1202 17:18:12.552692   61564 simple_timer.cpp:55] [rocprofv3] output generation ::     0.490622 sec
+W1202 17:18:12.553043   61564 simple_timer.cpp:55] [rocprofv3] tool finalization ::     0.491129 sec
+W1202 17:18:12.553362   61572 tool.cpp:4682] [PPID=61562][PID=61564][TID=61572][signal_finalization_worker] rocprofv3 finalizing after signal 0...

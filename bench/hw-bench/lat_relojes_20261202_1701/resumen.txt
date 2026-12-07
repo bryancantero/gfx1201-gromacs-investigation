@@ -1,0 +1,6 @@
+auto          L2    77.6 ns | IC   270.4 ns | VRAM   947.7 ns | sclk 3376 mclk 96 fclk 679 MHz
+solo_mclk     L2    83.4 ns | IC   143.6 ns | VRAM   249.1 ns | sclk 3371 mclk 1258 fclk 2016 MHz
+solo_fclk     L2    83.3 ns | IC   130.7 ns | VRAM   759.8 ns | sclk 3382 mclk 96 fclk 2400 MHz
+mclk_fclk     L2    77.0 ns | IC   134.2 ns | VRAM   239.5 ns | sclk 3378 mclk 1258 fclk 2400 MHz
+compute       L2    83.4 ns | IC   141.8 ns | VRAM   624.0 ns | sclk 3373 mclk 96 fclk 1998 MHz
+profile_peak  L2   111.5 ns | IC   158.6 ns | VRAM   265.1 ns | sclk 2496 mclk 1258 fclk 2400 MHz

@@ -1,0 +1,28 @@
+          :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Downloads/gromacs-4947-cas-pme/build
+Command line:
+  gmx grompp -f /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/md.mdp -c /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro -p /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/topol.top -o /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/e.tpr -po /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/mdout.mdp -maxwarn 2
+
+
+ERROR 1 [file /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/md.mdp, line 28]:
+  Parameter "nstcalcenergy" doubly defined
+
+
+Ignoring obsolete mdp entry 'title'
+Ignoring obsolete mdp entry 'cpp'
+Ignoring obsolete mdp entry 'ns_type'
+Replacing old mdp entry 'nstxtcout' by 'nstxout-compressed'
+
+-------------------------------------------------------
+Program:     gmx grompp, version 2026.4-2026_HIP_ENABLEMENT-dev
+Source file: src/gromacs/fileio/readinp.cpp (line 261)
+
+Fatal error:
+There was 1 error in input file(s)
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------

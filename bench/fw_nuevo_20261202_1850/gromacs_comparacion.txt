@@ -1,0 +1,7 @@
+sistema          HWQ      fixed(fw viejo)  fixed-fw97
+water_pme_0003   default           365.86      305.02
+water_pme_0003   2                 612.76      660.67
+water_pme_0048   default           363.70      323.82
+water_pme_0048   2                 543.72      528.07
+water_pme_0384   default            79.44       76.70
+water_pme_0384   2                  90.43       87.74

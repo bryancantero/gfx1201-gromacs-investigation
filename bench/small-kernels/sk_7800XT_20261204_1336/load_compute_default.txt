@@ -1,0 +1,22 @@
+GPU AMD Radeon RX 7800 XT (gfx1101) | multiProcessorCount=30 | wall clock 100.0 MHz | HWQ=default | modo load | tag compute_default
+bloques    kernels       GFLOPS
+      1      10968        299.3
+LOAD,compute_default,1,1796410314.184,1796410317.186,299.3
+      4      10728       1171.0
+LOAD,compute_default,4,1796410317.886,1796410320.888,1171.0
+     16      10472       4574.9
+LOAD,compute_default,16,1796410321.588,1796410324.588,4574.9
+     32       8936       7808.0
+LOAD,compute_default,32,1796410325.288,1796410328.289,7808.0
+     64       7648      13355.8
+LOAD,compute_default,64,1796410328.989,1796410331.991,13355.8
+    128       5416      18916.4
+LOAD,compute_default,128,1796410332.691,1796410335.693,18916.4
+    256       2744      19155.9
+LOAD,compute_default,256,1796410336.393,1796410339.397,19155.9
+    512       1568      21814.6
+LOAD,compute_default,512,1796410340.097,1796410343.112,21814.6
+   1024        816      22805.7
+LOAD,compute_default,1024,1796410343.812,1796410346.814,22805.7
+   4096        216      23542.1
+LOAD,compute_default,4096,1796410347.514,1796410350.592,23542.1

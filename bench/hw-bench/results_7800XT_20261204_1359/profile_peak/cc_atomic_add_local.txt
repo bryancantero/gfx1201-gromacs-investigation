@@ -1,0 +1,15 @@
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local atomic add
+Using 1 threads with local size 1
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1101
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+GOPS: inf, elapsed time: 0
+GOPS: 0.400000, elapsed time: 14
+GOPS: 0.378967, elapsed time: 2111
+Local atomic INT32 adds: 0.378967 GOPS

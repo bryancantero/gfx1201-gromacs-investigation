@@ -1,0 +1,9 @@
+
+Resumen (mediana de 3, us):
+     HWQ  A 1 stream  B ida/vuelta  C 4 streams  D eventos
+ default        2.82         16.72         0.95      11.23
+       1        2.82         16.70         2.62      11.14
+       2        2.82         17.04         1.34      11.18
+       4        2.82         16.70         0.94      11.18
+       8        2.82         16.71         0.94      11.21
+Guardado en results_gfx1101_20261204_1431.csv

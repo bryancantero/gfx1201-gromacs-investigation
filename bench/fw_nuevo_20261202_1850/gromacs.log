@@ -1,0 +1,32 @@
+[1;36m[19:07:32][0m GPU: AMD Radeon RX 9070 XT (gfx1201) | build: fixed-fw97 | perfil: standard
+[1;36m[19:07:32][0m Sistemas: 3 | modos: all_gpu | HWQ: default 2 | hilos: 8 | rep: 2
+[1;36m[19:07:32][0m Corridas pendientes: 12  |  tiempo estimado: 0 h 12 min
+[1;36m[19:07:32][0m Metadatos guardados en /home/bryan/Documents/gromacs-bench/results/meta_9070XT_fixed-fw97.txt
+[1;36m[19:07:32][0m Calentamiento (20 s, no se guarda)
+[1;36m[19:07:53][0m Corridas reales a ejecutar: 12
+[1;36m[19:07:53][0m [1/12]
+   water_pme_0003   all_gpu    hwq=default nt=8  r1 -> 385.468 ns/día
+[1;36m[19:08:43][0m [2/12] | ETA 0 h 9 min
+   water_pme_0003   all_gpu    hwq=2       nt=8  r1 -> 660.668 ns/día
+[1;36m[19:09:33][0m [3/12] | ETA 0 h 8 min
+   water_pme_0048   all_gpu    hwq=default nt=8  r1 -> 320.935 ns/día
+[1;36m[19:10:23][0m [4/12] | ETA 0 h 7 min
+   water_pme_0048   all_gpu    hwq=2       nt=8  r1 -> 528.136 ns/día
+[1;36m[19:11:13][0m [5/12] | ETA 0 h 6 min
+   water_pme_0384   all_gpu    hwq=default nt=8  r1 -> 76.803 ns/día
+[1;36m[19:12:05][0m [6/12] | ETA 0 h 5 min
+   water_pme_0384   all_gpu    hwq=2       nt=8  r1 -> 87.728 ns/día
+[1;36m[19:12:56][0m [7/12] | ETA 0 h 5 min
+   water_pme_0003   all_gpu    hwq=default nt=8  r2 -> 224.564 ns/día
+[1;36m[19:13:46][0m [8/12] | ETA 0 h 4 min
+   water_pme_0003   all_gpu    hwq=2       nt=8  r2 -> 660.665 ns/día
+[1;36m[19:14:36][0m [9/12] | ETA 0 h 3 min
+   water_pme_0048   all_gpu    hwq=default nt=8  r2 -> 326.699 ns/día
+[1;36m[19:15:27][0m [10/12] | ETA 0 h 2 min
+   water_pme_0048   all_gpu    hwq=2       nt=8  r2 -> 528.006 ns/día
+[1;36m[19:16:17][0m [11/12] | ETA 0 h 1 min
+   water_pme_0384   all_gpu    hwq=default nt=8  r2 -> 76.598 ns/día
+[1;36m[19:17:08][0m [12/12] | ETA 0 h 0 min
+   water_pme_0384   all_gpu    hwq=2       nt=8  r2 -> 87.755 ns/día
+[1;36m[19:18:00][0m Matriz terminada. Resultados en /home/bryan/Documents/gromacs-bench/results/gromacs_runs.csv
+OK: 1368 configuraciones -> /home/bryan/Documents/gromacs-bench/results/summary_gromacs.md y summary_gromacs.csv

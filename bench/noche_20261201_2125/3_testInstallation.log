@@ -1,0 +1,14 @@
+
+OpenMM Version: 8.7
+Git Revision: Unknown
+
+There are 2 Platforms available:
+
+1 Reference - Successfully computed forces
+2 CPU - Successfully computed forces
+
+Median difference in forces between platforms:
+
+Reference vs. CPU: 6.29914e-06
+
+All differences are within tolerance.

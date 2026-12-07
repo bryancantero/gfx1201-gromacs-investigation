@@ -1,0 +1,52 @@
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing instruction rate
+Selecting local size = 256, threads = 32768
+Using 32768 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1101
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+INT32 G Adds/sec: 16294.887695
+INT32 add latency: 2.108700 ns
+INT32 add latency (scalar): 1.151972 ns
+INT32 mul latency: 3.193678 ns
+INT32 mul latency (scalar): 1.471139 ns
+INT32 G Multiplies/sec: 2147.488770
+FP32 G Adds/sec: 13698.817383
+FP32 add latency: 2.108644 ns
+FP32 add latency (scalar): 1.960312 ns
+FP32 FMA latency: 2.131746 ns
+FP32 FMA latency (scalar): 2.130938 ns
+FP32 mul latency: 2.107500 ns
+FP32 mul latency (scalar): 2.108554 ns
+FP32 G FMA/sec: 7938.345215 : 15876.690430 GFLOPs
+FP32 G fma()/sec: 8033.833984 : 16067.667969 GFLOPs
+FP32 G mad()/sec: 8419.591797 : 16839.183594 GFLOPs
+FP32 G native_recip/sec: 1394.494019
+FP32 G native_rsqrt/sec: 1210.128052
+Mixed INT32 and FP32 G Adds/sec: 15027.015625
+Mixed INT32 Multiplies and FP32 G Adds/sec: 3754.666504
+INT64 G Adds/sec: 2331.827148
+INT64 G Multiplies/sec: 603.323303
+INT16 G Adds/sec: 25145.707031
+INT16 G Multiplies/sec: 22800.087891 
+INT8 G Adds/sec: 2221.559326
+INT8 G Multiplies/sec: 2291.218018
+FP64 G Adds/sec: 278.876404
+FP64 G FMAs/sec: 278.876404 : 557.752808 FP64 GFLOPs
+FP64 G mad()/sec: 278.876404 : 557.752808 FP64 GFLOPs
+FP16 G Adds/sec: 15548.281250
+FP16 G FMAs/sec: 14988.221680 : 29976.443359 FP16 GFLOPs
+===== INT32 add latency =====
+===== INT32 add latency (scalar) =====
+===== INT32 mul latency =====
+===== INT32 mul latency (scalar) =====
+===== FP32 add latency =====
+===== FP32 add latency (scalar) =====
+===== FP32 fma latency =====
+===== FP32 fma latency (scalar) =====
+===== FP32 mul latency =====

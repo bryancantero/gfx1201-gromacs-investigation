@@ -1,0 +1,54 @@
+          :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Downloads
+Command line:
+  gmx grompp -f /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/tprs/md_10.mdp -c /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro -p /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/topol.top -o /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/tprs/e_10.tpr -po /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/tprs/mdout_10.mdp -maxwarn 2
+
+Ignoring obsolete mdp entry 'title'
+Ignoring obsolete mdp entry 'cpp'
+Ignoring obsolete mdp entry 'ns_type'
+Replacing old mdp entry 'nstxtcout' by 'nstxout-compressed'
+Generating 1-4 interactions: fudge = 0.5
+
+NOTE 1 [file unknown]:
+  You are using constraints on all bonds, whereas the forcefield has been
+  parametrized only with constraints involving hydrogen atoms. We suggest
+  using constraints = h-bonds instead, this will also improve performance.
+
+Number of degrees of freedom in T-Coupling group System is 5997.00
+
+There was 1 NOTE
+
+GROMACS reminds you: "You fight, work, sweat, nearly kill yourself, sometimes you do kill yourself, trying to accomplish something - and you can't." (Joseph Conrad)
+
+Setting the LD random seed to -19923010
+
+Generated 330891 of the 330891 non-bonded parameter combinations
+
+Generated 330891 of the 330891 1-4 parameter combinations
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+turning all bonds into constraints...
+
+Taking velocities from '/home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro'
+Analysing residue names:
+There are:  1000      Water residues
+
+The largest distance between excluded atoms is 0.164 nm between atom 1595 and 1596
+
+Determining Verlet buffer for a tolerance of 0.005 kJ/mol/ps at 300 K
+
+Calculated rlist for 1x1 atom pair-list as 1.036 nm, buffer size 0.036 nm
+
+Set rlist, assuming 4x4 atom pair-list, to 1.000 nm, buffer size 0.000 nm
+
+Note that mdrun will redetermine rlist based on the actual pair-list setup
+Calculating fourier grid dimensions for X Y Z
+Using a fourier grid of 25x25x25, spacing 0.125 0.125 0.125
+
+Estimate for the relative computational load of the PME mesh part: 0.24
+
+This run will generate roughly 4 Mb of data

@@ -1,0 +1,46 @@
+W1204 15:03:25.190724  132655 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.004013 sec
+W1204 15:03:25.192057  132655 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0048.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log' ::     0.000000 sec
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-fixed
+Working dir:  /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0048_hwq2
+Command line:
+  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0048.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log
+
+W1204 15:03:25.193664  132655 tool.cpp:3776] HIP (runtime) version 7.17.0 initialized (instance=0)
+W1204 15:03:25.201707  132655 tool.cpp:3776] HSA version 1.21.0 initialized (instance=0)
+W1204 15:03:25.210917  132655 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 100802825354128; priority and CU mask from the descriptor are not preserved
+Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0048.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: 3000 steps, 6 ps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+W1204 15:03:25.240692  132655 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 100802825354128; priority and CU mask from the descriptor are not preserved
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Water'
+3000 steps,      6.0 ps.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:       10.933        1.371      797.7
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:      378.346        0.063        0.457          105.096 
+
+GROMACS reminds you: "You see it through a charmed medium: you can not discern that the gilding is slime and the silk draperies cobwebs; that the marble is sordid slate, and the polished woods mere refuse chips and scale bark." (Mr. Rochester in Jane Eyre by Charlotte Bronte)
+
+W1204 15:03:27.144884  132655 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0048.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log' ::     1.952827 sec
+E1204 15:03:27.155396  132655 output_stream.cpp:110] Opened result file: /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0048_hwq2/trace/run_kernel_trace.csv
+E1204 15:03:27.331066  132655 output_stream.cpp:110] Opened result file: /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0048_hwq2/trace/run_hip_api_trace.csv
+E1204 15:03:27.662761  132655 output_stream.cpp:110] Opened result file: /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0048_hwq2/trace/run_memory_copy_trace.csv
+E1204 15:03:27.677727  132655 output_stream.cpp:110] Opened result file: /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0048_hwq2/trace/run_agent_info.csv
+W1204 15:03:27.682455  132655 simple_timer.cpp:55] [rocprofv3] output generation ::     0.534506 sec
+W1204 15:03:27.682816  132655 simple_timer.cpp:55] [rocprofv3] tool finalization ::     0.534979 sec
+W1204 15:03:27.683159  132662 tool.cpp:4682] [PPID=132653][PID=132655][TID=132662][signal_finalization_worker] rocprofv3 finalizing after signal 0...

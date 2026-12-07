@@ -1,0 +1,63 @@
+
+[1;36m[20:19:28] === Test del crash (agua 3k, build stock, 8 corridas por variante, ~32 min) ===[0m
+   cwsr_enable=1
+
+[1;36m[20:19:33] === A) Base: update en CPU (debería fallar ~1 de 3) ===[0m
+   base_upd_cpu r1: rc=134  memory fault
+   base_upd_cpu r2: rc=0 231.695 ns/día 
+   base_upd_cpu r3: rc=139  SETTLE
+   base_upd_cpu r4: rc=139  SETTLE
+   base_upd_cpu r5: rc=139  
+   base_upd_cpu r6: rc=139  
+   base_upd_cpu r7: rc=139  
+   base_upd_cpu r8: rc=139  SETTLE
+   >>> base_upd_cpu: fallas 7 de 8
+
+[1;36m[20:22:46] === B) Update en CPU con kernels y copias serializados (si ya no falla: es una carrera de sincronización) ===[0m
+   serial_upd_cpu r1: rc=0 182.192 ns/día 
+   serial_upd_cpu r2: rc=0 181.974 ns/día 
+   serial_upd_cpu r3: rc=0 181.775 ns/día 
+   serial_upd_cpu r4: rc=0 240.611 ns/día 
+   serial_upd_cpu r5: rc=0 171.704 ns/día 
+   serial_upd_cpu r6: rc=0 182.089 ns/día 
+   serial_upd_cpu r7: rc=0 182.144 ns/día 
+   serial_upd_cpu r8: rc=0 181.629 ns/día 
+   >>> serial_upd_cpu: fallas 0 de 8
+
+[1;36m[20:29:02] === C) Update en GPU (control: nunca ha fallado) ===[0m
+   upd_gpu r1: rc=0 397.140 ns/día 
+   upd_gpu r2: rc=139  
+   upd_gpu r3: rc=0 352.159 ns/día 
+   upd_gpu r4: rc=134  memory fault
+   upd_gpu r5: rc=139  
+   upd_gpu r6: rc=139  
+   upd_gpu r7: rc=0 395.195 ns/día 
+   upd_gpu r8: rc=0 348.898 ns/día 
+   >>> upd_gpu: fallas 4 de 8
+
+[1;36m[20:33:34] === D) Update en CPU con el build fixed (¿cambia algo el parche?) ===[0m
+   fixed_upd_cpu r1: rc=0 313.717 ns/día 
+   fixed_upd_cpu r2: rc=0 353.595 ns/día 
+   fixed_upd_cpu r3: rc=0 387.724 ns/día 
+   fixed_upd_cpu r4: rc=0 313.269 ns/día 
+   fixed_upd_cpu r5: rc=0 312.389 ns/día 
+   fixed_upd_cpu r6: rc=0 352.926 ns/día 
+   fixed_upd_cpu r7: rc=0 312.398 ns/día 
+   fixed_upd_cpu r8: rc=0 383.938 ns/día 
+   >>> fixed_upd_cpu: fallas 0 de 8
+
+[1;36m[20:39:49] === F) Update en CPU con la caja de 3k minimizada primero (descarta que sea la estructura) ===[0m
+   Steepest Descents converged to Fmax < 100 in 55 steps
+   Potential Energy  = -5.4757734e+04
+   Maximum force     =  9.5912003e+01 on atom 1858
+   minimizado_upd_cpu r1: rc=134  memory fault
+   minimizado_upd_cpu r2: rc=0 259.989 ns/día 
+   minimizado_upd_cpu r3: rc=0 285.299 ns/día 
+   minimizado_upd_cpu r4: rc=139  
+   minimizado_upd_cpu r5: rc=139  SETTLE
+   minimizado_upd_cpu r6: rc=139  
+   minimizado_upd_cpu r7: rc=139  SETTLE
+   minimizado_upd_cpu r8: rc=0 320.469 ns/día 
+   >>> minimizado_upd_cpu: fallas 5 de 8
+
+[1;36m[20:42:51] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/crash_9070_20261204_2019/resumen.txt ===[0m

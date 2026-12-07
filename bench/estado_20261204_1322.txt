@@ -1,0 +1,62 @@
+### lspci
+09:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Navi 32 [Radeon RX 7700 XT / 7800 XT] [1002:747e] (rev c8)
+### gfx
+  Name:                    gfx1101                            
+### kernel
+7.0.0-44-generic
+### cwsr
+1
+### cmdline
+BOOT_IMAGE=/boot/vmlinuz-7.0.0-44-generic root=UUID=2e727d49-3581-444e-b047-b816c585fa9c ro quiet splash amdgpu.ppfeaturemask=0xfff7ffff crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+### dónde está cwsr
+### holds
+libdrm-amdgpu1
+libdrm-common
+libdrm-dev
+libdrm-intel1
+libdrm-nouveau2
+libdrm-radeon1
+libdrm2
+libegl-mesa0
+libgbm1
+libgl1-mesa-dri
+libglx-mesa0
+mesa-libgallium
+mesa-vulkan-drivers
+### versiones
+### firmware
+Firmware info:
+    GFX_ME   feature:  29, ver:      0x9A6
+    GFX_PFP  feature:  29, ver:      0xA50
+    GFX_RLC  feature:   1, ver:       0x64
+    GFX_MEC  feature:  29, ver:      0xA78
+    SMC      feature:   0, ver:   0x505600
+    SDMA     feature:  60, ver:       0x1D
+    SOS      feature: 3282711, ver:   0x321717
+    ASD      feature: 553648393, ver: 0x21000109
+    VCN      feature:   0, ver:  0x9118010
+    DMCUB    feature:   0, ver:  0x7002F00
+    TOC      feature:  16, ver:       0x10
+    GFX_RLCP feature:   1, ver:       0x17
+    GFX_RLCV feature:   1, ver:       0x32
+    MES_KIQ  feature:   6, ver:      0x108
+### potencia
+212000000
+### amdgpu desde 2 dic 22:00 (todos los arranques)
+Dec 02 22:07:07 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 02 22:07:08 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 02 22:19:24 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 02 22:19:25 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 04 10:40:03 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 04 10:40:04 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 04 11:06:45 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 04 11:06:46 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+### arranques
+ -7 de2041e433d1446886c72f9162da5806 Wed 2026-12-02 20:01:27 -05 Wed 2026-12-02 20:03:24 -05
+ -6 09c93e6c4a624a028b2076628cc2179a Wed 2026-12-02 20:03:41 -05 Wed 2026-12-02 20:05:10 -05
+ -5 4f76df62f4424d98bc0e86af404eeb1f Wed 2026-12-02 20:05:38 -05 Wed 2026-12-02 22:06:45 -05
+ -4 77ec21652532434e9b65ff8e4bb575c7 Wed 2026-12-02 22:07:00 -05 Wed 2026-12-02 22:19:00 -05
+ -3 22ae5392928a478da48318f119a4d8ef Wed 2026-12-02 22:19:17 -05 Wed 2026-12-02 22:27:45 -05
+ -2 eaa51a7e7941495fbaa6a3fa6e163839 Fri 2026-12-04 10:39:56 -05 Fri 2026-12-04 11:06:22 -05
+ -1 f927766c153442f4b1bea364c8f7e4c5 Fri 2026-12-04 11:06:38 -05 Fri 2026-12-04 13:13:01 -05
+  0 0f78a03e0a8a4f7eb86564e99b266455 Fri 2026-12-04 13:19:57 -05 Fri 2026-12-04 13:22:07 -05

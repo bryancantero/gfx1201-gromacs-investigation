@@ -1,0 +1,50 @@
+          :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0000.65
+Command line:
+  gmx grompp -f pme.mdp -c conf.gro -p topol.top -o '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0000.65.tpr' -po mdout_pme.mdp -maxwarn 2
+
+Ignoring obsolete mdp entry 'title'
+Ignoring obsolete mdp entry 'cpp'
+Ignoring obsolete mdp entry 'ns_type'
+Replacing old mdp entry 'nstxtcout' by 'nstxout-compressed'
+Generating 1-4 interactions: fudge = 0.5
+
+NOTE 1 [file unknown]:
+  You are using constraints on all bonds, whereas the forcefield has been
+  parametrized only with constraints involving hydrogen atoms. We suggest
+  using constraints = h-bonds instead, this will also improve performance.
+
+
+ERROR 1 [file unknown]:
+  ERROR: The cut-off length is longer than half the shortest box vector or
+  longer than the smallest box diagonal element. Increase the box size or
+  decrease rlist.
+
+
+
+There was 1 NOTE
+
+-------------------------------------------------------
+Program:     gmx grompp, version 2026.4-2026_HIP_ENABLEMENT-dev
+Source file: src/gromacs/gmxpreprocess/grompp.cpp (line 2419)
+
+Fatal error:
+There was 1 error in input file(s)
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------
+Setting the LD random seed to -805341377
+
+Generated 330891 of the 330891 non-bonded parameter combinations
+
+Generated 330891 of the 330891 1-4 parameter combinations
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+turning all bonds into constraints...
+
+Taking velocities from 'conf.gro', all velocities are zero

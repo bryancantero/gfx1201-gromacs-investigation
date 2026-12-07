@@ -1,0 +1,213 @@
+No CMAKE_BUILD_TYPE specified, defaulting to 'Release'
+-- CXX_EXTRA_LINK_FLAGS: 
+        Appends to link flags which appear *before* the objects.
+        Do not use this for linking libraries, as the link line is order-dependent
+-- CXX_EXTRA_LIBRARIES: 
+        Append to link flags which appear *after* the objects.
+        Use this for linking extra libraries (e.g `-lmylib`, or simply `mylib`)
+-- CXX_EXTRA_LINKER_FLAGS: 
+        Append to linker flags (i.e GCC's `-Wl` or equivalent)
+-- Available models:  serial;omp;ocl;std-data;std-indices;std-ranges;hip;cuda;cuda-tuned;kokkos;sycl;sycl2020-acc;sycl2020-usm;acc;raja;tbb;thrust;futhark;vulkan
+-- Selected model  :  hip
+-- Supported flags:
+
+   CMAKE_CXX_COMPILER (required): Absolute path to the AMD HIP C++ compiler
+   MEM (optional, default=DEFAULT): Device memory mode:
+        DEFAULT   - allocate host and device memory pointers.
+        MANAGED   - use HIP Managed Memory.
+        PAGEFAULT - shared memory, only host pointers allocated.
+
+-- Model-specific flags for this build:
+
+   CMAKE_CXX_COMPILER = `/opt/rocm/bin/hipcc`
+   MEM = `DEFAULT`
+
+-- Default Release flags are `-O3;-march=native`, set RELEASE_FLAGS to override (CXX_EXTRA_* flags are not affected)
+-- CXX vendor  : Clang (/opt/rocm/bin/hipcc)
+-- Platform    : x86_64
+-- Sources     : src/hip/HIPStream.cpp
+-- Libraries   : 
+-- CXX Flags   :  -DNDEBUG -O3;-march=native --offload-arch=gfx1201
+    CXX flags derived from (CMake + (Override ? Override : Default) + Extras), where:
+        CMake                    = ` -DNDEBUG`
+        Default                  = `-O3;-march=native`
+        Override (RELEASE_FLAGS) = ``
+        Extras (CXX_EXTRA_FLAGS) = `--offload-arch=gfx1201`
+-- Link Flags  :  --offload-arch=gfx1201
+-- Linker Flags:   
+-- Defs        : HIP;DEFAULT
+-- Executable  : hip-stream
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/bryan/Downloads/hw-bench-src/BabelStream/build
+[ 33%] Building CXX object CMakeFiles/hip-stream.dir/src/hip/HIPStream.cpp.o
+[ 66%] Building CXX object CMakeFiles/hip-stream.dir/src/main.cpp.o
+[100%] Linking CXX executable hip-stream
+[100%] Built target hip-stream
+-- The HIP compiler identification is Clang 24.0.0
+-- Detecting HIP compiler ABI info
+-- Detecting HIP compiler ABI info - done
+-- Check for working HIP compiler: /opt/rocm/bin/amdclang++ - skipped
+-- Detecting HIP compile features
+-- Detecting HIP compile features - done
+-- HIP: Using hipcc from relative path: /opt/rocm/bin/hipcc
+-- HIP_PLATFORM using hip_HIPCONFIG_EXECUTABLE: amd
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (1.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/bryan/Downloads/hw-bench-src/mixbench/mixbench-hip/build
+[ 66%] Building HIP object CMakeFiles/mixbench-hip.dir/mix_kernels_hip.cpp.o
+[ 66%] Building CXX object CMakeFiles/mixbench-hip.dir/main-hip.cpp.o
+[100%] Linking HIP executable mixbench-hip
+[100%] Built target mixbench-hip
+make: Entering directory '/home/bryan/Downloads/hw-bench-src/Microbenchmarks/GpuMemLatency'
+gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types   -c -o bw_test.o bw_test.c
+In file included from /usr/include/CL/cl.h:20,
+                 from opencltest.h:17,
+                 from bw_test.c:1:
+/usr/include/CL/cl_version.h:22:9: note: ‘#pragma message: cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)’
+   22 | #pragma message("cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)")
+      |         ^~~~~~~
+bw_test.c: In function ‘tex_bw_test’:
+bw_test.c:227:39: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 3 has type ‘int64_t’ {aka ‘long int’} [-Wformat=]
+  227 |     fprintf(stderr, "elapsed time: %lld ms\n", time_diff_ms);
+      |                                    ~~~^        ~~~~~~~~~~~~
+      |                                       |        |
+      |                                       |        int64_t {aka long int}
+      |                                       long long int
+      |                                    %ld
+bw_test.c: In function ‘local_bw_test’:
+bw_test.c:272:68: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘int’ [-Wformat=]
+  272 |         fprintf(stderr, "Failed to allocate memory for test size %lu KB\n", local_mem_bw_test_size * 4);
+      |                                                                  ~~^
+      |                                                                    |
+      |                                                                    long unsigned int
+      |                                                                  %u
+bw_test.c: In function ‘buffer_bw_test’:
+bw_test.c:352:68: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘int’ [-Wformat=]
+  352 |         fprintf(stderr, "Failed to allocate memory for test size %lu KB\n", local_mem_bw_test_size * 4);
+      |                                                                  ~~^
+      |                                                                    |
+      |                                                                    long unsigned int
+      |                                                                  %u
+bw_test.c: In function ‘local_chase_bw_test’:
+bw_test.c:447:68: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘int’ [-Wformat=]
+  447 |         fprintf(stderr, "Failed to allocate memory for test size %lu KB\n", local_mem_bw_test_size * 4);
+      |                                                                  ~~^
+      |                                                                    |
+      |                                                                    long unsigned int
+      |                                                                  %u
+bw_test.c: In function ‘local_64_bw_test’:
+bw_test.c:527:68: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘int’ [-Wformat=]
+  527 |         fprintf(stderr, "Failed to allocate memory for test size %lu KB\n", local64_test_size * 4);
+      |                                                                  ~~^
+      |                                                                    |
+      |                                                                    long unsigned int
+      |                                                                  %u
+bw_test.c: In function ‘link_bw_test’:
+bw_test.c:611:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 2 has type ‘uint64_t’ {aka ‘long unsigned int’} [-Wformat=]
+  611 |             printf("%d K would exceed device's max buffer size of %lu K, stopping here.\n", testSizeKb, max_global_test_size / 1024);
+      |                     ~^                                                                      ~~~~~~~~~~
+      |                      |                                                                      |
+      |                      int                                                                    uint64_t {aka long unsigned int}
+      |                     %ld
+bw_test.c:649:20: warning: format ‘%llu’ expects argument of type ‘long long unsigned int’, but argument 2 has type ‘uint64_t’ {aka ‘long unsigned int’} [-Wformat=]
+  649 |         printf("%llu,%f,%f\n", testSizeKb, host_to_gpu_bandwidth, gpu_to_host_bandwidth);
+      |                 ~~~^           ~~~~~~~~~~
+      |                    |           |
+      |                    |           uint64_t {aka long unsigned int}
+      |                    long long unsigned int
+      |                 %lu
+In file included from opencltest.h:10:
+../Common/timing.h: At top level:
+../Common/timing.h:10:21: warning: inline function ‘end_timing’ declared but never defined
+   10 | inline unsigned int end_timing();
+      |                     ^~~~~~~~~~
+../Common/timing.h:9:13: warning: inline function ‘start_timing’ declared but never defined
+    9 | inline void start_timing();
+      |             ^~~~~~~~~~~~
+gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types   -c -o common.o common.c
+In file included from /usr/include/CL/cl.h:20,
+                 from opencltest.h:17,
+                 from common.c:1:
+/usr/include/CL/cl_version.h:22:9: note: ‘#pragma message: cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)’
+   22 | #pragma message("cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)")
+      |         ^~~~~~~
+common.c: In function ‘get_context_from_user’:
+common.c:263:54: warning: format ‘%u’ expects argument of type ‘unsigned int’, but argument 3 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  263 |     fprintf(stderr, "Max workgroup size for device: %u\n", getMaxWorkgroupSize());
+      |                                                     ~^     ~~~~~~~~~~~~~~~~~~~~~
+      |                                                      |     |
+      |                                                      |     size_t {aka long unsigned int}
+      |                                                      unsigned int
+      |                                                     %lu
+common.c: In function ‘write_program’:
+common.c:319:52: warning: format ‘%llu’ expects argument of type ‘long long unsigned int’, but argument 3 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  319 |     fprintf(stderr, "Program is associated with %llu devices\n", nDevices);
+      |                                                 ~~~^             ~~~~~~~~
+      |                                                    |             |
+      |                                                    |             size_t {aka long unsigned int}
+      |                                                    long long unsigned int
+      |                                                 %lu
+common.c:336:40: warning: format ‘%llu’ expects argument of type ‘long long unsigned int’, but argument 4 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  336 |         fprintf(stderr, "Device %d: %llu byte program\n", i, binarySizes[i]);
+      |                                     ~~~^                     ~~~~~~~~~~~~~~
+      |                                        |                                |
+      |                                        long long unsigned int           size_t {aka long unsigned int}
+      |                                     %lu
+In file included from opencltest.h:10:
+../Common/timing.h: At top level:
+../Common/timing.h:10:21: warning: inline function ‘end_timing’ declared but never defined
+   10 | inline unsigned int end_timing();
+      |                     ^~~~~~~~~~
+../Common/timing.h:9:13: warning: inline function ‘start_timing’ declared but never defined
+    9 | inline void start_timing();
+      |             ^~~~~~~~~~~~
+common.c: In function ‘get_context_from_user’:
+common.c:196:9: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  196 |         scanf("%d", &selected_platform_index);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+common.c:248:9: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  248 |         scanf("%d", &selected_device_index);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types   -c -o atomic_test.o atomic_test.c
+In file included from /usr/include/CL/cl.h:20,
+                 from opencltest.h:17,
+                 from atomic_test.c:1:
+/usr/include/CL/cl_version.h:22:9: note: ‘#pragma message: cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)’
+   22 | #pragma message("cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)")
+      |         ^~~~~~~
+atomic_test.c: In function ‘int_atomic_add_test’:
+atomic_test.c:166:53: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 4 has type ‘int64_t’ {aka ‘long int’} [-Wformat=]
+  166 |         fprintf(stderr, "GOPS: %f, elapsed time: %lld\n", gOpsPerSec, time_diff_ms);
+      |                                                  ~~~^                 ~~~~~~~~~~~~
+      |                                                     |                 |
+      |                                                     long long int     int64_t {aka long int}
+      |                                                  %ld
+In file included from opencltest.h:10:
+../Common/timing.h: At top level:
+../Common/timing.h:10:21: warning: inline function ‘end_timing’ declared but never defined
+   10 | inline unsigned int end_timing();
+      |                     ^~~~~~~~~~
+../Common/timing.h:9:13: warning: inline function ‘start_timing’ declared but never defined
+    9 | inline void start_timing();
+      |             ^~~~~~~~~~~~
+gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types   -c -o instruction_rate.o instruction_rate.c
+In file included from /usr/include/CL/cl.h:20,
+                 from opencltest.h:17,
+                 from instruction_rate.c:1:
+/usr/include/CL/cl_version.h:22:9: note: ‘#pragma message: cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)’
+   22 | #pragma message("cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)")
+      |         ^~~~~~~
+In file included from opencltest.h:10:
+../Common/timing.h:10:21: warning: inline function ‘end_timing’ declared but never defined
+   10 | inline unsigned int end_timing();
+      |                     ^~~~~~~~~~
+../Common/timing.h:9:13: warning: inline function ‘start_timing’ declared but never defined
+    9 | inline void start_timing();
+      |             ^~~~~~~~~~~~
+gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types -c ../Common/timing.c -o timing.o
+gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types opencltest.o latency_test.o bw_test.o common.o atomic_test.o instruction_rate.o timing.o -o GpuMemLatency_amd64 -lm -lOpenCL
+make: Leaving directory '/home/bryan/Downloads/hw-bench-src/Microbenchmarks/GpuMemLatency'

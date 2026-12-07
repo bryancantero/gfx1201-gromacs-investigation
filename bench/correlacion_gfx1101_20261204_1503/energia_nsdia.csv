@@ -1,0 +1,13 @@
+sistema,energia,ns_dia,mclk_mediana
+water_pme_0003,auto,1509.080,456
+water_pme_0003,mem_fija,1670.013,1218
+water_pme_0003,compute,1553.297,772
+water_pme_0012,auto,1005.349,772
+water_pme_0012,mem_fija,1079.493,1218
+water_pme_0012,compute,963.998,456
+water_pme_0048,auto,491.746,1218
+water_pme_0048,mem_fija,491.340,1218
+water_pme_0048,compute,493.324,1218
+water_pme_0384,auto,69.233,1218
+water_pme_0384,mem_fija,67.111,1218
+water_pme_0384,compute,69.175,1218

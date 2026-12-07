@@ -1,0 +1,19 @@
+fecha: 2026-12-04T13:59:40-05:00
+kernel: 7.0.0-44-generic
+gpu: 7800XT gfx1101  pci: 0000:09:00.0  device_id: 0x747e
+vbios: 113-EXT104128-100
+rocm: 
+hipcc: HIP version: 7.17.26434-0000000
+pcie: 16.0 GT/s PCIe x16  (max 16.0 GT/s PCIe x16)
+vram_total: 16368 MiB
+
+--- pp_dpm_sclk
+0: 500Mhz 
+1: 1929Mhz *
+2: 2124Mhz 
+--- pp_dpm_mclk
+0: 96Mhz *
+1: 456Mhz 
+2: 772Mhz 
+3: 1218Mhz 
+--- power cap: 212 W

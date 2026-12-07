@@ -1,0 +1,70 @@
+ 15:45:48 up 1 day, 17:06,  1 user,  load average: 0.28, 0.56, 0.58
+Dec 02 15:37:36 bryan-B550M-K kernel: audit: type=1400 audit(1796243856.964:407): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="claude-desktop" pid=3660814 comm="apparmor_parser"
+Dec 02 15:42:13 bryan-B550M-K kernel: amdgpu 0000:09:00.0: Dumping IP State
+Dec 02 15:42:13 bryan-B550M-K kernel: amdgpu 0000:09:00.0: Dumping IP State Completed
+Dec 02 15:42:13 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] AMDGPU device coredump file has been created
+Dec 02 15:42:13 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+Dec 02 15:42:13 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring gfx_0.0.0 timeout, signaled seq=443777, emitted seq=443779
+Dec 02 15:42:13 bryan-B550M-K kernel: amdgpu 0000:09:00.0:  Process claude-desktop pid 3082990 thread claude-des:cs0 pid 3082995
+Dec 02 15:42:13 bryan-B550M-K kernel: amdgpu 0000:09:00.0: Starting gfx_0.0.0 ring reset
+Dec 02 15:42:15 bryan-B550M-K kernel: [drm:gfx_v12_0_bad_op_irq [amdgpu]] *ERROR* Illegal opcode in command stream
+Dec 02 15:42:15 bryan-B550M-K kernel: amdgpu 0000:09:00.0: Ring gfx_0.0.0 reset failed
+Dec 02 15:42:15 bryan-B550M-K kernel: amdgpu 0000:09:00.0: GPU reset begin!. Source:  1
+Dec 02 15:42:15 bryan-B550M-K kernel: amdgpu 0000:09:00.0: Failed to evict queue 2
+Dec 02 15:42:15 bryan-B550M-K kernel: amdgpu: Failed to suspend process pid 3665412
+Dec 02 15:42:15 bryan-B550M-K kernel: amdgpu 0000:09:00.0: remove_all_kfd_queues_mes: Failed to remove queue 1 for dev 5917
+Dec 02 15:42:17 bryan-B550M-K kernel: amdgpu 0000:09:00.0: MES(1) failed to respond to msg=REMOVE_QUEUE
+Dec 02 15:42:17 bryan-B550M-K kernel: amdgpu 0000:09:00.0: failed to unmap legacy queue
+Dec 02 15:42:17 bryan-B550M-K kernel: [drm:gfx_v12_0_cp_gfx_enable.isra.0 [amdgpu]] *ERROR* failed to halt cp gfx
+Dec 02 15:42:17 bryan-B550M-K kernel: amdgpu 0000:09:00.0: MODE1 reset
+Dec 02 15:42:17 bryan-B550M-K kernel: amdgpu 0000:09:00.0: GPU mode1 reset
+Dec 02 15:42:17 bryan-B550M-K kernel: amdgpu 0000:09:00.0: GPU smu mode1 reset
+Dec 02 15:42:18 bryan-B550M-K kernel: amdgpu 0000:09:00.0: GPU reset succeeded, trying to resume
+Dec 02 15:42:18 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] PCIE GART of 512M enabled (table at 0x00000083DAB00000).
+Dec 02 15:42:18 bryan-B550M-K kernel: amdgpu 0000:09:00.0: VRAM is lost due to GPU reset!
+Dec 02 15:42:18 bryan-B550M-K kernel: amdgpu 0000:09:00.0: PSP is resuming...
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: RAP: optional rap ta ucode is not available
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: SECUREDISPLAY: optional securedisplay ta ucode is not available
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: SMU is resuming...
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: smu driver if version = 0x0000002e, smu fw if version = 0x00000033, smu fw program = 0, smu fw version = 0x00684c00 (104.76.0)
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: SMU is resumed successfully!
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: program CP_MES_CNTL : 0x4000000
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: program CP_MES_CNTL : 0xc000000
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] DMUB hardware initialized: version=0x0A000800
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring sdma0 uses VM inv eng 9 on hub 0
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring sdma1 uses VM inv eng 10 on hub 0
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring vcn_unified_0 uses VM inv eng 0 on hub 8
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ring jpeg_dec uses VM inv eng 1 on hub 8
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: GPU reset(1) succeeded!
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] *ERROR* Failed to initialize parser -125!
+Dec 02 15:42:19 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] device wedged, but recovered through reset
+Dec 02 15:42:27 bryan-B550M-K kernel: audit: type=1400 audit(1796244147.133:408): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3669869 comm="fusermount3" capability=1  capname="dac_override"
+Dec 02 15:42:27 bryan-B550M-K kernel: audit: type=1400 audit(1796244147.133:409): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3669869 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:27 bryan-B550M-K kernel: audit: type=1400 audit(1796244147.133:410): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3669871 comm="fusermount3" capability=1  capname="dac_override"
+Dec 02 15:42:27 bryan-B550M-K kernel: audit: type=1400 audit(1796244147.133:411): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3669871 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:27 bryan-B550M-K kernel: audit: type=1400 audit(1796244147.133:412): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3669873 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:27 bryan-B550M-K kernel: audit: type=1400 audit(1796244147.133:413): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3669874 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:27 bryan-B550M-K kernel: audit: type=1400 audit(1796244147.141:414): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=3669877 comm="fusermount3" flags="rw, rprivate"
+Dec 02 15:42:27 bryan-B550M-K kernel: rfkill: input handler enabled
+Dec 02 15:42:29 bryan-B550M-K kernel: audit: type=1400 audit(1796244149.187:415): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3670707 comm="fusermount3" capability=1  capname="dac_override"
+Dec 02 15:42:29 bryan-B550M-K kernel: audit: type=1400 audit(1796244149.187:416): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3670707 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:29 bryan-B550M-K kernel: audit: type=1400 audit(1796244149.187:417): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3670708 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:30 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 02 15:42:30 bryan-B550M-K kernel: rfkill: input handler disabled
+Dec 02 15:42:35 bryan-B550M-K kernel: rfkill: input handler enabled
+Dec 02 15:42:35 bryan-B550M-K kernel: kauditd_printk_skb: 10 callbacks suppressed
+Dec 02 15:42:35 bryan-B550M-K kernel: audit: type=1400 audit(1796244155.503:428): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3672706 comm="fusermount3" capability=1  capname="dac_override"
+Dec 02 15:42:35 bryan-B550M-K kernel: audit: type=1400 audit(1796244155.503:429): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3672706 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:35 bryan-B550M-K kernel: audit: type=1400 audit(1796244155.503:430): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3672708 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:36 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 02 15:42:36 bryan-B550M-K kernel: rfkill: input handler disabled
+Dec 02 15:42:36 bryan-B550M-K kernel: audit: type=1400 audit(1796244156.589:431): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3673196 comm="fusermount3" capability=1  capname="dac_override"
+Dec 02 15:42:36 bryan-B550M-K kernel: audit: type=1400 audit(1796244156.589:432): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3673196 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:36 bryan-B550M-K kernel: audit: type=1400 audit(1796244156.589:433): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3673199 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:42:36 bryan-B550M-K kernel: audit: type=1400 audit(1796244156.592:434): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=3673201 comm="fusermount3" flags="rw, rprivate"
+Dec 02 15:44:31 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7

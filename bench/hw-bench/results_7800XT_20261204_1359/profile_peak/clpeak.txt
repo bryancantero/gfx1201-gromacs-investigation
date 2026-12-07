@@ -1,0 +1,305 @@
+Backend: ROCm
+  Device 0: AMD Radeon RX 7800 XT
+    Driver version   : 7.17.26434
+    Arch             : gfx1101
+    HIP              : 7.17.26434
+    CUs              : 30
+    Wave             : 32
+    VRAM             : 16368 MB
+
+    Single-precision compute
+      float    : 16.3 TFLOPS
+      float2   : 16.3 TFLOPS
+      float4   : 16.1 TFLOPS
+
+    Half-precision compute
+      half     : 32.1 TFLOPS
+      half2    : 32.1 TFLOPS
+
+    Double-precision compute
+      double   : 515 GFLOPS
+      double2  : 511 GFLOPS
+      double4  : 504 GFLOPS
+
+    Mixed-precision compute fp16xfp16+fp32
+      mp       : 16.2 TFLOPS
+
+    BF16 compute bf16xbf16+fp32
+      bf16     : 15.6 TFLOPS
+
+    Integer compute (32-bit IMAD)
+      int      : 4.09 TOPS
+      int2     : 4.09 TOPS
+      int4     : 4.09 TOPS
+
+    INT8 dot-product compute (DP4a)
+      int8_dp  : 32.6 TOPS
+      int8_dp2 : 32.6 TOPS
+      int8_dp4 : 32.5 TOPS
+      int8_dp8 : 32.1 TOPS
+
+    Matrix cores (WMMA)
+      fp16     : 62.7 TFLOPS
+      bf16     : 62.7 TFLOPS
+      int8     : 63.2 TOPS
+
+    rocWMMA matrix multiply
+      fp16     : 52.8 TFLOPS
+      int8     : 58.8 TOPS
+
+    rocBLAS GEMM peak
+      fp32     : 8.95 TFLOPS
+      fp64     : 504 GFLOPS
+      fp16     : 59.9 TFLOPS
+      bf16     : 59.8 TFLOPS
+      int8     : 44.0 TOPS
+
+    Global memory bandwidth
+      float    : 544 GB/s
+      float2   : 557 GB/s
+      float4   : 561 GB/s
+
+    Local memory bandwidth
+      float    : 5.73 TB/s
+      float2   : 8.30 TB/s
+      float4   : 9.01 TB/s
+
+    Image memory bandwidth
+      float4   : 517 GB/s
+
+    Transfer bandwidth
+      h2d_pinned : 28.2 GB/s
+      d2h_pinned : 28.6 GB/s
+
+    Kernel launch latency
+      roundtrip : 16.9 us
+
+Backend: OpenCL
+  Platform 0: AMD Accelerated Parallel Processing
+    Device 0: gfx1101
+      Driver version   : 3686.0 (HSA1.1,LC)
+      Compute units    : 30
+      Clock frequency  : 2124 MHz
+
+      Single-precision compute
+        float    : 16.3 TFLOPS
+        float2   : 16.3 TFLOPS
+        float4   : 16.2 TFLOPS
+        float8   : 16.2 TFLOPS
+        float16  : 16.1 TFLOPS
+
+      Half-precision compute
+        half     : 31.7 TFLOPS
+        half2    : 31.8 TFLOPS
+        half4    : 31.9 TFLOPS
+        half8    : 31.8 TFLOPS
+        half16   : 31.5 TFLOPS
+
+      Double-precision compute
+        double   : 519 GFLOPS
+        double2  : 517 GFLOPS
+        double4  : 516 GFLOPS
+        double8  : 514 GFLOPS
+        double16 : 510 GFLOPS
+
+      Mixed-precision compute fp16xfp16+fp32
+        mp       : 16.1 TFLOPS
+        mp2      : 16.2 TFLOPS
+        mp4      : 16.1 TFLOPS
+        mp8      : 16.0 TFLOPS
+        mp16     : 16.0 TFLOPS
+
+      Integer compute
+        int      : 4.09 TOPS
+        int2     : 4.08 TOPS
+        int4     : 4.08 TOPS
+        int8     : 4.08 TOPS
+        int16    : 4.07 TOPS
+
+      Integer compute Fast 24bit
+        int      : 4.50 TOPS
+        int2     : 4.28 TOPS
+        int4     : 4.26 TOPS
+        int8     : 4.24 TOPS
+        int16    : 4.16 TOPS
+
+      Integer char (8bit) compute
+        char     : 16.1 TOPS
+        char2    : 14.4 TOPS
+        char4    : 13.7 TOPS
+        char8    : 13.5 TOPS
+        char16   : 13.2 TOPS
+
+      Integer short (16bit) compute
+        short    : 15.7 TOPS
+        short2   : 30.5 TOPS
+        short4   : 30.6 TOPS
+        short8   : 30.7 TOPS
+        short16  : 30.5 TOPS
+
+      Global memory bandwidth
+        float    : 542 GB/s
+        float2   : 556 GB/s
+        float4   : 559 GB/s
+        float8   : 556 GB/s
+        float16  : 567 GB/s
+
+      Local memory bandwidth
+        float    : 6.75 TB/s
+        float2   : 8.64 TB/s
+        float4   : 8.60 TB/s
+        float8   : 4.33 TB/s
+
+      Image memory bandwidth
+        float4   : 552 GB/s
+
+      Transfer bandwidth
+        h2d_pinned : 27.8 GB/s
+        d2h_pinned : 28.3 GB/s
+
+      Kernel launch latency
+        dispatch : 11.1 us
+        roundtrip : 21.7 us
+
+Backend: CPU
+  Device 0: AMD Ryzen 7 5700X 8-Core Processor
+    Vendor           : AuthenticAMD
+    ISA              : AVX2+FMA
+    Cores            : 16 threads / 8 cores
+    Clock            : 4665 MHz
+    L1d              : 256 KB (32 KB x 8)
+    L2               : 4 MB (512 KB x 8)
+    L3               : 32 MB
+    RAM              : 30.3 GB
+
+    Single-precision compute [SSE2]
+      float ST : 62.2 GFLOPS
+      float MT : 485 GFLOPS
+
+    Single-precision compute [AVX2+FMA]
+      float ST : 148 GFLOPS
+      float MT : 1.01 TFLOPS
+
+    Double-precision compute [SSE2]
+      double ST : 31.0 GFLOPS
+      double MT : 239 GFLOPS
+
+    Double-precision compute [AVX2+FMA]
+      double ST : 74.0 GFLOPS
+      double MT : 496 GFLOPS
+
+    Divide and square-root throughput [SSE2]
+      fdiv fp32 ST : 6.17 GFLOPS
+      fdiv fp32 MT : 46.8 GFLOPS
+      fdiv fp64 ST : 2.06 GFLOPS
+      fdiv fp64 MT : 16.1 GFLOPS
+      fsqrt fp32 ST : 3.70 GFLOPS
+      fsqrt fp32 MT : 29.5 GFLOPS
+      fsqrt fp64 ST : 1.03 GFLOPS
+      fsqrt fp64 MT : 8.23 GFLOPS
+
+    Divide and square-root throughput [AVX2]
+      fdiv fp32 ST : 12.3 GFLOPS
+      fdiv fp32 MT : 93.3 GFLOPS
+      fdiv fp64 ST : 4.11 GFLOPS
+      fdiv fp64 MT : 32.0 GFLOPS
+      fsqrt fp32 ST : 7.40 GFLOPS
+      fsqrt fp32 MT : 58.1 GFLOPS
+      fsqrt fp64 ST : 2.06 GFLOPS
+      fsqrt fp64 MT : 16.4 GFLOPS
+
+    Integer compute [SSE2]
+      int ST   : 10.4 GOPS
+      int MT   : 120 GOPS
+
+    Integer compute [SSE4.2]
+      int ST   : 61.5 GOPS
+      int MT   : 438 GOPS
+
+    Integer compute [AVX2+FMA]
+      int ST   : 125 GOPS
+      int MT   : 839 GOPS
+
+    Integer divide compute u64
+      u64 ST   : 514 MOPS
+      u64 MT   : 4.11 GOPS
+
+    SMT scaling (fp32 FMA)
+      1T/core  : 1.03 TFLOPS
+      SMT MT   : 992 GFLOPS
+      1T/core 1 chain : 148 GFLOPS
+      SMT MT 1 chain  : 282 GFLOPS
+
+    AES-128 encrypt [AES-NI]
+      aes ST   : 11.8 GB/s
+      aes MT   : 103 GB/s
+
+    SHA-256 hash [SHA-NI]
+      sha256 ST : 3.87 GB/s
+      sha256 MT : 36.4 GB/s
+
+    CRC32-C checksum [SSE4.2]
+      crc32c ST : 37.0 GB/s
+      crc32c MT : 290 GB/s
+
+    String scan [SSE2]
+      byte_scan ST : 67.7 GB/s
+      byte_scan MT : 512 GB/s
+
+    String scan [SSE4.2 PCMPISTRI]
+      byte_scan ST : 21.9 GB/s
+      byte_scan MT : 190 GB/s
+
+    String scan [AVX2]
+      byte_scan ST : 154 GB/s
+      byte_scan MT : 1.14 TB/s
+
+    UTF-8 validate [SSSE3]
+      utf8 ST  : 13.0 GB/s
+      utf8 MT  : 85.1 GB/s
+
+    UTF-8 validate [AVX2]
+      utf8 ST  : 23.6 GB/s
+      utf8 MT  : 153 GB/s
+
+    DRAM bandwidth
+      read     : 35.8 GB/s
+      copy     : 17.5 GB/s
+      triad    : 17.9 GB/s
+
+    Cache bandwidth (read)
+      L1 ST    : 294 GB/s
+      L1 MT    : 1.79 TB/s
+      L2 ST    : 148 GB/s
+      L2 MT    : 866 GB/s
+      L3 ST    : 120 GB/s
+      L3 MT    : 387 GB/s
+
+    L1 bandwidth (write / copy)
+      write ST : 138 GB/s
+      write MT : 1.01 TB/s
+      copy ST  : 296 GB/s
+      copy MT  : 1.89 TB/s
+
+    Memory latency (pointer-chase)
+      L1       : 1.08 ns
+      L2       : 3.16 ns
+      L3       : 14.6 ns
+      DRAM     : 83.1 ns
+      DRAM linear : 2.57 ns
+      DRAM x8     : 11.7 ns
+      DRAM x32    : 4.51 ns
+      TLB miss    : 18.1 ns
+
+    Atomic fetch-add latency
+      uncontended ST : 1.63 ns
+      contended MT   : 10.2 ns
+
+    Branch mispredict penalty
+      predicted : 0.22 ns
+      random    : 2.51 ns
+      penalty   : 4.57 ns
+
+    Store-to-load forwarding
+      st->ld ST : 0.22 ns
+

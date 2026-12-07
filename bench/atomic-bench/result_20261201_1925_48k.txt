@@ -1,0 +1,6 @@
+GPU: AMD Radeon RX 9070 XT (gfx1201) | átomos 48000 | malla 100x52x52 (270400 puntos) | 200 iteraciones
+  native      544.8 us por spread     5.64 Gsumas/s   error máx vs native: 0.00e+00 (rel 0.0e+00)
+  cas         118.1 us por spread    26.02 Gsumas/s   error máx vs native: 1.19e-07 (rel 1.7e-07)
+  int32        36.9 us por spread    83.26 Gsumas/s   error máx vs native: 2.98e-07 (rel 4.3e-07)
+  int64        94.8 us por spread    32.40 Gsumas/s   error máx vs native: 1.19e-07 (rel 1.7e-07)
+Referencia GROMACS (agua 48k en la 9070 XT, build cas): pmeSplineAndSpreadKernel ~456 us por paso.

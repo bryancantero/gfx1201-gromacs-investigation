@@ -1,0 +1,30 @@
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-fixed
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/runs/9070XT_fixed_benchBNC_all_gpu_hwqdefault_nt8_r1
+Command line:
+  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/benchBNC.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded gpu -update gpu -nsteps -1 -maxh 0.012500 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+Reading file /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/benchBNC.tpr, VERSION 2016.6-dev-20180216-a4def62-unknown (single precision)
+Note: file tpx version 110, software tpx version 138
+Overriding nsteps with value passed on the command line: -1 steps
+Changing nstlist from 10 to 100, rlist from 1.2 to 1.346
+
+
+Update groups can not be used for this system because atoms that are (in)directly constrained together are interdispersed with other atoms
+
+-------------------------------------------------------
+Program:     gmx mdrun, version 2026.4-2026_HIP_ENABLEMENT-dev
+Source file: src/gromacs/taskassignment/decidegpuusage.cpp (line 879)
+Function:    bool gmx::decideWhetherToUseGpuForUpdate(bool, bool, PmeRunMode, bool, bool, TaskTarget, bool, const t_inputrec&, const gmx_mtop_t&, bool, bool, bool, bool, bool, const MDLogger&)
+
+Inconsistency in user input:
+Update task can not run on the GPU, because the following condition(s) were
+not satisfied:
+  The SD integrator cannot be used with Parrinello-Rahman pressure coupling.
+C-rescale pressure coupling is recommended.
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------

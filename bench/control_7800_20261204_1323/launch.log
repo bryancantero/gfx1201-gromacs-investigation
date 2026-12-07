@@ -1,0 +1,99 @@
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=default | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.73 us por kernel
+  B) lanzar + sincronizar  :    17.60 us por kernel
+  C) 4 streams, seguidos   :     0.95 us por kernel
+  D) cadena 2 streams+evento:    12.22 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,default,2.730,17.600,0.946,12.222
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=1 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.72 us por kernel
+  B) lanzar + sincronizar  :    17.71 us por kernel
+  C) 4 streams, seguidos   :     2.40 us por kernel
+  D) cadena 2 streams+evento:    11.70 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,1,2.721,17.713,2.395,11.700
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=2 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.72 us por kernel
+  B) lanzar + sincronizar  :    18.19 us por kernel
+  C) 4 streams, seguidos   :     1.25 us por kernel
+  D) cadena 2 streams+evento:    12.19 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,2,2.722,18.190,1.251,12.188
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=4 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.70 us por kernel
+  B) lanzar + sincronizar  :    17.46 us por kernel
+  C) 4 streams, seguidos   :     0.94 us por kernel
+  D) cadena 2 streams+evento:    12.23 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,4,2.703,17.459,0.938,12.230
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=8 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.70 us por kernel
+  B) lanzar + sincronizar  :    17.05 us por kernel
+  C) 4 streams, seguidos   :     0.95 us por kernel
+  D) cadena 2 streams+evento:    12.22 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,8,2.701,17.055,0.951,12.218
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=default | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.69 us por kernel
+  B) lanzar + sincronizar  :    17.07 us por kernel
+  C) 4 streams, seguidos   :     0.95 us por kernel
+  D) cadena 2 streams+evento:    12.21 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,default,2.693,17.071,0.950,12.211
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=1 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.69 us por kernel
+  B) lanzar + sincronizar  :    18.09 us por kernel
+  C) 4 streams, seguidos   :     2.37 us por kernel
+  D) cadena 2 streams+evento:    11.64 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,1,2.690,18.090,2.366,11.639
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=2 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.68 us por kernel
+  B) lanzar + sincronizar  :    17.66 us por kernel
+  C) 4 streams, seguidos   :     1.22 us por kernel
+  D) cadena 2 streams+evento:    12.24 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,2,2.684,17.657,1.222,12.238
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=4 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.68 us por kernel
+  B) lanzar + sincronizar  :    16.97 us por kernel
+  C) 4 streams, seguidos   :     0.95 us por kernel
+  D) cadena 2 streams+evento:    12.22 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,4,2.682,16.972,0.953,12.217
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=8 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.68 us por kernel
+  B) lanzar + sincronizar  :    17.47 us por kernel
+  C) 4 streams, seguidos   :     0.96 us por kernel
+  D) cadena 2 streams+evento:    12.22 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,8,2.681,17.471,0.955,12.216
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=default | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.68 us por kernel
+  B) lanzar + sincronizar  :    17.49 us por kernel
+  C) 4 streams, seguidos   :     0.95 us por kernel
+  D) cadena 2 streams+evento:    12.24 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,default,2.680,17.487,0.947,12.244
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=1 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.67 us por kernel
+  B) lanzar + sincronizar  :    17.61 us por kernel
+  C) 4 streams, seguidos   :     2.33 us por kernel
+  D) cadena 2 streams+evento:    11.64 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,1,2.675,17.607,2.334,11.644
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=2 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.67 us por kernel
+  B) lanzar + sincronizar  :    17.95 us por kernel
+  C) 4 streams, seguidos   :     1.19 us por kernel
+  D) cadena 2 streams+evento:    12.23 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,2,2.669,17.953,1.187,12.226
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=4 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.67 us por kernel
+  B) lanzar + sincronizar  :    17.41 us por kernel
+  C) 4 streams, seguidos   :     0.94 us por kernel
+  D) cadena 2 streams+evento:    12.21 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,4,2.667,17.405,0.940,12.210
+GPU: AMD Radeon RX 7800 XT (gfx1101) | GPU_MAX_HW_QUEUES=8 | N=100000 M=10000
+  A) 1 stream, seguidos    :     2.67 us por kernel
+  B) lanzar + sincronizar  :    16.86 us por kernel
+  C) 4 streams, seguidos   :     0.94 us por kernel
+  D) cadena 2 streams+evento:    12.19 us por eslabón
+CSV,AMD Radeon RX 7800 XT,gfx1101,8,2.670,16.861,0.941,12.193
+
+Resumen (mediana de 3, us):
+     HWQ  A 1 stream  B ida/vuelta  C 4 streams  D eventos
+ default        2.69         17.49         0.95      12.22
+       1        2.69         17.71         2.37      11.64
+       2        2.68         17.95         1.22      12.23
+       4        2.68         17.41         0.94      12.22
+       8        2.68         17.05         0.95      12.22
+Guardado en results_gfx1101_20261204_1359.csv

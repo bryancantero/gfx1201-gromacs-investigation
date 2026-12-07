@@ -1,0 +1,26 @@
+title                    = dppc
+cpp                      = /lib/cpp
+nstlist                  = 10
+nstfout                  = 0
+nstxout                  = 0
+nstvout                  = 0
+nstxtcout                = 0
+nstlog                   = 0
+constraints = all-bonds
+nstenergy                = 0
+ns_type                  = grid
+coulombtype              = PME 		; !autoset
+rlist                    = 1.0 		; !autoset
+rvdw                     = 1.0 		; !autoset
+rcoulomb                 = 1.0 		; !autoset
+
+freezegrps               =  		; !autoset
+freezedim                =  		; !autoset
+
+fourier_spacing = 0.125 		; !autoset
+nstcalcenergy		 = 100  		; !autogen
+cutoff-scheme		 = verlet  		; !autogen
+integrator = steep
+nsteps = 5000
+emtol = 100
+emstep = 0.01

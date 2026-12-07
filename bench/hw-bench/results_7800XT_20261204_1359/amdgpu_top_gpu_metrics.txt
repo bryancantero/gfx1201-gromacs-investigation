@@ -1,0 +1,60 @@
+amdgpu_top v0.11.5
+
+--------
+#0
+AMD Radeon RX 7800 XT (0000:09:00.0, 0x747E:0xC8)
+
+GPU Metrics: V1_3(
+    gpu_metrics_v1_3 {
+        common_header: metrics_table_header {
+            structure_size: 120,
+            format_revision: 1,
+            content_revision: 3,
+        },
+        temperature_edge: 54,
+        temperature_hotspot: 59,
+        temperature_mem: 56,
+        temperature_vrgfx: 55,
+        temperature_vrsoc: 55,
+        temperature_vrmem: 56,
+        average_gfx_activity: 1,
+        average_umc_activity: 0,
+        average_mm_activity: 0,
+        average_socket_power: 14,
+        energy_accumulator: 18446744073709551615,
+        system_clock_counter: 2386160444216,
+        average_gfxclk_frequency: 27,
+        average_socclk_frequency: 65535,
+        average_uclk_frequency: 58,
+        average_vclk0_frequency: 25,
+        average_dclk0_frequency: 25,
+        average_vclk1_frequency: 25,
+        average_dclk1_frequency: 25,
+        current_gfxclk: 27,
+        current_socclk: 600,
+        current_uclk: 96,
+        current_vclk0: 25,
+        current_dclk0: 25,
+        current_vclk1: 25,
+        current_dclk1: 25,
+        throttle_status: 2,
+        current_fan_speed: 614,
+        pcie_link_width: 16,
+        pcie_link_speed: 160,
+        padding: 65535,
+        gfx_activity_acc: 4294967295,
+        mem_activity_acc: 4294967295,
+        temperature_hbm: [
+            65535,
+            65535,
+            65535,
+            65535,
+        ],
+        firmware_timestamp: 18446744073709551615,
+        voltage_soc: 696,
+        voltage_gfx: 705,
+        voltage_mem: 675,
+        padding1: 65535,
+        indep_throttle_status: 68719476736,
+    },
+)

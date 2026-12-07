@@ -1,0 +1,24 @@
+[1;36m[18:49:31][0m GPU: AMD Radeon RX 9070 XT (gfx1201) | build: fixed-fw97 | perfil: standard
+[1;36m[18:49:31][0m Sistemas: 4 | modos: upd_cpu | HWQ: 2 | hilos: 8 | rep: 2
+[1;36m[18:49:31][0m Corridas pendientes: 8  |  tiempo estimado: 0 h 9 min
+[1;36m[18:49:31][0m Calentamiento (20 s, no se guarda)
+[1;36m[18:49:51][0m Corridas reales a ejecutar: 8
+[1;36m[18:49:51][0m [1/8]
+   benchSNC         upd_cpu    hwq=2       nt=8  r1 -> 373.259 ns/día
+[1;36m[18:50:42][0m [2/8] | ETA 0 h 7 min
+   benchBNC         upd_cpu    hwq=2       nt=8  r1 -> 184.315 ns/día
+[1;36m[18:51:35][0m [3/8] | ETA 0 h 6 min
+   benchMEM         upd_cpu    hwq=2       nt=8  r1 -> 167.869 ns/día
+[1;36m[18:52:26][0m [4/8] | ETA 0 h 5 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=2       nt=8  r1 -> 8.044 ns/día
+[1;36m[18:56:38][0m [5/8] | ETA 0 h 6 min
+   benchSNC         upd_cpu    hwq=2       nt=8  r2 -> 369.272 ns/día
+[1;36m[18:57:29][0m [6/8] | ETA 0 h 4 min
+   benchBNC         upd_cpu    hwq=2       nt=8  r2 -> 185.589 ns/día
+[1;36m[18:58:22][0m [7/8] | ETA 0 h 3 min
+   benchMEM         upd_cpu    hwq=2       nt=8  r2 -> 166.931 ns/día
+[1;36m[18:59:14][0m [8/8] | ETA 0 h 2 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=2       nt=8  r2 -> 8.027 ns/día
+[1;36m[19:03:26][0m Matriz terminada. Resultados en /home/bryan/Documents/gromacs-bench/results/gromacs_runs.csv

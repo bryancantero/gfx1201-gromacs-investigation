@@ -1,0 +1,61 @@
+
+[1;36m[12:31:09] === 1) Resumen final ===[0m
+   log: /home/bryan/Documents/AMD GPUs/gromacs-bench/despues_20261202_1231/1_summary.log (tablas en /home/bryan/Documents/AMD GPUs/gromacs-bench/results/)
+
+[1;36m[12:31:09] === 2) Reproducir benchPEP-h bonded_cpu (fixed y cas, HWQ default, 3 intentos c/u) ===[0m
+   fixed r1: OK 0.907 ns/día
+   fixed r2: OK 0.911 ns/día
+   fixed r3: OK 0.914 ns/día
+   cas r1: OK 0.707 ns/día
+   cas r2: OK 0.709 ns/día
+   cas r3: OK 0.710 ns/día
+
+[1;36m[12:53:58] === 3) OpenMM benchmark.py ===[0m
+   
+   OpenMM Version: 8.7
+   Git Revision: Unknown
+   
+   There are 4 Platforms available:
+   
+   1 Reference - Successfully computed forces
+   2 HIP - Successfully computed forces
+   3 CPU - Successfully computed forces
+   4 OpenCL - Successfully computed forces
+   
+   Median difference in forces between platforms:
+   
+   Reference vs. HIP: 6.75785e-06
+   Reference vs. CPU: 6.29052e-06
+   HIP vs. CPU: 8.56933e-07
+   Reference vs. OpenCL: 6.74497e-06
+   HIP vs. OpenCL: 5.60245e-07
+   CPU vs. OpenCL: 7.27188e-07
+   
+   All differences are within tolerance.
+   HIP_hwqdefault_pmestreamon:
+     pme               single      HBonds        1.5            4         NVT        HIP        1699.45
+     apoa1pme          single      HBonds        1.5            4         NVT        HIP        617.772
+     amber20-cellulose single      HBonds        1.5            4         NVT        HIP        148.135
+     amber20-stmv      single      HBonds        1.5            4         NVT        HIP        50.9415
+   HIP_hwqdefault_pmestreamoff:
+     pme               single      HBonds        1.5            4         NVT        HIP        1339.25
+     apoa1pme          single      HBonds        1.5            4         NVT        HIP        524.952
+     amber20-cellulose single      HBonds        1.5            4         NVT        HIP        128.734
+     amber20-stmv      single      HBonds        1.5            4         NVT        HIP        45.7606
+   HIP_hwq2_pmestreamon:
+     pme               single      HBonds        1.5            4         NVT        HIP        1678.94
+     apoa1pme          single      HBonds        1.5            4         NVT        HIP        617.263
+     amber20-cellulose single      HBonds        1.5            4         NVT        HIP        147.578
+     amber20-stmv      single      HBonds        1.5            4         NVT        HIP        50.8812
+   HIP_hwq2_pmestreamoff:
+     pme               single      HBonds        1.5            4         NVT        HIP        1326.48
+     apoa1pme          single      HBonds        1.5            4         NVT        HIP        524.01
+     amber20-cellulose single      HBonds        1.5            4         NVT        HIP        128.62
+     amber20-stmv      single      HBonds        1.5            4         NVT        HIP        45.6868
+   OpenCL:
+     pme               single      HBonds        1.5            4         NVT        OpenCL     777.756
+     apoa1pme          single      HBonds        1.5            4         NVT        OpenCL     325.703
+     amber20-cellulose single      HBonds        1.5            4         NVT        OpenCL     83.8626
+     amber20-stmv      single      HBonds        1.5            4         NVT        OpenCL     31.1077
+
+[1;36m[13:08:09] === Fin. Resumen en /home/bryan/Documents/AMD GPUs/gromacs-bench/despues_20261202_1231/resumen.txt ===[0m

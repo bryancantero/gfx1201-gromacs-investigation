@@ -1,0 +1,3124 @@
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing BW scaling with workgroups
+Using 1 threads with local size 1
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1101
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Device has 30 compute units
+Testing size 4 KB, 1 workgroups
+1 workgroups, 4 KB = 0.720721 GB/s
+Testing size 8 KB, 1 workgroups
+1 workgroups, 8 KB = 0.720721 GB/s
+Testing size 12 KB, 1 workgroups
+1 workgroups, 12 KB = 0.720721 GB/s
+Testing size 16 KB, 1 workgroups
+1 workgroups, 16 KB = 0.720721 GB/s
+Testing size 20 KB, 1 workgroups
+1 workgroups, 20 KB = 0.720721 GB/s
+Testing size 24 KB, 1 workgroups
+1 workgroups, 24 KB = 0.714286 GB/s
+Testing size 28 KB, 1 workgroups
+1 workgroups, 28 KB = 0.720721 GB/s
+Testing size 32 KB, 1 workgroups
+1 workgroups, 32 KB = 0.720721 GB/s
+Testing size 40 KB, 1 workgroups
+1 workgroups, 40 KB = 0.661157 GB/s
+Testing size 48 KB, 1 workgroups
+1 workgroups, 48 KB = 0.650406 GB/s
+Testing size 56 KB, 1 workgroups
+1 workgroups, 56 KB = 0.666667 GB/s
+Testing size 64 KB, 1 workgroups
+1 workgroups, 64 KB = 0.650406 GB/s
+Testing size 80 KB, 1 workgroups
+1 workgroups, 80 KB = 0.640000 GB/s
+Testing size 96 KB, 1 workgroups
+1 workgroups, 96 KB = 0.650406 GB/s
+Testing size 112 KB, 1 workgroups
+1 workgroups, 112 KB = 0.640000 GB/s
+Testing size 128 KB, 1 workgroups
+1 workgroups, 128 KB = 0.629921 GB/s
+Testing size 192 KB, 1 workgroups
+1 workgroups, 192 KB = 0.645161 GB/s
+Testing size 256 KB, 1 workgroups
+1 workgroups, 256 KB = 0.629921 GB/s
+Testing size 384 KB, 1 workgroups
+1 workgroups, 384 KB = 0.551724 GB/s
+Testing size 448 KB, 1 workgroups
+1 workgroups, 448 KB = 0.526316 GB/s
+Testing size 512 KB, 1 workgroups
+1 workgroups, 512 KB = 0.544218 GB/s
+Testing size 768 KB, 1 workgroups
+1 workgroups, 768 KB = 0.544218 GB/s
+Testing size 1024 KB, 1 workgroups
+1 workgroups, 1024 KB = 0.519481 GB/s
+Testing size 1536 KB, 1 workgroups
+1 workgroups, 1536 KB = 0.536913 GB/s
+Testing size 2048 KB, 1 workgroups
+1 workgroups, 2048 KB = 0.536913 GB/s
+Testing size 3072 KB, 1 workgroups
+1 workgroups, 3072 KB = 0.544218 GB/s
+Testing size 4096 KB, 1 workgroups
+1 workgroups, 4096 KB = 0.519481 GB/s
+Testing size 6144 KB, 1 workgroups
+1 workgroups, 6144 KB = 0.425532 GB/s
+Testing size 8192 KB, 1 workgroups
+1 workgroups, 8192 KB = 0.425532 GB/s
+Testing size 12288 KB, 1 workgroups
+1 workgroups, 12288 KB = 0.421053 GB/s
+Testing size 16384 KB, 1 workgroups
+1 workgroups, 16384 KB = 0.421053 GB/s
+Testing size 20480 KB, 1 workgroups
+1 workgroups, 20480 KB = 0.425532 GB/s
+Testing size 24576 KB, 1 workgroups
+1 workgroups, 24576 KB = 0.416667 GB/s
+Testing size 32768 KB, 1 workgroups
+1 workgroups, 32768 KB = 0.430108 GB/s
+Testing size 36864 KB, 1 workgroups
+1 workgroups, 36864 KB = 0.421053 GB/s
+Testing size 40960 KB, 1 workgroups
+1 workgroups, 40960 KB = 0.430108 GB/s
+Testing size 49152 KB, 1 workgroups
+1 workgroups, 49152 KB = 0.430108 GB/s
+Testing size 57344 KB, 1 workgroups
+1 workgroups, 57344 KB = 0.412371 GB/s
+Testing size 65536 KB, 1 workgroups
+1 workgroups, 65536 KB = 0.400000 GB/s
+Testing size 98304 KB, 1 workgroups
+1 workgroups, 98304 KB = 0.336134 GB/s
+Testing size 131072 KB, 1 workgroups
+1 workgroups, 131072 KB = 0.333333 GB/s
+Testing size 196608 KB, 1 workgroups
+1 workgroups, 196608 KB = 0.325203 GB/s
+Testing size 262144 KB, 1 workgroups
+1 workgroups, 262144 KB = 0.322581 GB/s
+Testing size 393216 KB, 1 workgroups
+1 workgroups, 393216 KB = 0.330579 GB/s
+Testing size 524288 KB, 1 workgroups
+1 workgroups, 524288 KB = 0.322581 GB/s
+Testing size 786432 KB, 1 workgroups
+1 workgroups, 786432 KB = 0.322581 GB/s
+Testing size 1048576 KB, 1 workgroups
+1 workgroups, 1048576 KB = 0.325203 GB/s
+Testing size 1572832 KB, 1 workgroups
+1 workgroups, 1572832 KB = 0.320000 GB/s
+Testing size 2097152 KB, 1 workgroups
+1 workgroups, 2097152 KB = 0.333333 GB/s
+Testing size 3145728 KB, 1 workgroups
+1 workgroups, 3145728 KB = 0.325203 GB/s
+Testing size 4194304 KB, 1 workgroups
+1 workgroups, 4194304 KB = 0.333333 GB/s
+Testing size 4 KB, 2 workgroups
+2 workgroups, 4 KB = 1.441441 GB/s
+Testing size 8 KB, 2 workgroups
+2 workgroups, 8 KB = 1.441441 GB/s
+Testing size 12 KB, 2 workgroups
+2 workgroups, 12 KB = 1.441441 GB/s
+Testing size 16 KB, 2 workgroups
+2 workgroups, 16 KB = 1.428571 GB/s
+Testing size 20 KB, 2 workgroups
+2 workgroups, 20 KB = 1.441441 GB/s
+Testing size 24 KB, 2 workgroups
+2 workgroups, 24 KB = 1.441441 GB/s
+Testing size 28 KB, 2 workgroups
+2 workgroups, 28 KB = 1.441441 GB/s
+Testing size 32 KB, 2 workgroups
+2 workgroups, 32 KB = 1.441441 GB/s
+Testing size 40 KB, 2 workgroups
+2 workgroups, 40 KB = 1.259843 GB/s
+Testing size 48 KB, 2 workgroups
+2 workgroups, 48 KB = 1.300813 GB/s
+Testing size 56 KB, 2 workgroups
+2 workgroups, 56 KB = 1.300813 GB/s
+Testing size 64 KB, 2 workgroups
+2 workgroups, 64 KB = 1.280000 GB/s
+Testing size 80 KB, 2 workgroups
+2 workgroups, 80 KB = 1.259843 GB/s
+Testing size 96 KB, 2 workgroups
+2 workgroups, 96 KB = 1.269841 GB/s
+Testing size 112 KB, 2 workgroups
+2 workgroups, 112 KB = 1.280000 GB/s
+Testing size 128 KB, 2 workgroups
+2 workgroups, 128 KB = 1.322314 GB/s
+Testing size 192 KB, 2 workgroups
+2 workgroups, 192 KB = 1.311475 GB/s
+Testing size 256 KB, 2 workgroups
+2 workgroups, 256 KB = 1.290323 GB/s
+Testing size 384 KB, 2 workgroups
+2 workgroups, 384 KB = 1.066667 GB/s
+Testing size 448 KB, 2 workgroups
+2 workgroups, 448 KB = 1.045752 GB/s
+Testing size 512 KB, 2 workgroups
+2 workgroups, 512 KB = 1.073825 GB/s
+Testing size 768 KB, 2 workgroups
+2 workgroups, 768 KB = 1.059603 GB/s
+Testing size 1024 KB, 2 workgroups
+2 workgroups, 1024 KB = 1.088435 GB/s
+Testing size 1536 KB, 2 workgroups
+2 workgroups, 1536 KB = 1.045752 GB/s
+Testing size 2048 KB, 2 workgroups
+2 workgroups, 2048 KB = 1.073825 GB/s
+Testing size 3072 KB, 2 workgroups
+2 workgroups, 3072 KB = 1.052632 GB/s
+Testing size 4096 KB, 2 workgroups
+2 workgroups, 4096 KB = 1.038961 GB/s
+Testing size 6144 KB, 2 workgroups
+2 workgroups, 6144 KB = 0.824742 GB/s
+Testing size 8192 KB, 2 workgroups
+2 workgroups, 8192 KB = 0.851064 GB/s
+Testing size 12288 KB, 2 workgroups
+2 workgroups, 12288 KB = 0.833333 GB/s
+Testing size 16384 KB, 2 workgroups
+2 workgroups, 16384 KB = 0.833333 GB/s
+Testing size 20480 KB, 2 workgroups
+2 workgroups, 20480 KB = 0.851064 GB/s
+Testing size 24576 KB, 2 workgroups
+2 workgroups, 24576 KB = 0.851064 GB/s
+Testing size 32768 KB, 2 workgroups
+2 workgroups, 32768 KB = 0.842105 GB/s
+Testing size 36864 KB, 2 workgroups
+2 workgroups, 36864 KB = 0.842105 GB/s
+Testing size 40960 KB, 2 workgroups
+2 workgroups, 40960 KB = 0.833333 GB/s
+Testing size 49152 KB, 2 workgroups
+2 workgroups, 49152 KB = 0.833333 GB/s
+Testing size 57344 KB, 2 workgroups
+2 workgroups, 57344 KB = 0.869565 GB/s
+Testing size 65536 KB, 2 workgroups
+2 workgroups, 65536 KB = 0.800000 GB/s
+Testing size 98304 KB, 2 workgroups
+2 workgroups, 98304 KB = 0.666667 GB/s
+Testing size 131072 KB, 2 workgroups
+2 workgroups, 131072 KB = 0.655738 GB/s
+Testing size 196608 KB, 2 workgroups
+2 workgroups, 196608 KB = 0.650407 GB/s
+Testing size 262144 KB, 2 workgroups
+2 workgroups, 262144 KB = 0.650407 GB/s
+Testing size 393216 KB, 2 workgroups
+2 workgroups, 393216 KB = 0.645161 GB/s
+Testing size 524288 KB, 2 workgroups
+2 workgroups, 524288 KB = 0.650407 GB/s
+Testing size 786432 KB, 2 workgroups
+2 workgroups, 786432 KB = 0.645161 GB/s
+Testing size 1048576 KB, 2 workgroups
+2 workgroups, 1048576 KB = 0.655738 GB/s
+Testing size 1572832 KB, 2 workgroups
+2 workgroups, 1572832 KB = 0.650407 GB/s
+Testing size 2097152 KB, 2 workgroups
+2 workgroups, 2097152 KB = 0.655738 GB/s
+Testing size 3145728 KB, 2 workgroups
+2 workgroups, 3145728 KB = 0.650407 GB/s
+Testing size 4194304 KB, 2 workgroups
+2 workgroups, 4194304 KB = 0.645161 GB/s
+Testing size 4 KB, 3 workgroups
+3 workgroups, 4 KB = 2.162162 GB/s
+Testing size 8 KB, 3 workgroups
+3 workgroups, 8 KB = 2.162162 GB/s
+Testing size 12 KB, 3 workgroups
+3 workgroups, 12 KB = 2.142857 GB/s
+Testing size 16 KB, 3 workgroups
+3 workgroups, 16 KB = 2.162162 GB/s
+Testing size 20 KB, 3 workgroups
+3 workgroups, 20 KB = 2.162162 GB/s
+Testing size 24 KB, 3 workgroups
+3 workgroups, 24 KB = 2.162162 GB/s
+Testing size 28 KB, 3 workgroups
+3 workgroups, 28 KB = 2.162162 GB/s
+Testing size 32 KB, 3 workgroups
+3 workgroups, 32 KB = 2.162162 GB/s
+Testing size 40 KB, 3 workgroups
+3 workgroups, 40 KB = 1.920000 GB/s
+Testing size 48 KB, 3 workgroups
+3 workgroups, 48 KB = 1.889764 GB/s
+Testing size 56 KB, 3 workgroups
+3 workgroups, 56 KB = 1.920000 GB/s
+Testing size 64 KB, 3 workgroups
+3 workgroups, 64 KB = 1.875000 GB/s
+Testing size 80 KB, 3 workgroups
+3 workgroups, 80 KB = 1.951220 GB/s
+Testing size 96 KB, 3 workgroups
+3 workgroups, 96 KB = 1.967213 GB/s
+Testing size 112 KB, 3 workgroups
+3 workgroups, 112 KB = 1.889764 GB/s
+Testing size 128 KB, 3 workgroups
+3 workgroups, 128 KB = 1.920000 GB/s
+Testing size 192 KB, 3 workgroups
+3 workgroups, 192 KB = 1.889764 GB/s
+Testing size 256 KB, 3 workgroups
+3 workgroups, 256 KB = 1.935484 GB/s
+Testing size 384 KB, 3 workgroups
+3 workgroups, 384 KB = 1.589404 GB/s
+Testing size 448 KB, 3 workgroups
+3 workgroups, 448 KB = 1.568628 GB/s
+Testing size 512 KB, 3 workgroups
+3 workgroups, 512 KB = 1.589404 GB/s
+Testing size 768 KB, 3 workgroups
+3 workgroups, 768 KB = 1.578947 GB/s
+Testing size 1024 KB, 3 workgroups
+3 workgroups, 1024 KB = 1.600000 GB/s
+Testing size 1536 KB, 3 workgroups
+3 workgroups, 1536 KB = 1.578947 GB/s
+Testing size 2048 KB, 3 workgroups
+3 workgroups, 2048 KB = 1.558442 GB/s
+Testing size 3072 KB, 3 workgroups
+3 workgroups, 3072 KB = 1.578947 GB/s
+Testing size 4096 KB, 3 workgroups
+3 workgroups, 4096 KB = 1.558442 GB/s
+Testing size 6144 KB, 3 workgroups
+3 workgroups, 6144 KB = 1.348315 GB/s
+Testing size 8192 KB, 3 workgroups
+3 workgroups, 8192 KB = 1.379311 GB/s
+Testing size 12288 KB, 3 workgroups
+3 workgroups, 12288 KB = 1.250000 GB/s
+Testing size 16384 KB, 3 workgroups
+3 workgroups, 16384 KB = 1.263158 GB/s
+Testing size 20480 KB, 3 workgroups
+3 workgroups, 20480 KB = 1.363637 GB/s
+Testing size 24576 KB, 3 workgroups
+3 workgroups, 24576 KB = 1.290323 GB/s
+Testing size 32768 KB, 3 workgroups
+3 workgroups, 32768 KB = 1.263158 GB/s
+Testing size 36864 KB, 3 workgroups
+3 workgroups, 36864 KB = 1.276596 GB/s
+Testing size 40960 KB, 3 workgroups
+3 workgroups, 40960 KB = 1.250000 GB/s
+Testing size 49152 KB, 3 workgroups
+3 workgroups, 49152 KB = 1.276596 GB/s
+Testing size 57344 KB, 3 workgroups
+3 workgroups, 57344 KB = 1.304348 GB/s
+Testing size 65536 KB, 3 workgroups
+3 workgroups, 65536 KB = 1.224490 GB/s
+Testing size 98304 KB, 3 workgroups
+3 workgroups, 98304 KB = 1.000000 GB/s
+Testing size 131072 KB, 3 workgroups
+3 workgroups, 131072 KB = 0.991736 GB/s
+Testing size 196608 KB, 3 workgroups
+3 workgroups, 196608 KB = 0.975610 GB/s
+Testing size 262144 KB, 3 workgroups
+3 workgroups, 262144 KB = 0.983607 GB/s
+Testing size 393216 KB, 3 workgroups
+3 workgroups, 393216 KB = 0.983607 GB/s
+Testing size 524288 KB, 3 workgroups
+3 workgroups, 524288 KB = 0.967742 GB/s
+Testing size 786432 KB, 3 workgroups
+3 workgroups, 786432 KB = 0.983607 GB/s
+Testing size 1048576 KB, 3 workgroups
+3 workgroups, 1048576 KB = 0.975610 GB/s
+Testing size 1572832 KB, 3 workgroups
+3 workgroups, 1572832 KB = 0.991736 GB/s
+Testing size 2097152 KB, 3 workgroups
+3 workgroups, 2097152 KB = 0.983607 GB/s
+Testing size 3145728 KB, 3 workgroups
+3 workgroups, 3145728 KB = 0.975610 GB/s
+Testing size 4194304 KB, 3 workgroups
+3 workgroups, 4194304 KB = 0.983607 GB/s
+Testing size 4 KB, 4 workgroups
+4 workgroups, 4 KB = 2.882883 GB/s
+Testing size 8 KB, 4 workgroups
+4 workgroups, 8 KB = 2.857143 GB/s
+Testing size 12 KB, 4 workgroups
+4 workgroups, 12 KB = 2.882883 GB/s
+Testing size 16 KB, 4 workgroups
+4 workgroups, 16 KB = 2.882883 GB/s
+Testing size 20 KB, 4 workgroups
+4 workgroups, 20 KB = 2.882883 GB/s
+Testing size 24 KB, 4 workgroups
+4 workgroups, 24 KB = 2.882883 GB/s
+Testing size 28 KB, 4 workgroups
+4 workgroups, 28 KB = 2.882883 GB/s
+Testing size 32 KB, 4 workgroups
+4 workgroups, 32 KB = 2.882883 GB/s
+Testing size 40 KB, 4 workgroups
+4 workgroups, 40 KB = 2.539683 GB/s
+Testing size 48 KB, 4 workgroups
+4 workgroups, 48 KB = 2.539683 GB/s
+Testing size 56 KB, 4 workgroups
+4 workgroups, 56 KB = 2.500000 GB/s
+Testing size 64 KB, 4 workgroups
+4 workgroups, 64 KB = 2.539683 GB/s
+Testing size 80 KB, 4 workgroups
+4 workgroups, 80 KB = 2.560000 GB/s
+Testing size 96 KB, 4 workgroups
+4 workgroups, 96 KB = 2.539683 GB/s
+Testing size 112 KB, 4 workgroups
+4 workgroups, 112 KB = 2.580645 GB/s
+Testing size 128 KB, 4 workgroups
+4 workgroups, 128 KB = 2.519685 GB/s
+Testing size 192 KB, 4 workgroups
+4 workgroups, 192 KB = 2.601626 GB/s
+Testing size 256 KB, 4 workgroups
+4 workgroups, 256 KB = 2.519685 GB/s
+Testing size 384 KB, 4 workgroups
+4 workgroups, 384 KB = 2.162162 GB/s
+Testing size 448 KB, 4 workgroups
+4 workgroups, 448 KB = 2.091503 GB/s
+Testing size 512 KB, 4 workgroups
+4 workgroups, 512 KB = 2.222222 GB/s
+Testing size 768 KB, 4 workgroups
+4 workgroups, 768 KB = 2.091503 GB/s
+Testing size 1024 KB, 4 workgroups
+4 workgroups, 1024 KB = 2.133333 GB/s
+Testing size 1536 KB, 4 workgroups
+4 workgroups, 1536 KB = 2.105263 GB/s
+Testing size 2048 KB, 4 workgroups
+4 workgroups, 2048 KB = 2.064516 GB/s
+Testing size 3072 KB, 4 workgroups
+4 workgroups, 3072 KB = 2.091503 GB/s
+Testing size 4096 KB, 4 workgroups
+4 workgroups, 4096 KB = 2.105263 GB/s
+Testing size 6144 KB, 4 workgroups
+4 workgroups, 6144 KB = 1.882353 GB/s
+Testing size 8192 KB, 4 workgroups
+4 workgroups, 8192 KB = 1.797753 GB/s
+Testing size 12288 KB, 4 workgroups
+4 workgroups, 12288 KB = 1.777778 GB/s
+Testing size 16384 KB, 4 workgroups
+4 workgroups, 16384 KB = 1.684211 GB/s
+Testing size 20480 KB, 4 workgroups
+4 workgroups, 20480 KB = 1.777778 GB/s
+Testing size 24576 KB, 4 workgroups
+4 workgroups, 24576 KB = 1.702128 GB/s
+Testing size 32768 KB, 4 workgroups
+4 workgroups, 32768 KB = 1.684211 GB/s
+Testing size 36864 KB, 4 workgroups
+4 workgroups, 36864 KB = 1.702128 GB/s
+Testing size 40960 KB, 4 workgroups
+4 workgroups, 40960 KB = 1.684211 GB/s
+Testing size 49152 KB, 4 workgroups
+4 workgroups, 49152 KB = 1.666667 GB/s
+Testing size 57344 KB, 4 workgroups
+4 workgroups, 57344 KB = 1.739131 GB/s
+Testing size 65536 KB, 4 workgroups
+4 workgroups, 65536 KB = 1.666667 GB/s
+Testing size 98304 KB, 4 workgroups
+4 workgroups, 98304 KB = 1.290323 GB/s
+Testing size 131072 KB, 4 workgroups
+4 workgroups, 131072 KB = 1.333333 GB/s
+Testing size 196608 KB, 4 workgroups
+4 workgroups, 196608 KB = 1.311476 GB/s
+Testing size 262144 KB, 4 workgroups
+4 workgroups, 262144 KB = 1.322314 GB/s
+Testing size 393216 KB, 4 workgroups
+4 workgroups, 393216 KB = 1.311476 GB/s
+Testing size 524288 KB, 4 workgroups
+4 workgroups, 524288 KB = 1.311476 GB/s
+Testing size 786432 KB, 4 workgroups
+4 workgroups, 786432 KB = 1.300813 GB/s
+Testing size 1048576 KB, 4 workgroups
+4 workgroups, 1048576 KB = 1.311476 GB/s
+Testing size 1572832 KB, 4 workgroups
+4 workgroups, 1572832 KB = 1.311476 GB/s
+Testing size 2097152 KB, 4 workgroups
+4 workgroups, 2097152 KB = 1.311476 GB/s
+Testing size 3145728 KB, 4 workgroups
+4 workgroups, 3145728 KB = 1.300813 GB/s
+Testing size 4194304 KB, 4 workgroups
+4 workgroups, 4194304 KB = 1.311476 GB/s
+Testing size 4 KB, 5 workgroups
+5 workgroups, 4 KB = 3.571429 GB/s
+Testing size 8 KB, 5 workgroups
+5 workgroups, 8 KB = 3.603604 GB/s
+Testing size 12 KB, 5 workgroups
+5 workgroups, 12 KB = 3.603604 GB/s
+Testing size 16 KB, 5 workgroups
+5 workgroups, 16 KB = 3.603604 GB/s
+Testing size 20 KB, 5 workgroups
+5 workgroups, 20 KB = 3.603604 GB/s
+Testing size 24 KB, 5 workgroups
+5 workgroups, 24 KB = 3.603604 GB/s
+Testing size 28 KB, 5 workgroups
+5 workgroups, 28 KB = 3.603604 GB/s
+Testing size 32 KB, 5 workgroups
+5 workgroups, 32 KB = 3.603604 GB/s
+Testing size 40 KB, 5 workgroups
+5 workgroups, 40 KB = 3.252033 GB/s
+Testing size 48 KB, 5 workgroups
+5 workgroups, 48 KB = 3.149606 GB/s
+Testing size 56 KB, 5 workgroups
+5 workgroups, 56 KB = 3.200000 GB/s
+Testing size 64 KB, 5 workgroups
+5 workgroups, 64 KB = 3.200000 GB/s
+Testing size 80 KB, 5 workgroups
+5 workgroups, 80 KB = 3.149606 GB/s
+Testing size 96 KB, 5 workgroups
+5 workgroups, 96 KB = 3.225807 GB/s
+Testing size 112 KB, 5 workgroups
+5 workgroups, 112 KB = 3.200000 GB/s
+Testing size 128 KB, 5 workgroups
+5 workgroups, 128 KB = 3.149606 GB/s
+Testing size 192 KB, 5 workgroups
+5 workgroups, 192 KB = 3.200000 GB/s
+Testing size 256 KB, 5 workgroups
+5 workgroups, 256 KB = 3.174603 GB/s
+Testing size 384 KB, 5 workgroups
+5 workgroups, 384 KB = 2.631579 GB/s
+Testing size 448 KB, 5 workgroups
+5 workgroups, 448 KB = 2.721089 GB/s
+Testing size 512 KB, 5 workgroups
+5 workgroups, 512 KB = 2.758621 GB/s
+Testing size 768 KB, 5 workgroups
+5 workgroups, 768 KB = 2.614379 GB/s
+Testing size 1024 KB, 5 workgroups
+5 workgroups, 1024 KB = 2.702703 GB/s
+Testing size 1536 KB, 5 workgroups
+5 workgroups, 1536 KB = 2.649007 GB/s
+Testing size 2048 KB, 5 workgroups
+5 workgroups, 2048 KB = 2.614379 GB/s
+Testing size 3072 KB, 5 workgroups
+5 workgroups, 3072 KB = 2.684564 GB/s
+Testing size 4096 KB, 5 workgroups
+5 workgroups, 4096 KB = 2.631579 GB/s
+Testing size 6144 KB, 5 workgroups
+5 workgroups, 6144 KB = 2.380953 GB/s
+Testing size 8192 KB, 5 workgroups
+5 workgroups, 8192 KB = 2.325582 GB/s
+Testing size 12288 KB, 5 workgroups
+5 workgroups, 12288 KB = 2.173913 GB/s
+Testing size 16384 KB, 5 workgroups
+5 workgroups, 16384 KB = 2.127660 GB/s
+Testing size 20480 KB, 5 workgroups
+5 workgroups, 20480 KB = 2.272727 GB/s
+Testing size 24576 KB, 5 workgroups
+5 workgroups, 24576 KB = 2.150538 GB/s
+Testing size 32768 KB, 5 workgroups
+5 workgroups, 32768 KB = 2.061856 GB/s
+Testing size 36864 KB, 5 workgroups
+5 workgroups, 36864 KB = 2.105263 GB/s
+Testing size 40960 KB, 5 workgroups
+5 workgroups, 40960 KB = 2.127660 GB/s
+Testing size 49152 KB, 5 workgroups
+5 workgroups, 49152 KB = 2.083333 GB/s
+Testing size 57344 KB, 5 workgroups
+5 workgroups, 57344 KB = 2.150538 GB/s
+Testing size 65536 KB, 5 workgroups
+5 workgroups, 65536 KB = 2.000000 GB/s
+Testing size 98304 KB, 5 workgroups
+5 workgroups, 98304 KB = 1.666667 GB/s
+Testing size 131072 KB, 5 workgroups
+5 workgroups, 131072 KB = 1.626016 GB/s
+Testing size 196608 KB, 5 workgroups
+5 workgroups, 196608 KB = 1.652893 GB/s
+Testing size 262144 KB, 5 workgroups
+5 workgroups, 262144 KB = 1.639344 GB/s
+Testing size 393216 KB, 5 workgroups
+5 workgroups, 393216 KB = 1.639344 GB/s
+Testing size 524288 KB, 5 workgroups
+5 workgroups, 524288 KB = 1.652893 GB/s
+Testing size 786432 KB, 5 workgroups
+5 workgroups, 786432 KB = 1.639344 GB/s
+Testing size 1048576 KB, 5 workgroups
+5 workgroups, 1048576 KB = 1.626016 GB/s
+Testing size 1572832 KB, 5 workgroups
+5 workgroups, 1572832 KB = 1.639344 GB/s
+Testing size 2097152 KB, 5 workgroups
+5 workgroups, 2097152 KB = 1.639344 GB/s
+Testing size 3145728 KB, 5 workgroups
+5 workgroups, 3145728 KB = 1.639344 GB/s
+Testing size 4194304 KB, 5 workgroups
+5 workgroups, 4194304 KB = 1.639344 GB/s
+Testing size 4 KB, 6 workgroups
+6 workgroups, 4 KB = 4.324325 GB/s
+Testing size 8 KB, 6 workgroups
+6 workgroups, 8 KB = 4.324325 GB/s
+Testing size 12 KB, 6 workgroups
+6 workgroups, 12 KB = 4.324325 GB/s
+Testing size 16 KB, 6 workgroups
+6 workgroups, 16 KB = 4.324325 GB/s
+Testing size 20 KB, 6 workgroups
+6 workgroups, 20 KB = 4.324325 GB/s
+Testing size 24 KB, 6 workgroups
+6 workgroups, 24 KB = 4.324325 GB/s
+Testing size 28 KB, 6 workgroups
+6 workgroups, 28 KB = 4.324325 GB/s
+Testing size 32 KB, 6 workgroups
+6 workgroups, 32 KB = 4.324325 GB/s
+Testing size 40 KB, 6 workgroups
+6 workgroups, 40 KB = 3.840000 GB/s
+Testing size 48 KB, 6 workgroups
+6 workgroups, 48 KB = 3.870968 GB/s
+Testing size 56 KB, 6 workgroups
+6 workgroups, 56 KB = 3.779528 GB/s
+Testing size 64 KB, 6 workgroups
+6 workgroups, 64 KB = 3.809524 GB/s
+Testing size 80 KB, 6 workgroups
+6 workgroups, 80 KB = 3.779528 GB/s
+Testing size 96 KB, 6 workgroups
+6 workgroups, 96 KB = 4.000000 GB/s
+Testing size 112 KB, 6 workgroups
+6 workgroups, 112 KB = 3.840000 GB/s
+Testing size 128 KB, 6 workgroups
+6 workgroups, 128 KB = 3.779528 GB/s
+Testing size 192 KB, 6 workgroups
+6 workgroups, 192 KB = 3.840000 GB/s
+Testing size 256 KB, 6 workgroups
+6 workgroups, 256 KB = 3.779528 GB/s
+Testing size 384 KB, 6 workgroups
+6 workgroups, 384 KB = 3.178808 GB/s
+Testing size 448 KB, 6 workgroups
+6 workgroups, 448 KB = 3.265306 GB/s
+Testing size 512 KB, 6 workgroups
+6 workgroups, 512 KB = 3.116883 GB/s
+Testing size 768 KB, 6 workgroups
+6 workgroups, 768 KB = 3.137255 GB/s
+Testing size 1024 KB, 6 workgroups
+6 workgroups, 1024 KB = 3.200000 GB/s
+Testing size 1536 KB, 6 workgroups
+6 workgroups, 1536 KB = 3.178808 GB/s
+Testing size 2048 KB, 6 workgroups
+6 workgroups, 2048 KB = 3.243243 GB/s
+Testing size 3072 KB, 6 workgroups
+6 workgroups, 3072 KB = 3.137255 GB/s
+Testing size 4096 KB, 6 workgroups
+6 workgroups, 4096 KB = 3.116884 GB/s
+Testing size 6144 KB, 6 workgroups
+6 workgroups, 6144 KB = 2.758621 GB/s
+Testing size 8192 KB, 6 workgroups
+6 workgroups, 8192 KB = 2.696630 GB/s
+Testing size 12288 KB, 6 workgroups
+6 workgroups, 12288 KB = 2.666667 GB/s
+Testing size 16384 KB, 6 workgroups
+6 workgroups, 16384 KB = 2.526316 GB/s
+Testing size 20480 KB, 6 workgroups
+6 workgroups, 20480 KB = 2.500000 GB/s
+Testing size 24576 KB, 6 workgroups
+6 workgroups, 24576 KB = 2.500000 GB/s
+Testing size 32768 KB, 6 workgroups
+6 workgroups, 32768 KB = 2.500000 GB/s
+Testing size 36864 KB, 6 workgroups
+6 workgroups, 36864 KB = 2.580646 GB/s
+Testing size 40960 KB, 6 workgroups
+6 workgroups, 40960 KB = 2.526316 GB/s
+Testing size 49152 KB, 6 workgroups
+6 workgroups, 49152 KB = 2.580646 GB/s
+Testing size 57344 KB, 6 workgroups
+6 workgroups, 57344 KB = 2.526316 GB/s
+Testing size 65536 KB, 6 workgroups
+6 workgroups, 65536 KB = 2.448980 GB/s
+Testing size 98304 KB, 6 workgroups
+6 workgroups, 98304 KB = 1.951220 GB/s
+Testing size 131072 KB, 6 workgroups
+6 workgroups, 131072 KB = 1.967214 GB/s
+Testing size 196608 KB, 6 workgroups
+6 workgroups, 196608 KB = 1.967214 GB/s
+Testing size 262144 KB, 6 workgroups
+6 workgroups, 262144 KB = 1.967214 GB/s
+Testing size 393216 KB, 6 workgroups
+6 workgroups, 393216 KB = 1.951220 GB/s
+Testing size 524288 KB, 6 workgroups
+6 workgroups, 524288 KB = 1.983471 GB/s
+Testing size 786432 KB, 6 workgroups
+6 workgroups, 786432 KB = 1.967214 GB/s
+Testing size 1048576 KB, 6 workgroups
+6 workgroups, 1048576 KB = 1.951220 GB/s
+Testing size 1572832 KB, 6 workgroups
+6 workgroups, 1572832 KB = 1.967214 GB/s
+Testing size 2097152 KB, 6 workgroups
+6 workgroups, 2097152 KB = 1.967214 GB/s
+Testing size 3145728 KB, 6 workgroups
+6 workgroups, 3145728 KB = 1.983471 GB/s
+Testing size 4194304 KB, 6 workgroups
+6 workgroups, 4194304 KB = 1.967214 GB/s
+Testing size 4 KB, 7 workgroups
+7 workgroups, 4 KB = 5.045045 GB/s
+Testing size 8 KB, 7 workgroups
+7 workgroups, 8 KB = 5.045045 GB/s
+Testing size 12 KB, 7 workgroups
+7 workgroups, 12 KB = 5.045045 GB/s
+Testing size 16 KB, 7 workgroups
+7 workgroups, 16 KB = 5.045045 GB/s
+Testing size 20 KB, 7 workgroups
+7 workgroups, 20 KB = 5.045045 GB/s
+Testing size 24 KB, 7 workgroups
+7 workgroups, 24 KB = 5.045045 GB/s
+Testing size 28 KB, 7 workgroups
+7 workgroups, 28 KB = 5.000000 GB/s
+Testing size 32 KB, 7 workgroups
+7 workgroups, 32 KB = 5.045045 GB/s
+Testing size 40 KB, 7 workgroups
+7 workgroups, 40 KB = 4.409449 GB/s
+Testing size 48 KB, 7 workgroups
+7 workgroups, 48 KB = 4.516129 GB/s
+Testing size 56 KB, 7 workgroups
+7 workgroups, 56 KB = 4.552845 GB/s
+Testing size 64 KB, 7 workgroups
+7 workgroups, 64 KB = 4.480000 GB/s
+Testing size 80 KB, 7 workgroups
+7 workgroups, 80 KB = 4.444445 GB/s
+Testing size 96 KB, 7 workgroups
+7 workgroups, 96 KB = 4.409449 GB/s
+Testing size 112 KB, 7 workgroups
+7 workgroups, 112 KB = 4.409449 GB/s
+Testing size 128 KB, 7 workgroups
+7 workgroups, 128 KB = 4.516129 GB/s
+Testing size 192 KB, 7 workgroups
+7 workgroups, 192 KB = 4.409449 GB/s
+Testing size 256 KB, 7 workgroups
+7 workgroups, 256 KB = 4.444445 GB/s
+Testing size 384 KB, 7 workgroups
+7 workgroups, 384 KB = 3.708609 GB/s
+Testing size 448 KB, 7 workgroups
+7 workgroups, 448 KB = 3.809524 GB/s
+Testing size 512 KB, 7 workgroups
+7 workgroups, 512 KB = 3.733333 GB/s
+Testing size 768 KB, 7 workgroups
+7 workgroups, 768 KB = 3.684211 GB/s
+Testing size 1024 KB, 7 workgroups
+7 workgroups, 1024 KB = 3.758389 GB/s
+Testing size 1536 KB, 7 workgroups
+7 workgroups, 1536 KB = 3.660131 GB/s
+Testing size 2048 KB, 7 workgroups
+7 workgroups, 2048 KB = 3.708609 GB/s
+Testing size 3072 KB, 7 workgroups
+7 workgroups, 3072 KB = 3.636364 GB/s
+Testing size 4096 KB, 7 workgroups
+7 workgroups, 4096 KB = 3.733334 GB/s
+Testing size 6144 KB, 7 workgroups
+7 workgroups, 6144 KB = 3.333334 GB/s
+Testing size 8192 KB, 7 workgroups
+7 workgroups, 8192 KB = 3.255814 GB/s
+Testing size 12288 KB, 7 workgroups
+7 workgroups, 12288 KB = 3.076923 GB/s
+Testing size 16384 KB, 7 workgroups
+7 workgroups, 16384 KB = 2.916667 GB/s
+Testing size 20480 KB, 7 workgroups
+7 workgroups, 20480 KB = 3.076923 GB/s
+Testing size 24576 KB, 7 workgroups
+7 workgroups, 24576 KB = 3.010753 GB/s
+Testing size 32768 KB, 7 workgroups
+7 workgroups, 32768 KB = 2.916667 GB/s
+Testing size 36864 KB, 7 workgroups
+7 workgroups, 36864 KB = 3.010753 GB/s
+Testing size 40960 KB, 7 workgroups
+7 workgroups, 40960 KB = 2.947369 GB/s
+Testing size 49152 KB, 7 workgroups
+7 workgroups, 49152 KB = 3.010753 GB/s
+Testing size 57344 KB, 7 workgroups
+7 workgroups, 57344 KB = 2.978724 GB/s
+Testing size 65536 KB, 7 workgroups
+7 workgroups, 65536 KB = 2.857143 GB/s
+Testing size 98304 KB, 7 workgroups
+7 workgroups, 98304 KB = 2.295082 GB/s
+Testing size 131072 KB, 7 workgroups
+7 workgroups, 131072 KB = 2.295082 GB/s
+Testing size 196608 KB, 7 workgroups
+7 workgroups, 196608 KB = 2.295082 GB/s
+Testing size 262144 KB, 7 workgroups
+7 workgroups, 262144 KB = 2.295082 GB/s
+Testing size 393216 KB, 7 workgroups
+7 workgroups, 393216 KB = 2.295082 GB/s
+Testing size 524288 KB, 7 workgroups
+7 workgroups, 524288 KB = 2.295082 GB/s
+Testing size 786432 KB, 7 workgroups
+7 workgroups, 786432 KB = 2.276423 GB/s
+Testing size 1048576 KB, 7 workgroups
+7 workgroups, 1048576 KB = 2.295082 GB/s
+Testing size 1572832 KB, 7 workgroups
+7 workgroups, 1572832 KB = 2.276423 GB/s
+Testing size 2097152 KB, 7 workgroups
+7 workgroups, 2097152 KB = 2.276423 GB/s
+Testing size 3145728 KB, 7 workgroups
+7 workgroups, 3145728 KB = 2.295082 GB/s
+Testing size 4194304 KB, 7 workgroups
+7 workgroups, 4194304 KB = 2.276423 GB/s
+Testing size 4 KB, 8 workgroups
+8 workgroups, 4 KB = 5.765766 GB/s
+Testing size 8 KB, 8 workgroups
+8 workgroups, 8 KB = 5.765766 GB/s
+Testing size 12 KB, 8 workgroups
+8 workgroups, 12 KB = 5.765766 GB/s
+Testing size 16 KB, 8 workgroups
+8 workgroups, 16 KB = 5.765766 GB/s
+Testing size 20 KB, 8 workgroups
+8 workgroups, 20 KB = 5.765766 GB/s
+Testing size 24 KB, 8 workgroups
+8 workgroups, 24 KB = 5.714286 GB/s
+Testing size 28 KB, 8 workgroups
+8 workgroups, 28 KB = 5.765766 GB/s
+Testing size 32 KB, 8 workgroups
+8 workgroups, 32 KB = 5.765766 GB/s
+Testing size 40 KB, 8 workgroups
+8 workgroups, 40 KB = 5.289256 GB/s
+Testing size 48 KB, 8 workgroups
+8 workgroups, 48 KB = 5.039370 GB/s
+Testing size 56 KB, 8 workgroups
+8 workgroups, 56 KB = 5.245902 GB/s
+Testing size 64 KB, 8 workgroups
+8 workgroups, 64 KB = 5.039370 GB/s
+Testing size 80 KB, 8 workgroups
+8 workgroups, 80 KB = 5.079365 GB/s
+Testing size 96 KB, 8 workgroups
+8 workgroups, 96 KB = 5.000000 GB/s
+Testing size 112 KB, 8 workgroups
+8 workgroups, 112 KB = 5.039370 GB/s
+Testing size 128 KB, 8 workgroups
+8 workgroups, 128 KB = 5.079365 GB/s
+Testing size 192 KB, 8 workgroups
+8 workgroups, 192 KB = 5.039370 GB/s
+Testing size 256 KB, 8 workgroups
+8 workgroups, 256 KB = 5.039370 GB/s
+Testing size 384 KB, 8 workgroups
+8 workgroups, 384 KB = 4.266667 GB/s
+Testing size 448 KB, 8 workgroups
+8 workgroups, 448 KB = 4.413793 GB/s
+Testing size 512 KB, 8 workgroups
+8 workgroups, 512 KB = 4.353742 GB/s
+Testing size 768 KB, 8 workgroups
+8 workgroups, 768 KB = 4.183007 GB/s
+Testing size 1024 KB, 8 workgroups
+8 workgroups, 1024 KB = 4.210526 GB/s
+Testing size 1536 KB, 8 workgroups
+8 workgroups, 1536 KB = 4.183007 GB/s
+Testing size 2048 KB, 8 workgroups
+8 workgroups, 2048 KB = 4.210526 GB/s
+Testing size 3072 KB, 8 workgroups
+8 workgroups, 3072 KB = 4.266667 GB/s
+Testing size 4096 KB, 8 workgroups
+8 workgroups, 4096 KB = 4.155845 GB/s
+Testing size 6144 KB, 8 workgroups
+8 workgroups, 6144 KB = 3.902439 GB/s
+Testing size 8192 KB, 8 workgroups
+8 workgroups, 8192 KB = 3.764706 GB/s
+Testing size 12288 KB, 8 workgroups
+8 workgroups, 12288 KB = 3.516484 GB/s
+Testing size 16384 KB, 8 workgroups
+8 workgroups, 16384 KB = 3.516484 GB/s
+Testing size 20480 KB, 8 workgroups
+8 workgroups, 20480 KB = 3.404256 GB/s
+Testing size 24576 KB, 8 workgroups
+8 workgroups, 24576 KB = 3.333334 GB/s
+Testing size 32768 KB, 8 workgroups
+8 workgroups, 32768 KB = 3.333334 GB/s
+Testing size 36864 KB, 8 workgroups
+8 workgroups, 36864 KB = 3.478261 GB/s
+Testing size 40960 KB, 8 workgroups
+8 workgroups, 40960 KB = 3.404256 GB/s
+Testing size 49152 KB, 8 workgroups
+8 workgroups, 49152 KB = 3.368421 GB/s
+Testing size 57344 KB, 8 workgroups
+8 workgroups, 57344 KB = 3.404256 GB/s
+Testing size 65536 KB, 8 workgroups
+8 workgroups, 65536 KB = 3.298969 GB/s
+Testing size 98304 KB, 8 workgroups
+8 workgroups, 98304 KB = 2.666667 GB/s
+Testing size 131072 KB, 8 workgroups
+8 workgroups, 131072 KB = 2.644628 GB/s
+Testing size 196608 KB, 8 workgroups
+8 workgroups, 196608 KB = 2.622951 GB/s
+Testing size 262144 KB, 8 workgroups
+8 workgroups, 262144 KB = 2.644628 GB/s
+Testing size 393216 KB, 8 workgroups
+8 workgroups, 393216 KB = 2.622951 GB/s
+Testing size 524288 KB, 8 workgroups
+8 workgroups, 524288 KB = 2.622951 GB/s
+Testing size 786432 KB, 8 workgroups
+8 workgroups, 786432 KB = 2.622951 GB/s
+Testing size 1048576 KB, 8 workgroups
+8 workgroups, 1048576 KB = 2.622951 GB/s
+Testing size 1572832 KB, 8 workgroups
+8 workgroups, 1572832 KB = 2.622951 GB/s
+Testing size 2097152 KB, 8 workgroups
+8 workgroups, 2097152 KB = 2.601626 GB/s
+Testing size 3145728 KB, 8 workgroups
+8 workgroups, 3145728 KB = 2.622951 GB/s
+Testing size 4194304 KB, 8 workgroups
+8 workgroups, 4194304 KB = 2.622951 GB/s
+Testing size 4 KB, 9 workgroups
+9 workgroups, 4 KB = 6.486487 GB/s
+Testing size 8 KB, 9 workgroups
+9 workgroups, 8 KB = 6.486487 GB/s
+Testing size 12 KB, 9 workgroups
+9 workgroups, 12 KB = 6.486487 GB/s
+Testing size 16 KB, 9 workgroups
+9 workgroups, 16 KB = 6.486487 GB/s
+Testing size 20 KB, 9 workgroups
+9 workgroups, 20 KB = 6.428572 GB/s
+Testing size 24 KB, 9 workgroups
+9 workgroups, 24 KB = 6.486487 GB/s
+Testing size 28 KB, 9 workgroups
+9 workgroups, 28 KB = 6.486487 GB/s
+Testing size 32 KB, 9 workgroups
+9 workgroups, 32 KB = 6.486487 GB/s
+Testing size 40 KB, 9 workgroups
+9 workgroups, 40 KB = 5.901640 GB/s
+Testing size 48 KB, 9 workgroups
+9 workgroups, 48 KB = 5.669292 GB/s
+Testing size 56 KB, 9 workgroups
+9 workgroups, 56 KB = 5.714286 GB/s
+Testing size 64 KB, 9 workgroups
+9 workgroups, 64 KB = 5.669292 GB/s
+Testing size 80 KB, 9 workgroups
+9 workgroups, 80 KB = 5.669292 GB/s
+Testing size 96 KB, 9 workgroups
+9 workgroups, 96 KB = 5.714286 GB/s
+Testing size 112 KB, 9 workgroups
+9 workgroups, 112 KB = 5.669292 GB/s
+Testing size 128 KB, 9 workgroups
+9 workgroups, 128 KB = 5.669292 GB/s
+Testing size 192 KB, 9 workgroups
+9 workgroups, 192 KB = 5.669292 GB/s
+Testing size 256 KB, 9 workgroups
+9 workgroups, 256 KB = 5.714286 GB/s
+Testing size 384 KB, 9 workgroups
+9 workgroups, 384 KB = 4.736843 GB/s
+Testing size 448 KB, 9 workgroups
+9 workgroups, 448 KB = 4.931507 GB/s
+Testing size 512 KB, 9 workgroups
+9 workgroups, 512 KB = 4.897960 GB/s
+Testing size 768 KB, 9 workgroups
+9 workgroups, 768 KB = 4.800000 GB/s
+Testing size 1024 KB, 9 workgroups
+9 workgroups, 1024 KB = 4.965518 GB/s
+Testing size 1536 KB, 9 workgroups
+9 workgroups, 1536 KB = 4.736843 GB/s
+Testing size 2048 KB, 9 workgroups
+9 workgroups, 2048 KB = 4.768212 GB/s
+Testing size 3072 KB, 9 workgroups
+9 workgroups, 3072 KB = 4.675325 GB/s
+Testing size 4096 KB, 9 workgroups
+9 workgroups, 4096 KB = 4.736843 GB/s
+Testing size 6144 KB, 9 workgroups
+9 workgroups, 6144 KB = 4.235294 GB/s
+Testing size 8192 KB, 9 workgroups
+9 workgroups, 8192 KB = 4.186047 GB/s
+Testing size 12288 KB, 9 workgroups
+9 workgroups, 12288 KB = 4.044944 GB/s
+Testing size 16384 KB, 9 workgroups
+9 workgroups, 16384 KB = 3.956044 GB/s
+Testing size 20480 KB, 9 workgroups
+9 workgroups, 20480 KB = 3.870968 GB/s
+Testing size 24576 KB, 9 workgroups
+9 workgroups, 24576 KB = 3.829787 GB/s
+Testing size 32768 KB, 9 workgroups
+9 workgroups, 32768 KB = 3.750000 GB/s
+Testing size 36864 KB, 9 workgroups
+9 workgroups, 36864 KB = 3.829787 GB/s
+Testing size 40960 KB, 9 workgroups
+9 workgroups, 40960 KB = 3.750000 GB/s
+Testing size 49152 KB, 9 workgroups
+9 workgroups, 49152 KB = 3.829787 GB/s
+Testing size 57344 KB, 9 workgroups
+9 workgroups, 57344 KB = 3.750000 GB/s
+Testing size 65536 KB, 9 workgroups
+9 workgroups, 65536 KB = 3.636364 GB/s
+Testing size 98304 KB, 9 workgroups
+9 workgroups, 98304 KB = 2.926830 GB/s
+Testing size 131072 KB, 9 workgroups
+9 workgroups, 131072 KB = 2.950820 GB/s
+Testing size 196608 KB, 9 workgroups
+9 workgroups, 196608 KB = 2.950820 GB/s
+Testing size 262144 KB, 9 workgroups
+9 workgroups, 262144 KB = 2.950820 GB/s
+Testing size 393216 KB, 9 workgroups
+9 workgroups, 393216 KB = 2.950820 GB/s
+Testing size 524288 KB, 9 workgroups
+9 workgroups, 524288 KB = 2.950820 GB/s
+Testing size 786432 KB, 9 workgroups
+9 workgroups, 786432 KB = 2.950820 GB/s
+Testing size 1048576 KB, 9 workgroups
+9 workgroups, 1048576 KB = 2.926830 GB/s
+Testing size 1572832 KB, 9 workgroups
+9 workgroups, 1572832 KB = 2.950820 GB/s
+Testing size 2097152 KB, 9 workgroups
+9 workgroups, 2097152 KB = 2.950820 GB/s
+Testing size 3145728 KB, 9 workgroups
+9 workgroups, 3145728 KB = 2.950820 GB/s
+Testing size 4194304 KB, 9 workgroups
+9 workgroups, 4194304 KB = 2.950820 GB/s
+Testing size 4 KB, 10 workgroups
+10 workgroups, 4 KB = 7.207208 GB/s
+Testing size 8 KB, 10 workgroups
+10 workgroups, 8 KB = 7.207208 GB/s
+Testing size 12 KB, 10 workgroups
+10 workgroups, 12 KB = 7.207208 GB/s
+Testing size 16 KB, 10 workgroups
+10 workgroups, 16 KB = 7.142858 GB/s
+Testing size 20 KB, 10 workgroups
+10 workgroups, 20 KB = 7.207208 GB/s
+Testing size 24 KB, 10 workgroups
+10 workgroups, 24 KB = 7.207208 GB/s
+Testing size 28 KB, 10 workgroups
+10 workgroups, 28 KB = 7.207208 GB/s
+Testing size 32 KB, 10 workgroups
+10 workgroups, 32 KB = 7.207208 GB/s
+Testing size 40 KB, 10 workgroups
+10 workgroups, 40 KB = 6.349207 GB/s
+Testing size 48 KB, 10 workgroups
+10 workgroups, 48 KB = 6.451613 GB/s
+Testing size 56 KB, 10 workgroups
+10 workgroups, 56 KB = 6.349207 GB/s
+Testing size 64 KB, 10 workgroups
+10 workgroups, 64 KB = 6.250000 GB/s
+Testing size 80 KB, 10 workgroups
+10 workgroups, 80 KB = 6.299213 GB/s
+Testing size 96 KB, 10 workgroups
+10 workgroups, 96 KB = 6.299213 GB/s
+Testing size 112 KB, 10 workgroups
+10 workgroups, 112 KB = 6.299213 GB/s
+Testing size 128 KB, 10 workgroups
+10 workgroups, 128 KB = 6.299213 GB/s
+Testing size 192 KB, 10 workgroups
+10 workgroups, 192 KB = 6.349207 GB/s
+Testing size 256 KB, 10 workgroups
+10 workgroups, 256 KB = 6.299213 GB/s
+Testing size 384 KB, 10 workgroups
+10 workgroups, 384 KB = 5.263158 GB/s
+Testing size 448 KB, 10 workgroups
+10 workgroups, 448 KB = 5.442177 GB/s
+Testing size 512 KB, 10 workgroups
+10 workgroups, 512 KB = 5.405406 GB/s
+Testing size 768 KB, 10 workgroups
+10 workgroups, 768 KB = 5.333334 GB/s
+Testing size 1024 KB, 10 workgroups
+10 workgroups, 1024 KB = 5.333334 GB/s
+Testing size 1536 KB, 10 workgroups
+10 workgroups, 1536 KB = 5.298014 GB/s
+Testing size 2048 KB, 10 workgroups
+10 workgroups, 2048 KB = 5.333334 GB/s
+Testing size 3072 KB, 10 workgroups
+10 workgroups, 3072 KB = 5.405406 GB/s
+Testing size 4096 KB, 10 workgroups
+10 workgroups, 4096 KB = 5.194806 GB/s
+Testing size 6144 KB, 10 workgroups
+10 workgroups, 6144 KB = 4.597702 GB/s
+Testing size 8192 KB, 10 workgroups
+10 workgroups, 8192 KB = 4.705883 GB/s
+Testing size 12288 KB, 10 workgroups
+10 workgroups, 12288 KB = 4.494382 GB/s
+Testing size 16384 KB, 10 workgroups
+10 workgroups, 16384 KB = 4.255320 GB/s
+Testing size 20480 KB, 10 workgroups
+10 workgroups, 20480 KB = 4.255320 GB/s
+Testing size 24576 KB, 10 workgroups
+10 workgroups, 24576 KB = 4.210526 GB/s
+Testing size 32768 KB, 10 workgroups
+10 workgroups, 32768 KB = 4.166667 GB/s
+Testing size 36864 KB, 10 workgroups
+10 workgroups, 36864 KB = 4.255320 GB/s
+Testing size 40960 KB, 10 workgroups
+10 workgroups, 40960 KB = 4.210526 GB/s
+Testing size 49152 KB, 10 workgroups
+10 workgroups, 49152 KB = 4.255320 GB/s
+Testing size 57344 KB, 10 workgroups
+10 workgroups, 57344 KB = 4.166667 GB/s
+Testing size 65536 KB, 10 workgroups
+10 workgroups, 65536 KB = 3.846154 GB/s
+Testing size 98304 KB, 10 workgroups
+10 workgroups, 98304 KB = 3.333333 GB/s
+Testing size 131072 KB, 10 workgroups
+10 workgroups, 131072 KB = 3.305785 GB/s
+Testing size 196608 KB, 10 workgroups
+10 workgroups, 196608 KB = 3.278689 GB/s
+Testing size 262144 KB, 10 workgroups
+10 workgroups, 262144 KB = 3.278689 GB/s
+Testing size 393216 KB, 10 workgroups
+10 workgroups, 393216 KB = 3.278689 GB/s
+Testing size 524288 KB, 10 workgroups
+10 workgroups, 524288 KB = 3.305785 GB/s
+Testing size 786432 KB, 10 workgroups
+10 workgroups, 786432 KB = 3.278689 GB/s
+Testing size 1048576 KB, 10 workgroups
+10 workgroups, 1048576 KB = 3.305785 GB/s
+Testing size 1572832 KB, 10 workgroups
+10 workgroups, 1572832 KB = 3.278689 GB/s
+Testing size 2097152 KB, 10 workgroups
+10 workgroups, 2097152 KB = 3.278689 GB/s
+Testing size 3145728 KB, 10 workgroups
+10 workgroups, 3145728 KB = 3.278689 GB/s
+Testing size 4194304 KB, 10 workgroups
+10 workgroups, 4194304 KB = 3.278689 GB/s
+Testing size 4 KB, 11 workgroups
+11 workgroups, 4 KB = 7.927928 GB/s
+Testing size 8 KB, 11 workgroups
+11 workgroups, 8 KB = 7.927928 GB/s
+Testing size 12 KB, 11 workgroups
+11 workgroups, 12 KB = 7.857143 GB/s
+Testing size 16 KB, 11 workgroups
+11 workgroups, 16 KB = 7.927928 GB/s
+Testing size 20 KB, 11 workgroups
+11 workgroups, 20 KB = 7.927928 GB/s
+Testing size 24 KB, 11 workgroups
+11 workgroups, 24 KB = 7.927928 GB/s
+Testing size 28 KB, 11 workgroups
+11 workgroups, 28 KB = 7.927928 GB/s
+Testing size 32 KB, 11 workgroups
+11 workgroups, 32 KB = 7.927928 GB/s
+Testing size 40 KB, 11 workgroups
+11 workgroups, 40 KB = 6.984128 GB/s
+Testing size 48 KB, 11 workgroups
+11 workgroups, 48 KB = 7.040000 GB/s
+Testing size 56 KB, 11 workgroups
+11 workgroups, 56 KB = 6.875000 GB/s
+Testing size 64 KB, 11 workgroups
+11 workgroups, 64 KB = 6.929134 GB/s
+Testing size 80 KB, 11 workgroups
+11 workgroups, 80 KB = 6.929134 GB/s
+Testing size 96 KB, 11 workgroups
+11 workgroups, 96 KB = 7.040000 GB/s
+Testing size 112 KB, 11 workgroups
+11 workgroups, 112 KB = 6.929134 GB/s
+Testing size 128 KB, 11 workgroups
+11 workgroups, 128 KB = 6.929134 GB/s
+Testing size 192 KB, 11 workgroups
+11 workgroups, 192 KB = 6.929134 GB/s
+Testing size 256 KB, 11 workgroups
+11 workgroups, 256 KB = 6.929134 GB/s
+Testing size 384 KB, 11 workgroups
+11 workgroups, 384 KB = 5.789474 GB/s
+Testing size 448 KB, 11 workgroups
+11 workgroups, 448 KB = 6.027398 GB/s
+Testing size 512 KB, 11 workgroups
+11 workgroups, 512 KB = 6.197184 GB/s
+Testing size 768 KB, 11 workgroups
+11 workgroups, 768 KB = 5.906041 GB/s
+Testing size 1024 KB, 11 workgroups
+11 workgroups, 1024 KB = 5.714286 GB/s
+Testing size 1536 KB, 11 workgroups
+11 workgroups, 1536 KB = 5.866667 GB/s
+Testing size 2048 KB, 11 workgroups
+11 workgroups, 2048 KB = 5.751635 GB/s
+Testing size 3072 KB, 11 workgroups
+11 workgroups, 3072 KB = 5.789474 GB/s
+Testing size 4096 KB, 11 workgroups
+11 workgroups, 4096 KB = 5.789474 GB/s
+Testing size 6144 KB, 11 workgroups
+11 workgroups, 6144 KB = 5.176471 GB/s
+Testing size 8192 KB, 11 workgroups
+11 workgroups, 8192 KB = 5.116280 GB/s
+Testing size 12288 KB, 11 workgroups
+11 workgroups, 12288 KB = 5.000000 GB/s
+Testing size 16384 KB, 11 workgroups
+11 workgroups, 16384 KB = 4.731183 GB/s
+Testing size 20480 KB, 11 workgroups
+11 workgroups, 20480 KB = 4.680851 GB/s
+Testing size 24576 KB, 11 workgroups
+11 workgroups, 24576 KB = 4.782609 GB/s
+Testing size 32768 KB, 11 workgroups
+11 workgroups, 32768 KB = 4.583333 GB/s
+Testing size 36864 KB, 11 workgroups
+11 workgroups, 36864 KB = 4.631579 GB/s
+Testing size 40960 KB, 11 workgroups
+11 workgroups, 40960 KB = 4.631579 GB/s
+Testing size 49152 KB, 11 workgroups
+11 workgroups, 49152 KB = 4.680851 GB/s
+Testing size 57344 KB, 11 workgroups
+11 workgroups, 57344 KB = 4.631579 GB/s
+Testing size 65536 KB, 11 workgroups
+11 workgroups, 65536 KB = 4.536083 GB/s
+Testing size 98304 KB, 11 workgroups
+11 workgroups, 98304 KB = 3.697479 GB/s
+Testing size 131072 KB, 11 workgroups
+11 workgroups, 131072 KB = 3.636364 GB/s
+Testing size 196608 KB, 11 workgroups
+11 workgroups, 196608 KB = 3.577236 GB/s
+Testing size 262144 KB, 11 workgroups
+11 workgroups, 262144 KB = 3.606558 GB/s
+Testing size 393216 KB, 11 workgroups
+11 workgroups, 393216 KB = 3.636364 GB/s
+Testing size 524288 KB, 11 workgroups
+11 workgroups, 524288 KB = 3.577236 GB/s
+Testing size 786432 KB, 11 workgroups
+11 workgroups, 786432 KB = 3.606558 GB/s
+Testing size 1048576 KB, 11 workgroups
+11 workgroups, 1048576 KB = 3.636364 GB/s
+Testing size 1572832 KB, 11 workgroups
+11 workgroups, 1572832 KB = 3.606558 GB/s
+Testing size 2097152 KB, 11 workgroups
+11 workgroups, 2097152 KB = 3.606558 GB/s
+Testing size 3145728 KB, 11 workgroups
+11 workgroups, 3145728 KB = 3.606558 GB/s
+Testing size 4194304 KB, 11 workgroups
+11 workgroups, 4194304 KB = 3.606558 GB/s
+Testing size 4 KB, 12 workgroups
+12 workgroups, 4 KB = 8.571429 GB/s
+Testing size 8 KB, 12 workgroups
+12 workgroups, 8 KB = 8.648649 GB/s
+Testing size 12 KB, 12 workgroups
+12 workgroups, 12 KB = 8.648649 GB/s
+Testing size 16 KB, 12 workgroups
+12 workgroups, 16 KB = 8.648649 GB/s
+Testing size 20 KB, 12 workgroups
+12 workgroups, 20 KB = 8.648649 GB/s
+Testing size 24 KB, 12 workgroups
+12 workgroups, 24 KB = 8.648649 GB/s
+Testing size 28 KB, 12 workgroups
+12 workgroups, 28 KB = 8.648649 GB/s
+Testing size 32 KB, 12 workgroups
+12 workgroups, 32 KB = 8.648649 GB/s
+Testing size 40 KB, 12 workgroups
+12 workgroups, 40 KB = 7.741936 GB/s
+Testing size 48 KB, 12 workgroups
+12 workgroups, 48 KB = 7.559056 GB/s
+Testing size 56 KB, 12 workgroups
+12 workgroups, 56 KB = 7.619048 GB/s
+Testing size 64 KB, 12 workgroups
+12 workgroups, 64 KB = 7.559056 GB/s
+Testing size 80 KB, 12 workgroups
+12 workgroups, 80 KB = 7.559056 GB/s
+Testing size 96 KB, 12 workgroups
+12 workgroups, 96 KB = 7.559056 GB/s
+Testing size 112 KB, 12 workgroups
+12 workgroups, 112 KB = 7.619048 GB/s
+Testing size 128 KB, 12 workgroups
+12 workgroups, 128 KB = 7.559056 GB/s
+Testing size 192 KB, 12 workgroups
+12 workgroups, 192 KB = 7.559056 GB/s
+Testing size 256 KB, 12 workgroups
+12 workgroups, 256 KB = 7.500000 GB/s
+Testing size 384 KB, 12 workgroups
+12 workgroups, 384 KB = 6.442954 GB/s
+Testing size 448 KB, 12 workgroups
+12 workgroups, 448 KB = 6.274510 GB/s
+Testing size 512 KB, 12 workgroups
+12 workgroups, 512 KB = 6.315790 GB/s
+Testing size 768 KB, 12 workgroups
+12 workgroups, 768 KB = 6.442954 GB/s
+Testing size 1024 KB, 12 workgroups
+12 workgroups, 1024 KB = 6.442954 GB/s
+Testing size 1536 KB, 12 workgroups
+12 workgroups, 1536 KB = 6.357616 GB/s
+Testing size 2048 KB, 12 workgroups
+12 workgroups, 2048 KB = 6.233767 GB/s
+Testing size 3072 KB, 12 workgroups
+12 workgroups, 3072 KB = 6.315790 GB/s
+Testing size 4096 KB, 12 workgroups
+12 workgroups, 4096 KB = 6.315791 GB/s
+Testing size 6144 KB, 12 workgroups
+12 workgroups, 6144 KB = 5.647060 GB/s
+Testing size 8192 KB, 12 workgroups
+12 workgroups, 8192 KB = 5.517242 GB/s
+Testing size 12288 KB, 12 workgroups
+12 workgroups, 12288 KB = 5.333334 GB/s
+Testing size 16384 KB, 12 workgroups
+12 workgroups, 16384 KB = 5.052632 GB/s
+Testing size 20480 KB, 12 workgroups
+12 workgroups, 20480 KB = 5.161291 GB/s
+Testing size 24576 KB, 12 workgroups
+12 workgroups, 24576 KB = 5.161291 GB/s
+Testing size 32768 KB, 12 workgroups
+12 workgroups, 32768 KB = 4.948454 GB/s
+Testing size 36864 KB, 12 workgroups
+12 workgroups, 36864 KB = 5.106384 GB/s
+Testing size 40960 KB, 12 workgroups
+12 workgroups, 40960 KB = 5.052632 GB/s
+Testing size 49152 KB, 12 workgroups
+12 workgroups, 49152 KB = 5.000001 GB/s
+Testing size 57344 KB, 12 workgroups
+12 workgroups, 57344 KB = 5.000001 GB/s
+Testing size 65536 KB, 12 workgroups
+12 workgroups, 65536 KB = 5.000001 GB/s
+Testing size 98304 KB, 12 workgroups
+12 workgroups, 98304 KB = 3.966943 GB/s
+Testing size 131072 KB, 12 workgroups
+12 workgroups, 131072 KB = 3.902440 GB/s
+Testing size 196608 KB, 12 workgroups
+12 workgroups, 196608 KB = 3.934427 GB/s
+Testing size 262144 KB, 12 workgroups
+12 workgroups, 262144 KB = 3.934427 GB/s
+Testing size 393216 KB, 12 workgroups
+12 workgroups, 393216 KB = 3.934427 GB/s
+Testing size 524288 KB, 12 workgroups
+12 workgroups, 524288 KB = 3.966943 GB/s
+Testing size 786432 KB, 12 workgroups
+12 workgroups, 786432 KB = 3.934427 GB/s
+Testing size 1048576 KB, 12 workgroups
+12 workgroups, 1048576 KB = 3.934427 GB/s
+Testing size 1572832 KB, 12 workgroups
+12 workgroups, 1572832 KB = 3.966943 GB/s
+Testing size 2097152 KB, 12 workgroups
+12 workgroups, 2097152 KB = 3.934427 GB/s
+Testing size 3145728 KB, 12 workgroups
+12 workgroups, 3145728 KB = 3.966943 GB/s
+Testing size 4194304 KB, 12 workgroups
+12 workgroups, 4194304 KB = 3.934427 GB/s
+Testing size 4 KB, 13 workgroups
+13 workgroups, 4 KB = 9.369370 GB/s
+Testing size 8 KB, 13 workgroups
+13 workgroups, 8 KB = 9.369370 GB/s
+Testing size 12 KB, 13 workgroups
+13 workgroups, 12 KB = 9.369370 GB/s
+Testing size 16 KB, 13 workgroups
+13 workgroups, 16 KB = 9.369370 GB/s
+Testing size 20 KB, 13 workgroups
+13 workgroups, 20 KB = 9.369370 GB/s
+Testing size 24 KB, 13 workgroups
+13 workgroups, 24 KB = 9.369370 GB/s
+Testing size 28 KB, 13 workgroups
+13 workgroups, 28 KB = 9.369370 GB/s
+Testing size 32 KB, 13 workgroups
+13 workgroups, 32 KB = 9.369370 GB/s
+Testing size 40 KB, 13 workgroups
+13 workgroups, 40 KB = 8.188977 GB/s
+Testing size 48 KB, 13 workgroups
+13 workgroups, 48 KB = 8.253969 GB/s
+Testing size 56 KB, 13 workgroups
+13 workgroups, 56 KB = 8.253969 GB/s
+Testing size 64 KB, 13 workgroups
+13 workgroups, 64 KB = 8.188977 GB/s
+Testing size 80 KB, 13 workgroups
+13 workgroups, 80 KB = 8.253969 GB/s
+Testing size 96 KB, 13 workgroups
+13 workgroups, 96 KB = 8.188977 GB/s
+Testing size 112 KB, 13 workgroups
+13 workgroups, 112 KB = 8.188977 GB/s
+Testing size 128 KB, 13 workgroups
+13 workgroups, 128 KB = 8.188977 GB/s
+Testing size 192 KB, 13 workgroups
+13 workgroups, 192 KB = 8.125001 GB/s
+Testing size 256 KB, 13 workgroups
+13 workgroups, 256 KB = 8.188977 GB/s
+Testing size 384 KB, 13 workgroups
+13 workgroups, 384 KB = 6.933334 GB/s
+Testing size 448 KB, 13 workgroups
+13 workgroups, 448 KB = 7.536233 GB/s
+Testing size 512 KB, 13 workgroups
+13 workgroups, 512 KB = 6.842106 GB/s
+Testing size 768 KB, 13 workgroups
+13 workgroups, 768 KB = 6.753248 GB/s
+Testing size 1024 KB, 13 workgroups
+13 workgroups, 1024 KB = 6.933334 GB/s
+Testing size 1536 KB, 13 workgroups
+13 workgroups, 1536 KB = 6.887418 GB/s
+Testing size 2048 KB, 13 workgroups
+13 workgroups, 2048 KB = 6.933334 GB/s
+Testing size 3072 KB, 13 workgroups
+13 workgroups, 3072 KB = 6.887418 GB/s
+Testing size 4096 KB, 13 workgroups
+13 workgroups, 4096 KB = 6.842106 GB/s
+Testing size 6144 KB, 13 workgroups
+13 workgroups, 6144 KB = 6.117648 GB/s
+Testing size 8192 KB, 13 workgroups
+13 workgroups, 8192 KB = 5.777779 GB/s
+Testing size 12288 KB, 13 workgroups
+13 workgroups, 12288 KB = 5.909091 GB/s
+Testing size 16384 KB, 13 workgroups
+13 workgroups, 16384 KB = 5.591399 GB/s
+Testing size 20480 KB, 13 workgroups
+13 workgroups, 20480 KB = 5.531916 GB/s
+Testing size 24576 KB, 13 workgroups
+13 workgroups, 24576 KB = 5.531916 GB/s
+Testing size 32768 KB, 13 workgroups
+13 workgroups, 32768 KB = 5.473685 GB/s
+Testing size 36864 KB, 13 workgroups
+13 workgroups, 36864 KB = 5.416667 GB/s
+Testing size 40960 KB, 13 workgroups
+13 workgroups, 40960 KB = 5.473685 GB/s
+Testing size 49152 KB, 13 workgroups
+13 workgroups, 49152 KB = 5.416667 GB/s
+Testing size 57344 KB, 13 workgroups
+13 workgroups, 57344 KB = 5.531916 GB/s
+Testing size 65536 KB, 13 workgroups
+13 workgroups, 65536 KB = 5.360826 GB/s
+Testing size 98304 KB, 13 workgroups
+13 workgroups, 98304 KB = 4.297521 GB/s
+Testing size 131072 KB, 13 workgroups
+13 workgroups, 131072 KB = 4.262296 GB/s
+Testing size 196608 KB, 13 workgroups
+13 workgroups, 196608 KB = 4.297521 GB/s
+Testing size 262144 KB, 13 workgroups
+13 workgroups, 262144 KB = 4.262296 GB/s
+Testing size 393216 KB, 13 workgroups
+13 workgroups, 393216 KB = 4.227643 GB/s
+Testing size 524288 KB, 13 workgroups
+13 workgroups, 524288 KB = 4.262296 GB/s
+Testing size 786432 KB, 13 workgroups
+13 workgroups, 786432 KB = 4.262296 GB/s
+Testing size 1048576 KB, 13 workgroups
+13 workgroups, 1048576 KB = 4.262296 GB/s
+Testing size 1572832 KB, 13 workgroups
+13 workgroups, 1572832 KB = 4.262296 GB/s
+Testing size 2097152 KB, 13 workgroups
+13 workgroups, 2097152 KB = 4.262296 GB/s
+Testing size 3145728 KB, 13 workgroups
+13 workgroups, 3145728 KB = 4.297521 GB/s
+Testing size 4194304 KB, 13 workgroups
+13 workgroups, 4194304 KB = 4.262296 GB/s
+Testing size 4 KB, 14 workgroups
+14 workgroups, 4 KB = 10.090090 GB/s
+Testing size 8 KB, 14 workgroups
+14 workgroups, 8 KB = 10.090090 GB/s
+Testing size 12 KB, 14 workgroups
+14 workgroups, 12 KB = 10.090090 GB/s
+Testing size 16 KB, 14 workgroups
+14 workgroups, 16 KB = 10.090090 GB/s
+Testing size 20 KB, 14 workgroups
+14 workgroups, 20 KB = 10.090090 GB/s
+Testing size 24 KB, 14 workgroups
+14 workgroups, 24 KB = 10.090090 GB/s
+Testing size 28 KB, 14 workgroups
+14 workgroups, 28 KB = 10.090090 GB/s
+Testing size 32 KB, 14 workgroups
+14 workgroups, 32 KB = 10.000000 GB/s
+Testing size 40 KB, 14 workgroups
+14 workgroups, 40 KB = 8.960000 GB/s
+Testing size 48 KB, 14 workgroups
+14 workgroups, 48 KB = 8.960000 GB/s
+Testing size 56 KB, 14 workgroups
+14 workgroups, 56 KB = 9.032258 GB/s
+Testing size 64 KB, 14 workgroups
+14 workgroups, 64 KB = 8.818897 GB/s
+Testing size 80 KB, 14 workgroups
+14 workgroups, 80 KB = 8.818897 GB/s
+Testing size 96 KB, 14 workgroups
+14 workgroups, 96 KB = 8.818897 GB/s
+Testing size 112 KB, 14 workgroups
+14 workgroups, 112 KB = 8.818897 GB/s
+Testing size 128 KB, 14 workgroups
+14 workgroups, 128 KB = 8.750000 GB/s
+Testing size 192 KB, 14 workgroups
+14 workgroups, 192 KB = 8.818897 GB/s
+Testing size 256 KB, 14 workgroups
+14 workgroups, 256 KB = 8.818897 GB/s
+Testing size 384 KB, 14 workgroups
+14 workgroups, 384 KB = 7.671233 GB/s
+Testing size 448 KB, 14 workgroups
+14 workgroups, 448 KB = 7.619048 GB/s
+Testing size 512 KB, 14 workgroups
+14 workgroups, 512 KB = 7.417219 GB/s
+Testing size 768 KB, 14 workgroups
+14 workgroups, 768 KB = 7.671233 GB/s
+Testing size 1024 KB, 14 workgroups
+14 workgroups, 1024 KB = 7.516778 GB/s
+Testing size 1536 KB, 14 workgroups
+14 workgroups, 1536 KB = 7.417219 GB/s
+Testing size 2048 KB, 14 workgroups
+14 workgroups, 2048 KB = 7.466667 GB/s
+Testing size 3072 KB, 14 workgroups
+14 workgroups, 3072 KB = 7.466667 GB/s
+Testing size 4096 KB, 14 workgroups
+14 workgroups, 4096 KB = 7.272728 GB/s
+Testing size 6144 KB, 14 workgroups
+14 workgroups, 6144 KB = 6.829269 GB/s
+Testing size 8192 KB, 14 workgroups
+14 workgroups, 8192 KB = 6.588236 GB/s
+Testing size 12288 KB, 14 workgroups
+14 workgroups, 12288 KB = 6.363637 GB/s
+Testing size 16384 KB, 14 workgroups
+14 workgroups, 16384 KB = 6.021506 GB/s
+Testing size 20480 KB, 14 workgroups
+14 workgroups, 20480 KB = 5.957448 GB/s
+Testing size 24576 KB, 14 workgroups
+14 workgroups, 24576 KB = 5.957448 GB/s
+Testing size 32768 KB, 14 workgroups
+14 workgroups, 32768 KB = 5.894738 GB/s
+Testing size 36864 KB, 14 workgroups
+14 workgroups, 36864 KB = 5.957448 GB/s
+Testing size 40960 KB, 14 workgroups
+14 workgroups, 40960 KB = 5.894738 GB/s
+Testing size 49152 KB, 14 workgroups
+14 workgroups, 49152 KB = 5.894738 GB/s
+Testing size 57344 KB, 14 workgroups
+14 workgroups, 57344 KB = 5.894738 GB/s
+Testing size 65536 KB, 14 workgroups
+14 workgroups, 65536 KB = 5.773197 GB/s
+Testing size 98304 KB, 14 workgroups
+14 workgroups, 98304 KB = 4.628099 GB/s
+Testing size 131072 KB, 14 workgroups
+14 workgroups, 131072 KB = 4.590165 GB/s
+Testing size 196608 KB, 14 workgroups
+14 workgroups, 196608 KB = 4.628099 GB/s
+Testing size 262144 KB, 14 workgroups
+14 workgroups, 262144 KB = 4.590165 GB/s
+Testing size 393216 KB, 14 workgroups
+14 workgroups, 393216 KB = 4.590165 GB/s
+Testing size 524288 KB, 14 workgroups
+14 workgroups, 524288 KB = 4.590165 GB/s
+Testing size 786432 KB, 14 workgroups
+14 workgroups, 786432 KB = 4.552846 GB/s
+Testing size 1048576 KB, 14 workgroups
+14 workgroups, 1048576 KB = 4.590165 GB/s
+Testing size 1572832 KB, 14 workgroups
+14 workgroups, 1572832 KB = 4.590165 GB/s
+Testing size 2097152 KB, 14 workgroups
+14 workgroups, 2097152 KB = 4.590165 GB/s
+Testing size 3145728 KB, 14 workgroups
+14 workgroups, 3145728 KB = 4.590165 GB/s
+Testing size 4194304 KB, 14 workgroups
+14 workgroups, 4194304 KB = 4.590165 GB/s
+Testing size 4 KB, 15 workgroups
+15 workgroups, 4 KB = 10.810811 GB/s
+Testing size 8 KB, 15 workgroups
+15 workgroups, 8 KB = 10.810811 GB/s
+Testing size 12 KB, 15 workgroups
+15 workgroups, 12 KB = 10.810811 GB/s
+Testing size 16 KB, 15 workgroups
+15 workgroups, 16 KB = 10.810811 GB/s
+Testing size 20 KB, 15 workgroups
+15 workgroups, 20 KB = 10.810811 GB/s
+Testing size 24 KB, 15 workgroups
+15 workgroups, 24 KB = 10.810811 GB/s
+Testing size 28 KB, 15 workgroups
+15 workgroups, 28 KB = 10.714286 GB/s
+Testing size 32 KB, 15 workgroups
+15 workgroups, 32 KB = 10.810811 GB/s
+Testing size 40 KB, 15 workgroups
+15 workgroups, 40 KB = 9.523809 GB/s
+Testing size 48 KB, 15 workgroups
+15 workgroups, 48 KB = 9.448819 GB/s
+Testing size 56 KB, 15 workgroups
+15 workgroups, 56 KB = 9.448819 GB/s
+Testing size 64 KB, 15 workgroups
+15 workgroups, 64 KB = 9.448819 GB/s
+Testing size 80 KB, 15 workgroups
+15 workgroups, 80 KB = 9.523809 GB/s
+Testing size 96 KB, 15 workgroups
+15 workgroups, 96 KB = 9.448819 GB/s
+Testing size 112 KB, 15 workgroups
+15 workgroups, 112 KB = 9.375000 GB/s
+Testing size 128 KB, 15 workgroups
+15 workgroups, 128 KB = 9.448819 GB/s
+Testing size 192 KB, 15 workgroups
+15 workgroups, 192 KB = 9.448819 GB/s
+Testing size 256 KB, 15 workgroups
+15 workgroups, 256 KB = 9.448819 GB/s
+Testing size 384 KB, 15 workgroups
+15 workgroups, 384 KB = 8.219178 GB/s
+Testing size 448 KB, 15 workgroups
+15 workgroups, 448 KB = 7.947020 GB/s
+Testing size 512 KB, 15 workgroups
+15 workgroups, 512 KB = 8.450705 GB/s
+Testing size 768 KB, 15 workgroups
+15 workgroups, 768 KB = 7.843137 GB/s
+Testing size 1024 KB, 15 workgroups
+15 workgroups, 1024 KB = 7.894737 GB/s
+Testing size 1536 KB, 15 workgroups
+15 workgroups, 1536 KB = 7.947020 GB/s
+Testing size 2048 KB, 15 workgroups
+15 workgroups, 2048 KB = 7.947020 GB/s
+Testing size 3072 KB, 15 workgroups
+15 workgroups, 3072 KB = 7.894737 GB/s
+Testing size 4096 KB, 15 workgroups
+15 workgroups, 4096 KB = 7.894738 GB/s
+Testing size 6144 KB, 15 workgroups
+15 workgroups, 6144 KB = 7.142858 GB/s
+Testing size 8192 KB, 15 workgroups
+15 workgroups, 8192 KB = 6.896553 GB/s
+Testing size 12288 KB, 15 workgroups
+15 workgroups, 12288 KB = 6.741574 GB/s
+Testing size 16384 KB, 15 workgroups
+15 workgroups, 16384 KB = 6.451613 GB/s
+Testing size 20480 KB, 15 workgroups
+15 workgroups, 20480 KB = 6.521740 GB/s
+Testing size 24576 KB, 15 workgroups
+15 workgroups, 24576 KB = 6.666667 GB/s
+Testing size 32768 KB, 15 workgroups
+15 workgroups, 32768 KB = 6.315790 GB/s
+Testing size 36864 KB, 15 workgroups
+15 workgroups, 36864 KB = 6.250000 GB/s
+Testing size 40960 KB, 15 workgroups
+15 workgroups, 40960 KB = 6.315790 GB/s
+Testing size 49152 KB, 15 workgroups
+15 workgroups, 49152 KB = 6.382979 GB/s
+Testing size 57344 KB, 15 workgroups
+15 workgroups, 57344 KB = 6.382979 GB/s
+Testing size 65536 KB, 15 workgroups
+15 workgroups, 65536 KB = 6.060606 GB/s
+Testing size 98304 KB, 15 workgroups
+15 workgroups, 98304 KB = 5.172414 GB/s
+Testing size 131072 KB, 15 workgroups
+15 workgroups, 131072 KB = 4.958678 GB/s
+Testing size 196608 KB, 15 workgroups
+15 workgroups, 196608 KB = 4.958678 GB/s
+Testing size 262144 KB, 15 workgroups
+15 workgroups, 262144 KB = 4.918033 GB/s
+Testing size 393216 KB, 15 workgroups
+15 workgroups, 393216 KB = 4.958678 GB/s
+Testing size 524288 KB, 15 workgroups
+15 workgroups, 524288 KB = 4.918033 GB/s
+Testing size 786432 KB, 15 workgroups
+15 workgroups, 786432 KB = 4.918033 GB/s
+Testing size 1048576 KB, 15 workgroups
+15 workgroups, 1048576 KB = 4.918033 GB/s
+Testing size 1572832 KB, 15 workgroups
+15 workgroups, 1572832 KB = 4.958678 GB/s
+Testing size 2097152 KB, 15 workgroups
+15 workgroups, 2097152 KB = 4.878049 GB/s
+Testing size 3145728 KB, 15 workgroups
+15 workgroups, 3145728 KB = 4.958678 GB/s
+Testing size 4194304 KB, 15 workgroups
+15 workgroups, 4194304 KB = 4.918033 GB/s
+Testing size 4 KB, 16 workgroups
+16 workgroups, 4 KB = 11.531531 GB/s
+Testing size 8 KB, 16 workgroups
+16 workgroups, 8 KB = 11.531531 GB/s
+Testing size 12 KB, 16 workgroups
+16 workgroups, 12 KB = 11.531531 GB/s
+Testing size 16 KB, 16 workgroups
+16 workgroups, 16 KB = 11.531531 GB/s
+Testing size 20 KB, 16 workgroups
+16 workgroups, 20 KB = 11.428572 GB/s
+Testing size 24 KB, 16 workgroups
+16 workgroups, 24 KB = 11.531531 GB/s
+Testing size 28 KB, 16 workgroups
+16 workgroups, 28 KB = 11.531531 GB/s
+Testing size 32 KB, 16 workgroups
+16 workgroups, 32 KB = 11.531531 GB/s
+Testing size 40 KB, 16 workgroups
+16 workgroups, 40 KB = 10.078740 GB/s
+Testing size 48 KB, 16 workgroups
+16 workgroups, 48 KB = 10.158731 GB/s
+Testing size 56 KB, 16 workgroups
+16 workgroups, 56 KB = 10.078740 GB/s
+Testing size 64 KB, 16 workgroups
+16 workgroups, 64 KB = 10.078740 GB/s
+Testing size 80 KB, 16 workgroups
+16 workgroups, 80 KB = 10.078740 GB/s
+Testing size 96 KB, 16 workgroups
+16 workgroups, 96 KB = 10.000000 GB/s
+Testing size 112 KB, 16 workgroups
+16 workgroups, 112 KB = 10.078740 GB/s
+Testing size 128 KB, 16 workgroups
+16 workgroups, 128 KB = 10.078740 GB/s
+Testing size 192 KB, 16 workgroups
+16 workgroups, 192 KB = 10.078740 GB/s
+Testing size 256 KB, 16 workgroups
+16 workgroups, 256 KB = 10.078740 GB/s
+Testing size 384 KB, 16 workgroups
+16 workgroups, 384 KB = 8.707483 GB/s
+Testing size 448 KB, 16 workgroups
+16 workgroups, 448 KB = 8.648648 GB/s
+Testing size 512 KB, 16 workgroups
+16 workgroups, 512 KB = 8.707483 GB/s
+Testing size 768 KB, 16 workgroups
+16 workgroups, 768 KB = 8.533334 GB/s
+Testing size 1024 KB, 16 workgroups
+16 workgroups, 1024 KB = 8.707483 GB/s
+Testing size 1536 KB, 16 workgroups
+16 workgroups, 1536 KB = 8.476821 GB/s
+Testing size 2048 KB, 16 workgroups
+16 workgroups, 2048 KB = 8.366014 GB/s
+Testing size 3072 KB, 16 workgroups
+16 workgroups, 3072 KB = 8.366014 GB/s
+Testing size 4096 KB, 16 workgroups
+16 workgroups, 4096 KB = 8.311689 GB/s
+Testing size 6144 KB, 16 workgroups
+16 workgroups, 6144 KB = 7.619048 GB/s
+Testing size 8192 KB, 16 workgroups
+16 workgroups, 8192 KB = 7.111112 GB/s
+Testing size 12288 KB, 16 workgroups
+16 workgroups, 12288 KB = 7.272728 GB/s
+Testing size 16384 KB, 16 workgroups
+16 workgroups, 16384 KB = 6.881721 GB/s
+Testing size 20480 KB, 16 workgroups
+16 workgroups, 20480 KB = 6.956522 GB/s
+Testing size 24576 KB, 16 workgroups
+16 workgroups, 24576 KB = 6.808511 GB/s
+Testing size 32768 KB, 16 workgroups
+16 workgroups, 32768 KB = 6.666667 GB/s
+Testing size 36864 KB, 16 workgroups
+16 workgroups, 36864 KB = 6.736843 GB/s
+Testing size 40960 KB, 16 workgroups
+16 workgroups, 40960 KB = 6.736843 GB/s
+Testing size 49152 KB, 16 workgroups
+16 workgroups, 49152 KB = 6.808511 GB/s
+Testing size 57344 KB, 16 workgroups
+16 workgroups, 57344 KB = 6.666667 GB/s
+Testing size 65536 KB, 16 workgroups
+16 workgroups, 65536 KB = 6.530613 GB/s
+Testing size 98304 KB, 16 workgroups
+16 workgroups, 98304 KB = 5.470086 GB/s
+Testing size 131072 KB, 16 workgroups
+16 workgroups, 131072 KB = 5.289257 GB/s
+Testing size 196608 KB, 16 workgroups
+16 workgroups, 196608 KB = 5.245902 GB/s
+Testing size 262144 KB, 16 workgroups
+16 workgroups, 262144 KB = 5.203252 GB/s
+Testing size 393216 KB, 16 workgroups
+16 workgroups, 393216 KB = 5.245902 GB/s
+Testing size 524288 KB, 16 workgroups
+16 workgroups, 524288 KB = 5.245902 GB/s
+Testing size 786432 KB, 16 workgroups
+16 workgroups, 786432 KB = 5.289257 GB/s
+Testing size 1048576 KB, 16 workgroups
+16 workgroups, 1048576 KB = 5.203252 GB/s
+Testing size 1572832 KB, 16 workgroups
+16 workgroups, 1572832 KB = 5.245902 GB/s
+Testing size 2097152 KB, 16 workgroups
+16 workgroups, 2097152 KB = 5.245902 GB/s
+Testing size 3145728 KB, 16 workgroups
+16 workgroups, 3145728 KB = 5.289257 GB/s
+Testing size 4194304 KB, 16 workgroups
+16 workgroups, 4194304 KB = 5.245902 GB/s
+Testing size 4 KB, 17 workgroups
+17 workgroups, 4 KB = 12.252254 GB/s
+Testing size 8 KB, 17 workgroups
+17 workgroups, 8 KB = 12.252254 GB/s
+Testing size 12 KB, 17 workgroups
+17 workgroups, 12 KB = 12.252254 GB/s
+Testing size 16 KB, 17 workgroups
+17 workgroups, 16 KB = 12.142859 GB/s
+Testing size 20 KB, 17 workgroups
+17 workgroups, 20 KB = 12.252254 GB/s
+Testing size 24 KB, 17 workgroups
+17 workgroups, 24 KB = 12.252254 GB/s
+Testing size 28 KB, 17 workgroups
+17 workgroups, 28 KB = 12.252254 GB/s
+Testing size 32 KB, 17 workgroups
+17 workgroups, 32 KB = 12.252254 GB/s
+Testing size 40 KB, 17 workgroups
+17 workgroups, 40 KB = 10.880001 GB/s
+Testing size 48 KB, 17 workgroups
+17 workgroups, 48 KB = 10.793652 GB/s
+Testing size 56 KB, 17 workgroups
+17 workgroups, 56 KB = 10.793652 GB/s
+Testing size 64 KB, 17 workgroups
+17 workgroups, 64 KB = 10.708662 GB/s
+Testing size 80 KB, 17 workgroups
+17 workgroups, 80 KB = 10.625001 GB/s
+Testing size 96 KB, 17 workgroups
+17 workgroups, 96 KB = 10.708662 GB/s
+Testing size 112 KB, 17 workgroups
+17 workgroups, 112 KB = 10.708662 GB/s
+Testing size 128 KB, 17 workgroups
+17 workgroups, 128 KB = 10.793652 GB/s
+Testing size 192 KB, 17 workgroups
+17 workgroups, 192 KB = 10.708662 GB/s
+Testing size 256 KB, 17 workgroups
+17 workgroups, 256 KB = 10.708662 GB/s
+Testing size 384 KB, 17 workgroups
+17 workgroups, 384 KB = 8.947370 GB/s
+Testing size 448 KB, 17 workgroups
+17 workgroups, 448 KB = 8.831170 GB/s
+Testing size 512 KB, 17 workgroups
+17 workgroups, 512 KB = 9.379312 GB/s
+Testing size 768 KB, 17 workgroups
+17 workgroups, 768 KB = 9.444446 GB/s
+Testing size 1024 KB, 17 workgroups
+17 workgroups, 1024 KB = 9.127518 GB/s
+Testing size 1536 KB, 17 workgroups
+17 workgroups, 1536 KB = 9.066668 GB/s
+Testing size 2048 KB, 17 workgroups
+17 workgroups, 2048 KB = 8.947370 GB/s
+Testing size 3072 KB, 17 workgroups
+17 workgroups, 3072 KB = 8.888889 GB/s
+Testing size 4096 KB, 17 workgroups
+17 workgroups, 4096 KB = 8.717950 GB/s
+Testing size 6144 KB, 17 workgroups
+17 workgroups, 6144 KB = 8.192772 GB/s
+Testing size 8192 KB, 17 workgroups
+17 workgroups, 8192 KB = 7.727273 GB/s
+Testing size 12288 KB, 17 workgroups
+17 workgroups, 12288 KB = 7.472528 GB/s
+Testing size 16384 KB, 17 workgroups
+17 workgroups, 16384 KB = 7.391305 GB/s
+Testing size 20480 KB, 17 workgroups
+17 workgroups, 20480 KB = 7.234043 GB/s
+Testing size 24576 KB, 17 workgroups
+17 workgroups, 24576 KB = 7.157896 GB/s
+Testing size 32768 KB, 17 workgroups
+17 workgroups, 32768 KB = 7.157896 GB/s
+Testing size 36864 KB, 17 workgroups
+17 workgroups, 36864 KB = 7.083334 GB/s
+Testing size 40960 KB, 17 workgroups
+17 workgroups, 40960 KB = 7.157896 GB/s
+Testing size 49152 KB, 17 workgroups
+17 workgroups, 49152 KB = 7.083334 GB/s
+Testing size 57344 KB, 17 workgroups
+17 workgroups, 57344 KB = 7.083334 GB/s
+Testing size 65536 KB, 17 workgroups
+17 workgroups, 65536 KB = 7.083334 GB/s
+Testing size 98304 KB, 17 workgroups
+17 workgroups, 98304 KB = 5.762712 GB/s
+Testing size 131072 KB, 17 workgroups
+17 workgroups, 131072 KB = 5.573771 GB/s
+Testing size 196608 KB, 17 workgroups
+17 workgroups, 196608 KB = 5.619835 GB/s
+Testing size 262144 KB, 17 workgroups
+17 workgroups, 262144 KB = 5.619835 GB/s
+Testing size 393216 KB, 17 workgroups
+17 workgroups, 393216 KB = 5.573771 GB/s
+Testing size 524288 KB, 17 workgroups
+17 workgroups, 524288 KB = 5.619835 GB/s
+Testing size 786432 KB, 17 workgroups
+17 workgroups, 786432 KB = 5.573771 GB/s
+Testing size 1048576 KB, 17 workgroups
+17 workgroups, 1048576 KB = 5.619835 GB/s
+Testing size 1572832 KB, 17 workgroups
+17 workgroups, 1572832 KB = 5.528456 GB/s
+Testing size 2097152 KB, 17 workgroups
+17 workgroups, 2097152 KB = 5.619835 GB/s
+Testing size 3145728 KB, 17 workgroups
+17 workgroups, 3145728 KB = 5.573771 GB/s
+Testing size 4194304 KB, 17 workgroups
+17 workgroups, 4194304 KB = 5.573771 GB/s
+Testing size 4 KB, 18 workgroups
+18 workgroups, 4 KB = 12.972974 GB/s
+Testing size 8 KB, 18 workgroups
+18 workgroups, 8 KB = 12.972974 GB/s
+Testing size 12 KB, 18 workgroups
+18 workgroups, 12 KB = 12.857144 GB/s
+Testing size 16 KB, 18 workgroups
+18 workgroups, 16 KB = 12.972974 GB/s
+Testing size 20 KB, 18 workgroups
+18 workgroups, 20 KB = 12.972974 GB/s
+Testing size 24 KB, 18 workgroups
+18 workgroups, 24 KB = 12.972974 GB/s
+Testing size 28 KB, 18 workgroups
+18 workgroups, 28 KB = 12.972974 GB/s
+Testing size 32 KB, 18 workgroups
+18 workgroups, 32 KB = 12.972974 GB/s
+Testing size 40 KB, 18 workgroups
+18 workgroups, 40 KB = 11.338584 GB/s
+Testing size 48 KB, 18 workgroups
+18 workgroups, 48 KB = 11.338584 GB/s
+Testing size 56 KB, 18 workgroups
+18 workgroups, 56 KB = 11.338584 GB/s
+Testing size 64 KB, 18 workgroups
+18 workgroups, 64 KB = 11.162791 GB/s
+Testing size 80 KB, 18 workgroups
+18 workgroups, 80 KB = 11.338584 GB/s
+Testing size 96 KB, 18 workgroups
+18 workgroups, 96 KB = 11.428573 GB/s
+Testing size 112 KB, 18 workgroups
+18 workgroups, 112 KB = 11.338584 GB/s
+Testing size 128 KB, 18 workgroups
+18 workgroups, 128 KB = 11.338584 GB/s
+Testing size 192 KB, 18 workgroups
+18 workgroups, 192 KB = 11.338584 GB/s
+Testing size 256 KB, 18 workgroups
+18 workgroups, 256 KB = 11.338584 GB/s
+Testing size 384 KB, 18 workgroups
+18 workgroups, 384 KB = 9.600000 GB/s
+Testing size 448 KB, 18 workgroups
+18 workgroups, 448 KB = 9.473685 GB/s
+Testing size 512 KB, 18 workgroups
+18 workgroups, 512 KB = 9.729731 GB/s
+Testing size 768 KB, 18 workgroups
+18 workgroups, 768 KB = 9.473685 GB/s
+Testing size 1024 KB, 18 workgroups
+18 workgroups, 1024 KB = 9.729731 GB/s
+Testing size 1536 KB, 18 workgroups
+18 workgroups, 1536 KB = 9.600000 GB/s
+Testing size 2048 KB, 18 workgroups
+18 workgroups, 2048 KB = 9.411765 GB/s
+Testing size 3072 KB, 18 workgroups
+18 workgroups, 3072 KB = 9.600000 GB/s
+Testing size 4096 KB, 18 workgroups
+18 workgroups, 4096 KB = 9.473685 GB/s
+Testing size 6144 KB, 18 workgroups
+18 workgroups, 6144 KB = 8.571429 GB/s
+Testing size 8192 KB, 18 workgroups
+18 workgroups, 8192 KB = 8.181819 GB/s
+Testing size 12288 KB, 18 workgroups
+18 workgroups, 12288 KB = 8.000001 GB/s
+Testing size 16384 KB, 18 workgroups
+18 workgroups, 16384 KB = 7.912088 GB/s
+Testing size 20480 KB, 18 workgroups
+18 workgroups, 20480 KB = 7.741936 GB/s
+Testing size 24576 KB, 18 workgroups
+18 workgroups, 24576 KB = 7.741936 GB/s
+Testing size 32768 KB, 18 workgroups
+18 workgroups, 32768 KB = 7.578948 GB/s
+Testing size 36864 KB, 18 workgroups
+18 workgroups, 36864 KB = 7.578948 GB/s
+Testing size 40960 KB, 18 workgroups
+18 workgroups, 40960 KB = 7.500000 GB/s
+Testing size 49152 KB, 18 workgroups
+18 workgroups, 49152 KB = 7.826087 GB/s
+Testing size 57344 KB, 18 workgroups
+18 workgroups, 57344 KB = 7.578948 GB/s
+Testing size 65536 KB, 18 workgroups
+18 workgroups, 65536 KB = 7.422681 GB/s
+Testing size 98304 KB, 18 workgroups
+18 workgroups, 98304 KB = 6.050421 GB/s
+Testing size 131072 KB, 18 workgroups
+18 workgroups, 131072 KB = 6.000000 GB/s
+Testing size 196608 KB, 18 workgroups
+18 workgroups, 196608 KB = 5.901640 GB/s
+Testing size 262144 KB, 18 workgroups
+18 workgroups, 262144 KB = 5.950414 GB/s
+Testing size 393216 KB, 18 workgroups
+18 workgroups, 393216 KB = 5.950414 GB/s
+Testing size 524288 KB, 18 workgroups
+18 workgroups, 524288 KB = 5.853659 GB/s
+Testing size 786432 KB, 18 workgroups
+18 workgroups, 786432 KB = 5.950414 GB/s
+Testing size 1048576 KB, 18 workgroups
+18 workgroups, 1048576 KB = 5.901640 GB/s
+Testing size 1572832 KB, 18 workgroups
+18 workgroups, 1572832 KB = 5.950414 GB/s
+Testing size 2097152 KB, 18 workgroups
+18 workgroups, 2097152 KB = 5.901640 GB/s
+Testing size 3145728 KB, 18 workgroups
+18 workgroups, 3145728 KB = 5.901640 GB/s
+Testing size 4194304 KB, 18 workgroups
+18 workgroups, 4194304 KB = 5.950414 GB/s
+Testing size 4 KB, 19 workgroups
+19 workgroups, 4 KB = 13.693695 GB/s
+Testing size 8 KB, 19 workgroups
+19 workgroups, 8 KB = 13.571429 GB/s
+Testing size 12 KB, 19 workgroups
+19 workgroups, 12 KB = 13.693695 GB/s
+Testing size 16 KB, 19 workgroups
+19 workgroups, 16 KB = 13.693695 GB/s
+Testing size 20 KB, 19 workgroups
+19 workgroups, 20 KB = 13.693695 GB/s
+Testing size 24 KB, 19 workgroups
+19 workgroups, 24 KB = 13.693695 GB/s
+Testing size 28 KB, 19 workgroups
+19 workgroups, 28 KB = 13.693695 GB/s
+Testing size 32 KB, 19 workgroups
+19 workgroups, 32 KB = 13.693695 GB/s
+Testing size 40 KB, 19 workgroups
+19 workgroups, 40 KB = 12.160001 GB/s
+Testing size 48 KB, 19 workgroups
+19 workgroups, 48 KB = 11.968505 GB/s
+Testing size 56 KB, 19 workgroups
+19 workgroups, 56 KB = 12.063493 GB/s
+Testing size 64 KB, 19 workgroups
+19 workgroups, 64 KB = 11.968505 GB/s
+Testing size 80 KB, 19 workgroups
+19 workgroups, 80 KB = 11.968505 GB/s
+Testing size 96 KB, 19 workgroups
+19 workgroups, 96 KB = 11.968505 GB/s
+Testing size 112 KB, 19 workgroups
+19 workgroups, 112 KB = 11.968505 GB/s
+Testing size 128 KB, 19 workgroups
+19 workgroups, 128 KB = 11.968505 GB/s
+Testing size 192 KB, 19 workgroups
+19 workgroups, 192 KB = 11.968505 GB/s
+Testing size 256 KB, 19 workgroups
+19 workgroups, 256 KB = 11.875001 GB/s
+Testing size 384 KB, 19 workgroups
+19 workgroups, 384 KB = 10.201344 GB/s
+Testing size 448 KB, 19 workgroups
+19 workgroups, 448 KB = 10.000001 GB/s
+Testing size 512 KB, 19 workgroups
+19 workgroups, 512 KB = 9.934641 GB/s
+Testing size 768 KB, 19 workgroups
+19 workgroups, 768 KB = 9.870131 GB/s
+Testing size 1024 KB, 19 workgroups
+19 workgroups, 1024 KB = 10.410960 GB/s
+Testing size 1536 KB, 19 workgroups
+19 workgroups, 1536 KB = 10.133334 GB/s
+Testing size 2048 KB, 19 workgroups
+19 workgroups, 2048 KB = 9.870131 GB/s
+Testing size 3072 KB, 19 workgroups
+19 workgroups, 3072 KB = 10.066226 GB/s
+Testing size 4096 KB, 19 workgroups
+19 workgroups, 4096 KB = 10.000001 GB/s
+Testing size 6144 KB, 19 workgroups
+19 workgroups, 6144 KB = 9.047620 GB/s
+Testing size 8192 KB, 19 workgroups
+19 workgroups, 8192 KB = 8.837210 GB/s
+Testing size 12288 KB, 19 workgroups
+19 workgroups, 12288 KB = 8.444445 GB/s
+Testing size 16384 KB, 19 workgroups
+19 workgroups, 16384 KB = 8.172044 GB/s
+Testing size 20480 KB, 19 workgroups
+19 workgroups, 20480 KB = 8.085107 GB/s
+Testing size 24576 KB, 19 workgroups
+19 workgroups, 24576 KB = 8.172044 GB/s
+Testing size 32768 KB, 19 workgroups
+19 workgroups, 32768 KB = 8.000001 GB/s
+Testing size 36864 KB, 19 workgroups
+19 workgroups, 36864 KB = 8.085107 GB/s
+Testing size 40960 KB, 19 workgroups
+19 workgroups, 40960 KB = 8.000001 GB/s
+Testing size 49152 KB, 19 workgroups
+19 workgroups, 49152 KB = 7.916667 GB/s
+Testing size 57344 KB, 19 workgroups
+19 workgroups, 57344 KB = 8.000001 GB/s
+Testing size 65536 KB, 19 workgroups
+19 workgroups, 65536 KB = 7.835052 GB/s
+Testing size 98304 KB, 19 workgroups
+19 workgroups, 98304 KB = 6.386555 GB/s
+Testing size 131072 KB, 19 workgroups
+19 workgroups, 131072 KB = 6.229509 GB/s
+Testing size 196608 KB, 19 workgroups
+19 workgroups, 196608 KB = 6.280992 GB/s
+Testing size 262144 KB, 19 workgroups
+19 workgroups, 262144 KB = 6.229509 GB/s
+Testing size 393216 KB, 19 workgroups
+19 workgroups, 393216 KB = 6.280992 GB/s
+Testing size 524288 KB, 19 workgroups
+19 workgroups, 524288 KB = 6.229509 GB/s
+Testing size 786432 KB, 19 workgroups
+19 workgroups, 786432 KB = 6.280992 GB/s
+Testing size 1048576 KB, 19 workgroups
+19 workgroups, 1048576 KB = 6.229509 GB/s
+Testing size 1572832 KB, 19 workgroups
+19 workgroups, 1572832 KB = 6.280992 GB/s
+Testing size 2097152 KB, 19 workgroups
+19 workgroups, 2097152 KB = 6.280992 GB/s
+Testing size 3145728 KB, 19 workgroups
+19 workgroups, 3145728 KB = 6.229509 GB/s
+Testing size 4194304 KB, 19 workgroups
+19 workgroups, 4194304 KB = 6.280992 GB/s
+Testing size 4 KB, 20 workgroups
+20 workgroups, 4 KB = 14.414415 GB/s
+Testing size 8 KB, 20 workgroups
+20 workgroups, 8 KB = 14.414415 GB/s
+Testing size 12 KB, 20 workgroups
+20 workgroups, 12 KB = 14.414415 GB/s
+Testing size 16 KB, 20 workgroups
+20 workgroups, 16 KB = 14.414415 GB/s
+Testing size 20 KB, 20 workgroups
+20 workgroups, 20 KB = 14.414415 GB/s
+Testing size 24 KB, 20 workgroups
+20 workgroups, 24 KB = 14.414415 GB/s
+Testing size 28 KB, 20 workgroups
+20 workgroups, 28 KB = 14.414415 GB/s
+Testing size 32 KB, 20 workgroups
+20 workgroups, 32 KB = 14.414415 GB/s
+Testing size 40 KB, 20 workgroups
+20 workgroups, 40 KB = 12.500001 GB/s
+Testing size 48 KB, 20 workgroups
+20 workgroups, 48 KB = 12.598426 GB/s
+Testing size 56 KB, 20 workgroups
+20 workgroups, 56 KB = 12.598426 GB/s
+Testing size 64 KB, 20 workgroups
+20 workgroups, 64 KB = 12.598426 GB/s
+Testing size 80 KB, 20 workgroups
+20 workgroups, 80 KB = 12.598426 GB/s
+Testing size 96 KB, 20 workgroups
+20 workgroups, 96 KB = 12.598426 GB/s
+Testing size 112 KB, 20 workgroups
+20 workgroups, 112 KB = 12.598426 GB/s
+Testing size 128 KB, 20 workgroups
+20 workgroups, 128 KB = 12.598426 GB/s
+Testing size 192 KB, 20 workgroups
+20 workgroups, 192 KB = 12.500001 GB/s
+Testing size 256 KB, 20 workgroups
+20 workgroups, 256 KB = 12.598426 GB/s
+Testing size 384 KB, 20 workgroups
+20 workgroups, 384 KB = 10.666668 GB/s
+Testing size 448 KB, 20 workgroups
+20 workgroups, 448 KB = 10.884355 GB/s
+Testing size 512 KB, 20 workgroups
+20 workgroups, 512 KB = 10.958905 GB/s
+Testing size 768 KB, 20 workgroups
+20 workgroups, 768 KB = 10.457517 GB/s
+Testing size 1024 KB, 20 workgroups
+20 workgroups, 1024 KB = 10.958905 GB/s
+Testing size 1536 KB, 20 workgroups
+20 workgroups, 1536 KB = 10.526317 GB/s
+Testing size 2048 KB, 20 workgroups
+20 workgroups, 2048 KB = 10.457517 GB/s
+Testing size 3072 KB, 20 workgroups
+20 workgroups, 3072 KB = 10.596027 GB/s
+Testing size 4096 KB, 20 workgroups
+20 workgroups, 4096 KB = 10.526317 GB/s
+Testing size 6144 KB, 20 workgroups
+20 workgroups, 6144 KB = 9.302326 GB/s
+Testing size 8192 KB, 20 workgroups
+20 workgroups, 8192 KB = 9.411765 GB/s
+Testing size 12288 KB, 20 workgroups
+20 workgroups, 12288 KB = 8.988765 GB/s
+Testing size 16384 KB, 20 workgroups
+20 workgroups, 16384 KB = 8.602151 GB/s
+Testing size 20480 KB, 20 workgroups
+20 workgroups, 20480 KB = 8.602151 GB/s
+Testing size 24576 KB, 20 workgroups
+20 workgroups, 24576 KB = 8.247423 GB/s
+Testing size 32768 KB, 20 workgroups
+20 workgroups, 32768 KB = 8.333334 GB/s
+Testing size 36864 KB, 20 workgroups
+20 workgroups, 36864 KB = 8.333334 GB/s
+Testing size 40960 KB, 20 workgroups
+20 workgroups, 40960 KB = 8.333334 GB/s
+Testing size 49152 KB, 20 workgroups
+20 workgroups, 49152 KB = 8.333334 GB/s
+Testing size 57344 KB, 20 workgroups
+20 workgroups, 57344 KB = 8.333334 GB/s
+Testing size 65536 KB, 20 workgroups
+20 workgroups, 65536 KB = 8.247423 GB/s
+Testing size 98304 KB, 20 workgroups
+20 workgroups, 98304 KB = 6.779662 GB/s
+Testing size 131072 KB, 20 workgroups
+20 workgroups, 131072 KB = 6.557377 GB/s
+Testing size 196608 KB, 20 workgroups
+20 workgroups, 196608 KB = 6.611571 GB/s
+Testing size 262144 KB, 20 workgroups
+20 workgroups, 262144 KB = 6.557377 GB/s
+Testing size 393216 KB, 20 workgroups
+20 workgroups, 393216 KB = 6.557377 GB/s
+Testing size 524288 KB, 20 workgroups
+20 workgroups, 524288 KB = 6.611571 GB/s
+Testing size 786432 KB, 20 workgroups
+20 workgroups, 786432 KB = 6.611571 GB/s
+Testing size 1048576 KB, 20 workgroups
+20 workgroups, 1048576 KB = 6.557377 GB/s
+Testing size 1572832 KB, 20 workgroups
+20 workgroups, 1572832 KB = 6.611571 GB/s
+Testing size 2097152 KB, 20 workgroups
+20 workgroups, 2097152 KB = 6.611571 GB/s
+Testing size 3145728 KB, 20 workgroups
+20 workgroups, 3145728 KB = 6.611571 GB/s
+Testing size 4194304 KB, 20 workgroups
+20 workgroups, 4194304 KB = 6.611571 GB/s
+Testing size 4 KB, 21 workgroups
+21 workgroups, 4 KB = 15.135138 GB/s
+Testing size 8 KB, 21 workgroups
+21 workgroups, 8 KB = 15.135138 GB/s
+Testing size 12 KB, 21 workgroups
+21 workgroups, 12 KB = 15.135138 GB/s
+Testing size 16 KB, 21 workgroups
+21 workgroups, 16 KB = 15.135138 GB/s
+Testing size 20 KB, 21 workgroups
+21 workgroups, 20 KB = 15.135138 GB/s
+Testing size 24 KB, 21 workgroups
+21 workgroups, 24 KB = 15.135138 GB/s
+Testing size 28 KB, 21 workgroups
+21 workgroups, 28 KB = 15.135138 GB/s
+Testing size 32 KB, 21 workgroups
+21 workgroups, 32 KB = 15.000002 GB/s
+Testing size 40 KB, 21 workgroups
+21 workgroups, 40 KB = 13.440001 GB/s
+Testing size 48 KB, 21 workgroups
+21 workgroups, 48 KB = 13.440001 GB/s
+Testing size 56 KB, 21 workgroups
+21 workgroups, 56 KB = 13.228349 GB/s
+Testing size 64 KB, 21 workgroups
+21 workgroups, 64 KB = 13.228349 GB/s
+Testing size 80 KB, 21 workgroups
+21 workgroups, 80 KB = 13.228349 GB/s
+Testing size 96 KB, 21 workgroups
+21 workgroups, 96 KB = 13.228349 GB/s
+Testing size 112 KB, 21 workgroups
+21 workgroups, 112 KB = 13.228349 GB/s
+Testing size 128 KB, 21 workgroups
+21 workgroups, 128 KB = 13.125002 GB/s
+Testing size 192 KB, 21 workgroups
+21 workgroups, 192 KB = 13.228349 GB/s
+Testing size 256 KB, 21 workgroups
+21 workgroups, 256 KB = 13.228349 GB/s
+Testing size 384 KB, 21 workgroups
+21 workgroups, 384 KB = 11.506851 GB/s
+Testing size 448 KB, 21 workgroups
+21 workgroups, 448 KB = 11.914895 GB/s
+Testing size 512 KB, 21 workgroups
+21 workgroups, 512 KB = 10.980393 GB/s
+Testing size 768 KB, 21 workgroups
+21 workgroups, 768 KB = 11.506851 GB/s
+Testing size 1024 KB, 21 workgroups
+21 workgroups, 1024 KB = 11.125830 GB/s
+Testing size 1536 KB, 21 workgroups
+21 workgroups, 1536 KB = 11.125830 GB/s
+Testing size 2048 KB, 21 workgroups
+21 workgroups, 2048 KB = 11.200002 GB/s
+Testing size 3072 KB, 21 workgroups
+21 workgroups, 3072 KB = 11.052633 GB/s
+Testing size 4096 KB, 21 workgroups
+21 workgroups, 4096 KB = 11.052633 GB/s
+Testing size 6144 KB, 21 workgroups
+21 workgroups, 6144 KB = 10.120483 GB/s
+Testing size 8192 KB, 21 workgroups
+21 workgroups, 8192 KB = 9.767444 GB/s
+Testing size 12288 KB, 21 workgroups
+21 workgroups, 12288 KB = 9.230770 GB/s
+Testing size 16384 KB, 21 workgroups
+21 workgroups, 16384 KB = 8.936172 GB/s
+Testing size 20480 KB, 21 workgroups
+21 workgroups, 20480 KB = 8.936172 GB/s
+Testing size 24576 KB, 21 workgroups
+21 workgroups, 24576 KB = 8.842107 GB/s
+Testing size 32768 KB, 21 workgroups
+21 workgroups, 32768 KB = 8.750001 GB/s
+Testing size 36864 KB, 21 workgroups
+21 workgroups, 36864 KB = 8.842107 GB/s
+Testing size 40960 KB, 21 workgroups
+21 workgroups, 40960 KB = 8.842107 GB/s
+Testing size 49152 KB, 21 workgroups
+21 workgroups, 49152 KB = 8.936172 GB/s
+Testing size 57344 KB, 21 workgroups
+21 workgroups, 57344 KB = 8.842107 GB/s
+Testing size 65536 KB, 21 workgroups
+21 workgroups, 65536 KB = 8.750001 GB/s
+Testing size 98304 KB, 21 workgroups
+21 workgroups, 98304 KB = 7.118645 GB/s
+Testing size 131072 KB, 21 workgroups
+21 workgroups, 131072 KB = 6.885247 GB/s
+Testing size 196608 KB, 21 workgroups
+21 workgroups, 196608 KB = 6.942150 GB/s
+Testing size 262144 KB, 21 workgroups
+21 workgroups, 262144 KB = 6.885247 GB/s
+Testing size 393216 KB, 21 workgroups
+21 workgroups, 393216 KB = 6.829269 GB/s
+Testing size 524288 KB, 21 workgroups
+21 workgroups, 524288 KB = 6.885247 GB/s
+Testing size 786432 KB, 21 workgroups
+21 workgroups, 786432 KB = 6.885247 GB/s
+Testing size 1048576 KB, 21 workgroups
+21 workgroups, 1048576 KB = 6.942150 GB/s
+Testing size 1572832 KB, 21 workgroups
+21 workgroups, 1572832 KB = 6.885247 GB/s
+Testing size 2097152 KB, 21 workgroups
+21 workgroups, 2097152 KB = 6.942150 GB/s
+Testing size 3145728 KB, 21 workgroups
+21 workgroups, 3145728 KB = 6.942150 GB/s
+Testing size 4194304 KB, 21 workgroups
+21 workgroups, 4194304 KB = 6.829269 GB/s
+Testing size 4 KB, 22 workgroups
+22 workgroups, 4 KB = 15.855857 GB/s
+Testing size 8 KB, 22 workgroups
+22 workgroups, 8 KB = 15.855857 GB/s
+Testing size 12 KB, 22 workgroups
+22 workgroups, 12 KB = 15.855857 GB/s
+Testing size 16 KB, 22 workgroups
+22 workgroups, 16 KB = 15.855857 GB/s
+Testing size 20 KB, 22 workgroups
+22 workgroups, 20 KB = 15.855857 GB/s
+Testing size 24 KB, 22 workgroups
+22 workgroups, 24 KB = 15.855857 GB/s
+Testing size 28 KB, 22 workgroups
+22 workgroups, 28 KB = 15.714287 GB/s
+Testing size 32 KB, 22 workgroups
+22 workgroups, 32 KB = 15.855857 GB/s
+Testing size 40 KB, 22 workgroups
+22 workgroups, 40 KB = 14.080001 GB/s
+Testing size 48 KB, 22 workgroups
+22 workgroups, 48 KB = 13.968255 GB/s
+Testing size 56 KB, 22 workgroups
+22 workgroups, 56 KB = 13.858269 GB/s
+Testing size 64 KB, 22 workgroups
+22 workgroups, 64 KB = 13.858269 GB/s
+Testing size 80 KB, 22 workgroups
+22 workgroups, 80 KB = 13.858269 GB/s
+Testing size 96 KB, 22 workgroups
+22 workgroups, 96 KB = 13.858269 GB/s
+Testing size 112 KB, 22 workgroups
+22 workgroups, 112 KB = 13.643412 GB/s
+Testing size 128 KB, 22 workgroups
+22 workgroups, 128 KB = 13.858269 GB/s
+Testing size 192 KB, 22 workgroups
+22 workgroups, 192 KB = 13.858269 GB/s
+Testing size 256 KB, 22 workgroups
+22 workgroups, 256 KB = 13.858269 GB/s
+Testing size 384 KB, 22 workgroups
+22 workgroups, 384 KB = 11.891892 GB/s
+Testing size 448 KB, 22 workgroups
+22 workgroups, 448 KB = 11.891892 GB/s
+Testing size 512 KB, 22 workgroups
+22 workgroups, 512 KB = 12.394367 GB/s
+Testing size 768 KB, 22 workgroups
+22 workgroups, 768 KB = 11.812081 GB/s
+Testing size 1024 KB, 22 workgroups
+22 workgroups, 1024 KB = 11.812081 GB/s
+Testing size 1536 KB, 22 workgroups
+22 workgroups, 1536 KB = 11.733335 GB/s
+Testing size 2048 KB, 22 workgroups
+22 workgroups, 2048 KB = 11.655630 GB/s
+Testing size 3072 KB, 22 workgroups
+22 workgroups, 3072 KB = 11.578948 GB/s
+Testing size 4096 KB, 22 workgroups
+22 workgroups, 4096 KB = 11.578948 GB/s
+Testing size 6144 KB, 22 workgroups
+22 workgroups, 6144 KB = 10.476192 GB/s
+Testing size 8192 KB, 22 workgroups
+22 workgroups, 8192 KB = 10.476192 GB/s
+Testing size 12288 KB, 22 workgroups
+22 workgroups, 12288 KB = 9.565218 GB/s
+Testing size 16384 KB, 22 workgroups
+22 workgroups, 16384 KB = 9.462366 GB/s
+Testing size 20480 KB, 22 workgroups
+22 workgroups, 20480 KB = 9.565218 GB/s
+Testing size 24576 KB, 22 workgroups
+22 workgroups, 24576 KB = 9.263159 GB/s
+Testing size 32768 KB, 22 workgroups
+22 workgroups, 32768 KB = 9.166667 GB/s
+Testing size 36864 KB, 22 workgroups
+22 workgroups, 36864 KB = 9.166667 GB/s
+Testing size 40960 KB, 22 workgroups
+22 workgroups, 40960 KB = 9.166667 GB/s
+Testing size 49152 KB, 22 workgroups
+22 workgroups, 49152 KB = 9.263159 GB/s
+Testing size 57344 KB, 22 workgroups
+22 workgroups, 57344 KB = 9.263159 GB/s
+Testing size 65536 KB, 22 workgroups
+22 workgroups, 65536 KB = 8.979592 GB/s
+Testing size 98304 KB, 22 workgroups
+22 workgroups, 98304 KB = 7.521368 GB/s
+Testing size 131072 KB, 22 workgroups
+22 workgroups, 131072 KB = 7.272728 GB/s
+Testing size 196608 KB, 22 workgroups
+22 workgroups, 196608 KB = 7.272728 GB/s
+Testing size 262144 KB, 22 workgroups
+22 workgroups, 262144 KB = 7.272728 GB/s
+Testing size 393216 KB, 22 workgroups
+22 workgroups, 393216 KB = 7.272728 GB/s
+Testing size 524288 KB, 22 workgroups
+22 workgroups, 524288 KB = 7.272728 GB/s
+Testing size 786432 KB, 22 workgroups
+22 workgroups, 786432 KB = 7.213115 GB/s
+Testing size 1048576 KB, 22 workgroups
+22 workgroups, 1048576 KB = 7.272728 GB/s
+Testing size 1572832 KB, 22 workgroups
+22 workgroups, 1572832 KB = 7.272728 GB/s
+Testing size 2097152 KB, 22 workgroups
+22 workgroups, 2097152 KB = 7.213115 GB/s
+Testing size 3145728 KB, 22 workgroups
+22 workgroups, 3145728 KB = 7.272728 GB/s
+Testing size 4194304 KB, 22 workgroups
+22 workgroups, 4194304 KB = 7.272728 GB/s
+Testing size 4 KB, 23 workgroups
+23 workgroups, 4 KB = 16.576578 GB/s
+Testing size 8 KB, 23 workgroups
+23 workgroups, 8 KB = 16.576578 GB/s
+Testing size 12 KB, 23 workgroups
+23 workgroups, 12 KB = 16.576578 GB/s
+Testing size 16 KB, 23 workgroups
+23 workgroups, 16 KB = 16.576578 GB/s
+Testing size 20 KB, 23 workgroups
+23 workgroups, 20 KB = 16.428572 GB/s
+Testing size 24 KB, 23 workgroups
+23 workgroups, 24 KB = 16.576578 GB/s
+Testing size 28 KB, 23 workgroups
+23 workgroups, 28 KB = 16.576578 GB/s
+Testing size 32 KB, 23 workgroups
+23 workgroups, 32 KB = 16.576578 GB/s
+Testing size 40 KB, 23 workgroups
+23 workgroups, 40 KB = 14.603175 GB/s
+Testing size 48 KB, 23 workgroups
+23 workgroups, 48 KB = 14.375001 GB/s
+Testing size 56 KB, 23 workgroups
+23 workgroups, 56 KB = 14.488190 GB/s
+Testing size 64 KB, 23 workgroups
+23 workgroups, 64 KB = 14.488190 GB/s
+Testing size 80 KB, 23 workgroups
+23 workgroups, 80 KB = 14.375001 GB/s
+Testing size 96 KB, 23 workgroups
+23 workgroups, 96 KB = 14.375001 GB/s
+Testing size 112 KB, 23 workgroups
+23 workgroups, 112 KB = 14.375001 GB/s
+Testing size 128 KB, 23 workgroups
+23 workgroups, 128 KB = 14.488190 GB/s
+Testing size 192 KB, 23 workgroups
+23 workgroups, 192 KB = 14.375001 GB/s
+Testing size 256 KB, 23 workgroups
+23 workgroups, 256 KB = 14.488190 GB/s
+Testing size 384 KB, 23 workgroups
+23 workgroups, 384 KB = 12.185431 GB/s
+Testing size 448 KB, 23 workgroups
+23 workgroups, 448 KB = 12.348994 GB/s
+Testing size 512 KB, 23 workgroups
+23 workgroups, 512 KB = 12.517008 GB/s
+Testing size 768 KB, 23 workgroups
+23 workgroups, 768 KB = 12.517008 GB/s
+Testing size 1024 KB, 23 workgroups
+23 workgroups, 1024 KB = 12.348994 GB/s
+Testing size 1536 KB, 23 workgroups
+23 workgroups, 1536 KB = 12.266667 GB/s
+Testing size 2048 KB, 23 workgroups
+23 workgroups, 2048 KB = 12.185431 GB/s
+Testing size 3072 KB, 23 workgroups
+23 workgroups, 3072 KB = 12.266667 GB/s
+Testing size 4096 KB, 23 workgroups
+23 workgroups, 4096 KB = 12.105264 GB/s
+Testing size 6144 KB, 23 workgroups
+23 workgroups, 6144 KB = 11.084338 GB/s
+Testing size 8192 KB, 23 workgroups
+23 workgroups, 8192 KB = 10.697675 GB/s
+Testing size 12288 KB, 23 workgroups
+23 workgroups, 12288 KB = 10.000001 GB/s
+Testing size 16384 KB, 23 workgroups
+23 workgroups, 16384 KB = 9.892474 GB/s
+Testing size 20480 KB, 23 workgroups
+23 workgroups, 20480 KB = 9.787234 GB/s
+Testing size 24576 KB, 23 workgroups
+23 workgroups, 24576 KB = 9.787234 GB/s
+Testing size 32768 KB, 23 workgroups
+23 workgroups, 32768 KB = 9.684211 GB/s
+Testing size 36864 KB, 23 workgroups
+23 workgroups, 36864 KB = 9.684211 GB/s
+Testing size 40960 KB, 23 workgroups
+23 workgroups, 40960 KB = 9.583334 GB/s
+Testing size 49152 KB, 23 workgroups
+23 workgroups, 49152 KB = 9.583334 GB/s
+Testing size 57344 KB, 23 workgroups
+23 workgroups, 57344 KB = 9.484537 GB/s
+Testing size 65536 KB, 23 workgroups
+23 workgroups, 65536 KB = 9.484537 GB/s
+Testing size 98304 KB, 23 workgroups
+23 workgroups, 98304 KB = 7.796611 GB/s
+Testing size 131072 KB, 23 workgroups
+23 workgroups, 131072 KB = 7.603306 GB/s
+Testing size 196608 KB, 23 workgroups
+23 workgroups, 196608 KB = 7.603306 GB/s
+Testing size 262144 KB, 23 workgroups
+23 workgroups, 262144 KB = 7.603306 GB/s
+Testing size 393216 KB, 23 workgroups
+23 workgroups, 393216 KB = 7.540984 GB/s
+Testing size 524288 KB, 23 workgroups
+23 workgroups, 524288 KB = 7.603306 GB/s
+Testing size 786432 KB, 23 workgroups
+23 workgroups, 786432 KB = 7.603306 GB/s
+Testing size 1048576 KB, 23 workgroups
+23 workgroups, 1048576 KB = 7.540984 GB/s
+Testing size 1572832 KB, 23 workgroups
+23 workgroups, 1572832 KB = 7.479675 GB/s
+Testing size 2097152 KB, 23 workgroups
+23 workgroups, 2097152 KB = 7.603306 GB/s
+Testing size 3145728 KB, 23 workgroups
+23 workgroups, 3145728 KB = 7.540984 GB/s
+Testing size 4194304 KB, 23 workgroups
+23 workgroups, 4194304 KB = 7.603306 GB/s
+Testing size 4 KB, 24 workgroups
+24 workgroups, 4 KB = 17.297298 GB/s
+Testing size 8 KB, 24 workgroups
+24 workgroups, 8 KB = 17.297298 GB/s
+Testing size 12 KB, 24 workgroups
+24 workgroups, 12 KB = 17.297298 GB/s
+Testing size 16 KB, 24 workgroups
+24 workgroups, 16 KB = 17.142859 GB/s
+Testing size 20 KB, 24 workgroups
+24 workgroups, 20 KB = 17.297298 GB/s
+Testing size 24 KB, 24 workgroups
+24 workgroups, 24 KB = 17.297298 GB/s
+Testing size 28 KB, 24 workgroups
+24 workgroups, 28 KB = 17.297298 GB/s
+Testing size 32 KB, 24 workgroups
+24 workgroups, 32 KB = 17.297298 GB/s
+Testing size 40 KB, 24 workgroups
+24 workgroups, 40 KB = 15.118112 GB/s
+Testing size 48 KB, 24 workgroups
+24 workgroups, 48 KB = 15.238096 GB/s
+Testing size 56 KB, 24 workgroups
+24 workgroups, 56 KB = 15.118112 GB/s
+Testing size 64 KB, 24 workgroups
+24 workgroups, 64 KB = 14.883722 GB/s
+Testing size 80 KB, 24 workgroups
+24 workgroups, 80 KB = 15.000001 GB/s
+Testing size 96 KB, 24 workgroups
+24 workgroups, 96 KB = 15.118112 GB/s
+Testing size 112 KB, 24 workgroups
+24 workgroups, 112 KB = 15.118112 GB/s
+Testing size 128 KB, 24 workgroups
+24 workgroups, 128 KB = 15.118112 GB/s
+Testing size 192 KB, 24 workgroups
+24 workgroups, 192 KB = 15.118112 GB/s
+Testing size 256 KB, 24 workgroups
+24 workgroups, 256 KB = 15.000001 GB/s
+Testing size 384 KB, 24 workgroups
+24 workgroups, 384 KB = 13.061225 GB/s
+Testing size 448 KB, 24 workgroups
+24 workgroups, 448 KB = 12.885907 GB/s
+Testing size 512 KB, 24 workgroups
+24 workgroups, 512 KB = 13.617023 GB/s
+Testing size 768 KB, 24 workgroups
+24 workgroups, 768 KB = 13.150685 GB/s
+Testing size 1024 KB, 24 workgroups
+24 workgroups, 1024 KB = 12.885907 GB/s
+Testing size 1536 KB, 24 workgroups
+24 workgroups, 1536 KB = 12.715233 GB/s
+Testing size 2048 KB, 24 workgroups
+24 workgroups, 2048 KB = 12.800001 GB/s
+Testing size 3072 KB, 24 workgroups
+24 workgroups, 3072 KB = 12.715233 GB/s
+Testing size 4096 KB, 24 workgroups
+24 workgroups, 4096 KB = 12.467535 GB/s
+Testing size 6144 KB, 24 workgroups
+24 workgroups, 6144 KB = 11.428574 GB/s
+Testing size 8192 KB, 24 workgroups
+24 workgroups, 8192 KB = 11.428574 GB/s
+Testing size 12288 KB, 24 workgroups
+24 workgroups, 12288 KB = 10.434785 GB/s
+Testing size 16384 KB, 24 workgroups
+24 workgroups, 16384 KB = 10.434785 GB/s
+Testing size 20480 KB, 24 workgroups
+24 workgroups, 20480 KB = 10.212768 GB/s
+Testing size 24576 KB, 24 workgroups
+24 workgroups, 24576 KB = 10.105265 GB/s
+Testing size 32768 KB, 24 workgroups
+24 workgroups, 32768 KB = 10.000002 GB/s
+Testing size 36864 KB, 24 workgroups
+24 workgroups, 36864 KB = 10.105265 GB/s
+Testing size 40960 KB, 24 workgroups
+24 workgroups, 40960 KB = 10.212768 GB/s
+Testing size 49152 KB, 24 workgroups
+24 workgroups, 49152 KB = 10.000002 GB/s
+Testing size 57344 KB, 24 workgroups
+24 workgroups, 57344 KB = 10.105265 GB/s
+Testing size 65536 KB, 24 workgroups
+24 workgroups, 65536 KB = 10.000002 GB/s
+Testing size 98304 KB, 24 workgroups
+24 workgroups, 98304 KB = 8.135594 GB/s
+Testing size 131072 KB, 24 workgroups
+24 workgroups, 131072 KB = 8.000002 GB/s
+Testing size 196608 KB, 24 workgroups
+24 workgroups, 196608 KB = 7.933886 GB/s
+Testing size 262144 KB, 24 workgroups
+24 workgroups, 262144 KB = 7.933886 GB/s
+Testing size 393216 KB, 24 workgroups
+24 workgroups, 393216 KB = 7.868854 GB/s
+Testing size 524288 KB, 24 workgroups
+24 workgroups, 524288 KB = 7.933886 GB/s
+Testing size 786432 KB, 24 workgroups
+24 workgroups, 786432 KB = 7.933886 GB/s
+Testing size 1048576 KB, 24 workgroups
+24 workgroups, 1048576 KB = 7.933886 GB/s
+Testing size 1572832 KB, 24 workgroups
+24 workgroups, 1572832 KB = 7.868854 GB/s
+Testing size 2097152 KB, 24 workgroups
+24 workgroups, 2097152 KB = 7.933886 GB/s
+Testing size 3145728 KB, 24 workgroups
+24 workgroups, 3145728 KB = 7.933886 GB/s
+Testing size 4194304 KB, 24 workgroups
+24 workgroups, 4194304 KB = 7.933886 GB/s
+Testing size 4 KB, 25 workgroups
+25 workgroups, 4 KB = 18.018021 GB/s
+Testing size 8 KB, 25 workgroups
+25 workgroups, 8 KB = 18.018021 GB/s
+Testing size 12 KB, 25 workgroups
+25 workgroups, 12 KB = 17.857145 GB/s
+Testing size 16 KB, 25 workgroups
+25 workgroups, 16 KB = 18.018021 GB/s
+Testing size 20 KB, 25 workgroups
+25 workgroups, 20 KB = 18.018021 GB/s
+Testing size 24 KB, 25 workgroups
+25 workgroups, 24 KB = 18.018021 GB/s
+Testing size 28 KB, 25 workgroups
+25 workgroups, 28 KB = 18.018021 GB/s
+Testing size 32 KB, 25 workgroups
+25 workgroups, 32 KB = 18.018021 GB/s
+Testing size 40 KB, 25 workgroups
+25 workgroups, 40 KB = 16.129034 GB/s
+Testing size 48 KB, 25 workgroups
+25 workgroups, 48 KB = 15.748034 GB/s
+Testing size 56 KB, 25 workgroups
+25 workgroups, 56 KB = 15.748034 GB/s
+Testing size 64 KB, 25 workgroups
+25 workgroups, 64 KB = 15.625002 GB/s
+Testing size 80 KB, 25 workgroups
+25 workgroups, 80 KB = 15.748034 GB/s
+Testing size 96 KB, 25 workgroups
+25 workgroups, 96 KB = 15.873018 GB/s
+Testing size 112 KB, 25 workgroups
+25 workgroups, 112 KB = 15.873018 GB/s
+Testing size 128 KB, 25 workgroups
+25 workgroups, 128 KB = 15.748034 GB/s
+Testing size 192 KB, 25 workgroups
+25 workgroups, 192 KB = 15.748034 GB/s
+Testing size 256 KB, 25 workgroups
+25 workgroups, 256 KB = 15.748034 GB/s
+Testing size 384 KB, 25 workgroups
+25 workgroups, 384 KB = 13.513515 GB/s
+Testing size 448 KB, 25 workgroups
+25 workgroups, 448 KB = 14.285716 GB/s
+Testing size 512 KB, 25 workgroups
+25 workgroups, 512 KB = 14.184399 GB/s
+Testing size 768 KB, 25 workgroups
+25 workgroups, 768 KB = 13.793105 GB/s
+Testing size 1024 KB, 25 workgroups
+25 workgroups, 1024 KB = 13.513515 GB/s
+Testing size 1536 KB, 25 workgroups
+25 workgroups, 1536 KB = 13.513515 GB/s
+Testing size 2048 KB, 25 workgroups
+25 workgroups, 2048 KB = 13.333335 GB/s
+Testing size 3072 KB, 25 workgroups
+25 workgroups, 3072 KB = 13.245035 GB/s
+Testing size 4096 KB, 25 workgroups
+25 workgroups, 4096 KB = 13.157896 GB/s
+Testing size 6144 KB, 25 workgroups
+25 workgroups, 6144 KB = 11.764708 GB/s
+Testing size 8192 KB, 25 workgroups
+25 workgroups, 8192 KB = 12.048194 GB/s
+Testing size 12288 KB, 25 workgroups
+25 workgroups, 12288 KB = 10.989013 GB/s
+Testing size 16384 KB, 25 workgroups
+25 workgroups, 16384 KB = 10.526317 GB/s
+Testing size 20480 KB, 25 workgroups
+25 workgroups, 20480 KB = 10.752689 GB/s
+Testing size 24576 KB, 25 workgroups
+25 workgroups, 24576 KB = 10.526317 GB/s
+Testing size 32768 KB, 25 workgroups
+25 workgroups, 32768 KB = 10.526317 GB/s
+Testing size 36864 KB, 25 workgroups
+25 workgroups, 36864 KB = 10.526317 GB/s
+Testing size 40960 KB, 25 workgroups
+25 workgroups, 40960 KB = 10.416668 GB/s
+Testing size 49152 KB, 25 workgroups
+25 workgroups, 49152 KB = 10.526317 GB/s
+Testing size 57344 KB, 25 workgroups
+25 workgroups, 57344 KB = 10.526317 GB/s
+Testing size 65536 KB, 25 workgroups
+25 workgroups, 65536 KB = 10.309279 GB/s
+Testing size 98304 KB, 25 workgroups
+25 workgroups, 98304 KB = 8.403362 GB/s
+Testing size 131072 KB, 25 workgroups
+25 workgroups, 131072 KB = 8.333334 GB/s
+Testing size 196608 KB, 25 workgroups
+25 workgroups, 196608 KB = 8.196722 GB/s
+Testing size 262144 KB, 25 workgroups
+25 workgroups, 262144 KB = 8.196722 GB/s
+Testing size 393216 KB, 25 workgroups
+25 workgroups, 393216 KB = 8.264463 GB/s
+Testing size 524288 KB, 25 workgroups
+25 workgroups, 524288 KB = 8.196722 GB/s
+Testing size 786432 KB, 25 workgroups
+25 workgroups, 786432 KB = 8.264463 GB/s
+Testing size 1048576 KB, 25 workgroups
+25 workgroups, 1048576 KB = 8.264463 GB/s
+Testing size 1572832 KB, 25 workgroups
+25 workgroups, 1572832 KB = 8.264463 GB/s
+Testing size 2097152 KB, 25 workgroups
+25 workgroups, 2097152 KB = 8.264463 GB/s
+Testing size 3145728 KB, 25 workgroups
+25 workgroups, 3145728 KB = 8.264463 GB/s
+Testing size 4194304 KB, 25 workgroups
+25 workgroups, 4194304 KB = 8.264463 GB/s
+Testing size 4 KB, 26 workgroups
+26 workgroups, 4 KB = 18.738741 GB/s
+Testing size 8 KB, 26 workgroups
+26 workgroups, 8 KB = 18.571430 GB/s
+Testing size 12 KB, 26 workgroups
+26 workgroups, 12 KB = 18.909094 GB/s
+Testing size 16 KB, 26 workgroups
+26 workgroups, 16 KB = 18.738741 GB/s
+Testing size 20 KB, 26 workgroups
+26 workgroups, 20 KB = 18.738741 GB/s
+Testing size 24 KB, 26 workgroups
+26 workgroups, 24 KB = 18.738741 GB/s
+Testing size 28 KB, 26 workgroups
+26 workgroups, 28 KB = 18.738741 GB/s
+Testing size 32 KB, 26 workgroups
+26 workgroups, 32 KB = 18.738741 GB/s
+Testing size 40 KB, 26 workgroups
+26 workgroups, 40 KB = 16.640001 GB/s
+Testing size 48 KB, 26 workgroups
+26 workgroups, 48 KB = 16.250002 GB/s
+Testing size 56 KB, 26 workgroups
+26 workgroups, 56 KB = 16.507938 GB/s
+Testing size 64 KB, 26 workgroups
+26 workgroups, 64 KB = 16.377954 GB/s
+Testing size 80 KB, 26 workgroups
+26 workgroups, 80 KB = 16.377954 GB/s
+Testing size 96 KB, 26 workgroups
+26 workgroups, 96 KB = 16.377954 GB/s
+Testing size 112 KB, 26 workgroups
+26 workgroups, 112 KB = 16.377954 GB/s
+Testing size 128 KB, 26 workgroups
+26 workgroups, 128 KB = 16.377954 GB/s
+Testing size 192 KB, 26 workgroups
+26 workgroups, 192 KB = 16.377954 GB/s
+Testing size 256 KB, 26 workgroups
+26 workgroups, 256 KB = 16.250002 GB/s
+Testing size 384 KB, 26 workgroups
+26 workgroups, 384 KB = 14.149661 GB/s
+Testing size 448 KB, 26 workgroups
+26 workgroups, 448 KB = 14.751775 GB/s
+Testing size 512 KB, 26 workgroups
+26 workgroups, 512 KB = 13.959733 GB/s
+Testing size 768 KB, 26 workgroups
+26 workgroups, 768 KB = 14.344830 GB/s
+Testing size 1024 KB, 26 workgroups
+26 workgroups, 1024 KB = 14.149661 GB/s
+Testing size 1536 KB, 26 workgroups
+26 workgroups, 1536 KB = 14.054056 GB/s
+Testing size 2048 KB, 26 workgroups
+26 workgroups, 2048 KB = 13.866669 GB/s
+Testing size 3072 KB, 26 workgroups
+26 workgroups, 3072 KB = 13.774836 GB/s
+Testing size 4096 KB, 26 workgroups
+26 workgroups, 4096 KB = 13.866669 GB/s
+Testing size 6144 KB, 26 workgroups
+26 workgroups, 6144 KB = 13.000002 GB/s
+Testing size 8192 KB, 26 workgroups
+26 workgroups, 8192 KB = 12.530122 GB/s
+Testing size 12288 KB, 26 workgroups
+26 workgroups, 12288 KB = 11.428573 GB/s
+Testing size 16384 KB, 26 workgroups
+26 workgroups, 16384 KB = 11.304349 GB/s
+Testing size 20480 KB, 26 workgroups
+26 workgroups, 20480 KB = 11.063831 GB/s
+Testing size 24576 KB, 26 workgroups
+26 workgroups, 24576 KB = 10.833335 GB/s
+Testing size 32768 KB, 26 workgroups
+26 workgroups, 32768 KB = 10.947370 GB/s
+Testing size 36864 KB, 26 workgroups
+26 workgroups, 36864 KB = 10.833335 GB/s
+Testing size 40960 KB, 26 workgroups
+26 workgroups, 40960 KB = 10.947370 GB/s
+Testing size 49152 KB, 26 workgroups
+26 workgroups, 49152 KB = 10.947370 GB/s
+Testing size 57344 KB, 26 workgroups
+26 workgroups, 57344 KB = 10.947370 GB/s
+Testing size 65536 KB, 26 workgroups
+26 workgroups, 65536 KB = 10.833335 GB/s
+Testing size 98304 KB, 26 workgroups
+26 workgroups, 98304 KB = 8.739497 GB/s
+Testing size 131072 KB, 26 workgroups
+26 workgroups, 131072 KB = 8.666668 GB/s
+Testing size 196608 KB, 26 workgroups
+26 workgroups, 196608 KB = 8.595042 GB/s
+Testing size 262144 KB, 26 workgroups
+26 workgroups, 262144 KB = 8.524591 GB/s
+Testing size 393216 KB, 26 workgroups
+26 workgroups, 393216 KB = 8.595042 GB/s
+Testing size 524288 KB, 26 workgroups
+26 workgroups, 524288 KB = 8.595042 GB/s
+Testing size 786432 KB, 26 workgroups
+26 workgroups, 786432 KB = 8.595042 GB/s
+Testing size 1048576 KB, 26 workgroups
+26 workgroups, 1048576 KB = 8.595042 GB/s
+Testing size 1572832 KB, 26 workgroups
+26 workgroups, 1572832 KB = 8.595042 GB/s
+Testing size 2097152 KB, 26 workgroups
+26 workgroups, 2097152 KB = 8.595042 GB/s
+Testing size 3145728 KB, 26 workgroups
+26 workgroups, 3145728 KB = 8.595042 GB/s
+Testing size 4194304 KB, 26 workgroups
+26 workgroups, 4194304 KB = 8.595042 GB/s
+Testing size 4 KB, 27 workgroups
+27 workgroups, 4 KB = 19.285715 GB/s
+Testing size 8 KB, 27 workgroups
+27 workgroups, 8 KB = 19.459459 GB/s
+Testing size 12 KB, 27 workgroups
+27 workgroups, 12 KB = 19.459459 GB/s
+Testing size 16 KB, 27 workgroups
+27 workgroups, 16 KB = 19.459459 GB/s
+Testing size 20 KB, 27 workgroups
+27 workgroups, 20 KB = 19.459459 GB/s
+Testing size 24 KB, 27 workgroups
+27 workgroups, 24 KB = 19.459459 GB/s
+Testing size 28 KB, 27 workgroups
+27 workgroups, 28 KB = 19.459459 GB/s
+Testing size 32 KB, 27 workgroups
+27 workgroups, 32 KB = 19.459459 GB/s
+Testing size 40 KB, 27 workgroups
+27 workgroups, 40 KB = 17.007874 GB/s
+Testing size 48 KB, 27 workgroups
+27 workgroups, 48 KB = 16.875000 GB/s
+Testing size 56 KB, 27 workgroups
+27 workgroups, 56 KB = 17.007874 GB/s
+Testing size 64 KB, 27 workgroups
+27 workgroups, 64 KB = 17.007874 GB/s
+Testing size 80 KB, 27 workgroups
+27 workgroups, 80 KB = 17.007874 GB/s
+Testing size 96 KB, 27 workgroups
+27 workgroups, 96 KB = 16.875000 GB/s
+Testing size 112 KB, 27 workgroups
+27 workgroups, 112 KB = 17.007874 GB/s
+Testing size 128 KB, 27 workgroups
+27 workgroups, 128 KB = 17.007874 GB/s
+Testing size 192 KB, 27 workgroups
+27 workgroups, 192 KB = 17.007874 GB/s
+Testing size 256 KB, 27 workgroups
+27 workgroups, 256 KB = 16.875000 GB/s
+Testing size 384 KB, 27 workgroups
+27 workgroups, 384 KB = 14.594595 GB/s
+Testing size 448 KB, 27 workgroups
+27 workgroups, 448 KB = 14.896552 GB/s
+Testing size 512 KB, 27 workgroups
+27 workgroups, 512 KB = 15.211267 GB/s
+Testing size 768 KB, 27 workgroups
+27 workgroups, 768 KB = 14.896552 GB/s
+Testing size 1024 KB, 27 workgroups
+27 workgroups, 1024 KB = 14.594595 GB/s
+Testing size 1536 KB, 27 workgroups
+27 workgroups, 1536 KB = 14.496644 GB/s
+Testing size 2048 KB, 27 workgroups
+27 workgroups, 2048 KB = 14.210526 GB/s
+Testing size 3072 KB, 27 workgroups
+27 workgroups, 3072 KB = 14.304636 GB/s
+Testing size 4096 KB, 27 workgroups
+27 workgroups, 4096 KB = 14.210528 GB/s
+Testing size 6144 KB, 27 workgroups
+27 workgroups, 6144 KB = 12.857144 GB/s
+Testing size 8192 KB, 27 workgroups
+27 workgroups, 8192 KB = 12.705884 GB/s
+Testing size 12288 KB, 27 workgroups
+27 workgroups, 12288 KB = 12.134832 GB/s
+Testing size 16384 KB, 27 workgroups
+27 workgroups, 16384 KB = 11.739132 GB/s
+Testing size 20480 KB, 27 workgroups
+27 workgroups, 20480 KB = 11.612905 GB/s
+Testing size 24576 KB, 27 workgroups
+27 workgroups, 24576 KB = 11.612905 GB/s
+Testing size 32768 KB, 27 workgroups
+27 workgroups, 32768 KB = 11.134022 GB/s
+Testing size 36864 KB, 27 workgroups
+27 workgroups, 36864 KB = 11.368423 GB/s
+Testing size 40960 KB, 27 workgroups
+27 workgroups, 40960 KB = 11.250001 GB/s
+Testing size 49152 KB, 27 workgroups
+27 workgroups, 49152 KB = 11.368423 GB/s
+Testing size 57344 KB, 27 workgroups
+27 workgroups, 57344 KB = 11.250001 GB/s
+Testing size 65536 KB, 27 workgroups
+27 workgroups, 65536 KB = 11.134022 GB/s
+Testing size 98304 KB, 27 workgroups
+27 workgroups, 98304 KB = 9.075631 GB/s
+Testing size 131072 KB, 27 workgroups
+27 workgroups, 131072 KB = 8.780489 GB/s
+Testing size 196608 KB, 27 workgroups
+27 workgroups, 196608 KB = 8.925621 GB/s
+Testing size 262144 KB, 27 workgroups
+27 workgroups, 262144 KB = 9.000001 GB/s
+Testing size 393216 KB, 27 workgroups
+27 workgroups, 393216 KB = 8.925621 GB/s
+Testing size 524288 KB, 27 workgroups
+27 workgroups, 524288 KB = 8.925621 GB/s
+Testing size 786432 KB, 27 workgroups
+27 workgroups, 786432 KB = 8.925621 GB/s
+Testing size 1048576 KB, 27 workgroups
+27 workgroups, 1048576 KB = 8.925621 GB/s
+Testing size 1572832 KB, 27 workgroups
+27 workgroups, 1572832 KB = 8.925621 GB/s
+Testing size 2097152 KB, 27 workgroups
+27 workgroups, 2097152 KB = 8.925621 GB/s
+Testing size 3145728 KB, 27 workgroups
+27 workgroups, 3145728 KB = 8.925621 GB/s
+Testing size 4194304 KB, 27 workgroups
+27 workgroups, 4194304 KB = 8.925621 GB/s
+Testing size 4 KB, 28 workgroups
+28 workgroups, 4 KB = 20.180180 GB/s
+Testing size 8 KB, 28 workgroups
+28 workgroups, 8 KB = 20.180180 GB/s
+Testing size 12 KB, 28 workgroups
+28 workgroups, 12 KB = 20.180180 GB/s
+Testing size 16 KB, 28 workgroups
+28 workgroups, 16 KB = 20.180180 GB/s
+Testing size 20 KB, 28 workgroups
+28 workgroups, 20 KB = 20.180180 GB/s
+Testing size 24 KB, 28 workgroups
+28 workgroups, 24 KB = 20.180180 GB/s
+Testing size 28 KB, 28 workgroups
+28 workgroups, 28 KB = 20.180180 GB/s
+Testing size 32 KB, 28 workgroups
+28 workgroups, 32 KB = 20.180180 GB/s
+Testing size 40 KB, 28 workgroups
+28 workgroups, 40 KB = 17.777779 GB/s
+Testing size 48 KB, 28 workgroups
+28 workgroups, 48 KB = 17.637794 GB/s
+Testing size 56 KB, 28 workgroups
+28 workgroups, 56 KB = 17.637794 GB/s
+Testing size 64 KB, 28 workgroups
+28 workgroups, 64 KB = 17.637794 GB/s
+Testing size 80 KB, 28 workgroups
+28 workgroups, 80 KB = 17.637794 GB/s
+Testing size 96 KB, 28 workgroups
+28 workgroups, 96 KB = 17.637794 GB/s
+Testing size 112 KB, 28 workgroups
+28 workgroups, 112 KB = 17.637794 GB/s
+Testing size 128 KB, 28 workgroups
+28 workgroups, 128 KB = 17.637794 GB/s
+Testing size 192 KB, 28 workgroups
+28 workgroups, 192 KB = 17.500000 GB/s
+Testing size 256 KB, 28 workgroups
+28 workgroups, 256 KB = 17.637794 GB/s
+Testing size 384 KB, 28 workgroups
+28 workgroups, 384 KB = 15.135135 GB/s
+Testing size 448 KB, 28 workgroups
+28 workgroups, 448 KB = 15.774648 GB/s
+Testing size 512 KB, 28 workgroups
+28 workgroups, 512 KB = 15.886525 GB/s
+Testing size 768 KB, 28 workgroups
+28 workgroups, 768 KB = 15.238095 GB/s
+Testing size 1024 KB, 28 workgroups
+28 workgroups, 1024 KB = 15.448276 GB/s
+Testing size 1536 KB, 28 workgroups
+28 workgroups, 1536 KB = 14.834437 GB/s
+Testing size 2048 KB, 28 workgroups
+28 workgroups, 2048 KB = 14.834437 GB/s
+Testing size 3072 KB, 28 workgroups
+28 workgroups, 3072 KB = 14.736842 GB/s
+Testing size 4096 KB, 28 workgroups
+28 workgroups, 4096 KB = 14.736844 GB/s
+Testing size 6144 KB, 28 workgroups
+28 workgroups, 6144 KB = 13.333335 GB/s
+Testing size 8192 KB, 28 workgroups
+28 workgroups, 8192 KB = 13.333335 GB/s
+Testing size 12288 KB, 28 workgroups
+28 workgroups, 12288 KB = 12.173914 GB/s
+Testing size 16384 KB, 28 workgroups
+28 workgroups, 16384 KB = 11.914895 GB/s
+Testing size 20480 KB, 28 workgroups
+28 workgroups, 20480 KB = 11.914895 GB/s
+Testing size 24576 KB, 28 workgroups
+28 workgroups, 24576 KB = 11.789475 GB/s
+Testing size 32768 KB, 28 workgroups
+28 workgroups, 32768 KB = 11.789475 GB/s
+Testing size 36864 KB, 28 workgroups
+28 workgroups, 36864 KB = 11.666668 GB/s
+Testing size 40960 KB, 28 workgroups
+28 workgroups, 40960 KB = 11.666668 GB/s
+Testing size 49152 KB, 28 workgroups
+28 workgroups, 49152 KB = 11.789475 GB/s
+Testing size 57344 KB, 28 workgroups
+28 workgroups, 57344 KB = 11.666668 GB/s
+Testing size 65536 KB, 28 workgroups
+28 workgroups, 65536 KB = 11.546393 GB/s
+Testing size 98304 KB, 28 workgroups
+28 workgroups, 98304 KB = 9.411766 GB/s
+Testing size 131072 KB, 28 workgroups
+28 workgroups, 131072 KB = 9.105692 GB/s
+Testing size 196608 KB, 28 workgroups
+28 workgroups, 196608 KB = 9.180329 GB/s
+Testing size 262144 KB, 28 workgroups
+28 workgroups, 262144 KB = 9.180329 GB/s
+Testing size 393216 KB, 28 workgroups
+28 workgroups, 393216 KB = 9.180329 GB/s
+Testing size 524288 KB, 28 workgroups
+28 workgroups, 524288 KB = 9.256199 GB/s
+Testing size 786432 KB, 28 workgroups
+28 workgroups, 786432 KB = 9.256199 GB/s
+Testing size 1048576 KB, 28 workgroups
+28 workgroups, 1048576 KB = 9.256199 GB/s
+Testing size 1572832 KB, 28 workgroups
+28 workgroups, 1572832 KB = 9.256199 GB/s
+Testing size 2097152 KB, 28 workgroups
+28 workgroups, 2097152 KB = 9.256199 GB/s
+Testing size 3145728 KB, 28 workgroups
+28 workgroups, 3145728 KB = 9.256199 GB/s
+Testing size 4194304 KB, 28 workgroups
+28 workgroups, 4194304 KB = 9.256199 GB/s
+Testing size 4 KB, 29 workgroups
+29 workgroups, 4 KB = 20.900902 GB/s
+Testing size 8 KB, 29 workgroups
+29 workgroups, 8 KB = 20.900902 GB/s
+Testing size 12 KB, 29 workgroups
+29 workgroups, 12 KB = 20.900902 GB/s
+Testing size 16 KB, 29 workgroups
+29 workgroups, 16 KB = 20.900902 GB/s
+Testing size 20 KB, 29 workgroups
+29 workgroups, 20 KB = 20.900902 GB/s
+Testing size 24 KB, 29 workgroups
+29 workgroups, 24 KB = 20.900902 GB/s
+Testing size 28 KB, 29 workgroups
+29 workgroups, 28 KB = 20.900902 GB/s
+Testing size 32 KB, 29 workgroups
+29 workgroups, 32 KB = 20.714285 GB/s
+Testing size 40 KB, 29 workgroups
+29 workgroups, 40 KB = 18.267717 GB/s
+Testing size 48 KB, 29 workgroups
+29 workgroups, 48 KB = 18.267717 GB/s
+Testing size 56 KB, 29 workgroups
+29 workgroups, 56 KB = 18.267717 GB/s
+Testing size 64 KB, 29 workgroups
+29 workgroups, 64 KB = 18.267717 GB/s
+Testing size 80 KB, 29 workgroups
+29 workgroups, 80 KB = 18.267717 GB/s
+Testing size 96 KB, 29 workgroups
+29 workgroups, 96 KB = 18.267717 GB/s
+Testing size 112 KB, 29 workgroups
+29 workgroups, 112 KB = 18.267717 GB/s
+Testing size 128 KB, 29 workgroups
+29 workgroups, 128 KB = 18.125000 GB/s
+Testing size 192 KB, 29 workgroups
+29 workgroups, 192 KB = 18.267717 GB/s
+Testing size 256 KB, 29 workgroups
+29 workgroups, 256 KB = 18.267717 GB/s
+Testing size 384 KB, 29 workgroups
+29 workgroups, 384 KB = 15.570470 GB/s
+Testing size 448 KB, 29 workgroups
+29 workgroups, 448 KB = 16.453901 GB/s
+Testing size 512 KB, 29 workgroups
+29 workgroups, 512 KB = 16.571428 GB/s
+Testing size 768 KB, 29 workgroups
+29 workgroups, 768 KB = 16.000000 GB/s
+Testing size 1024 KB, 29 workgroups
+29 workgroups, 1024 KB = 15.570470 GB/s
+Testing size 1536 KB, 29 workgroups
+29 workgroups, 1536 KB = 15.570470 GB/s
+Testing size 2048 KB, 29 workgroups
+29 workgroups, 2048 KB = 15.364239 GB/s
+Testing size 3072 KB, 29 workgroups
+29 workgroups, 3072 KB = 15.263158 GB/s
+Testing size 4096 KB, 29 workgroups
+29 workgroups, 4096 KB = 15.263160 GB/s
+Testing size 6144 KB, 29 workgroups
+29 workgroups, 6144 KB = 13.647060 GB/s
+Testing size 8192 KB, 29 workgroups
+29 workgroups, 8192 KB = 13.809525 GB/s
+Testing size 12288 KB, 29 workgroups
+29 workgroups, 12288 KB = 12.747254 GB/s
+Testing size 16384 KB, 29 workgroups
+29 workgroups, 16384 KB = 12.473120 GB/s
+Testing size 20480 KB, 29 workgroups
+29 workgroups, 20480 KB = 12.340426 GB/s
+Testing size 24576 KB, 29 workgroups
+29 workgroups, 24576 KB = 12.340426 GB/s
+Testing size 32768 KB, 29 workgroups
+29 workgroups, 32768 KB = 12.340426 GB/s
+Testing size 36864 KB, 29 workgroups
+29 workgroups, 36864 KB = 12.340426 GB/s
+Testing size 40960 KB, 29 workgroups
+29 workgroups, 40960 KB = 12.210527 GB/s
+Testing size 49152 KB, 29 workgroups
+29 workgroups, 49152 KB = 12.210527 GB/s
+Testing size 57344 KB, 29 workgroups
+29 workgroups, 57344 KB = 12.210527 GB/s
+Testing size 65536 KB, 29 workgroups
+29 workgroups, 65536 KB = 12.083335 GB/s
+Testing size 98304 KB, 29 workgroups
+29 workgroups, 98304 KB = 9.586778 GB/s
+Testing size 131072 KB, 29 workgroups
+29 workgroups, 131072 KB = 9.508198 GB/s
+Testing size 196608 KB, 29 workgroups
+29 workgroups, 196608 KB = 9.586778 GB/s
+Testing size 262144 KB, 29 workgroups
+29 workgroups, 262144 KB = 9.508198 GB/s
+Testing size 393216 KB, 29 workgroups
+29 workgroups, 393216 KB = 9.430895 GB/s
+Testing size 524288 KB, 29 workgroups
+29 workgroups, 524288 KB = 9.586778 GB/s
+Testing size 786432 KB, 29 workgroups
+29 workgroups, 786432 KB = 9.586778 GB/s
+Testing size 1048576 KB, 29 workgroups
+29 workgroups, 1048576 KB = 9.586778 GB/s
+Testing size 1572832 KB, 29 workgroups
+29 workgroups, 1572832 KB = 9.586778 GB/s
+Testing size 2097152 KB, 29 workgroups
+29 workgroups, 2097152 KB = 9.586778 GB/s
+Testing size 3145728 KB, 29 workgroups
+29 workgroups, 3145728 KB = 9.586778 GB/s
+Testing size 4194304 KB, 29 workgroups
+29 workgroups, 4194304 KB = 9.586778 GB/s
+Testing size 4 KB, 30 workgroups
+30 workgroups, 4 KB = 21.621622 GB/s
+Testing size 8 KB, 30 workgroups
+30 workgroups, 8 KB = 21.621622 GB/s
+Testing size 12 KB, 30 workgroups
+30 workgroups, 12 KB = 21.621622 GB/s
+Testing size 16 KB, 30 workgroups
+30 workgroups, 16 KB = 21.621622 GB/s
+Testing size 20 KB, 30 workgroups
+30 workgroups, 20 KB = 21.621622 GB/s
+Testing size 24 KB, 30 workgroups
+30 workgroups, 24 KB = 21.621622 GB/s
+Testing size 28 KB, 30 workgroups
+30 workgroups, 28 KB = 21.428572 GB/s
+Testing size 32 KB, 30 workgroups
+30 workgroups, 32 KB = 21.621622 GB/s
+Testing size 40 KB, 30 workgroups
+30 workgroups, 40 KB = 18.897638 GB/s
+Testing size 48 KB, 30 workgroups
+30 workgroups, 48 KB = 18.897638 GB/s
+Testing size 56 KB, 30 workgroups
+30 workgroups, 56 KB = 18.897638 GB/s
+Testing size 64 KB, 30 workgroups
+30 workgroups, 64 KB = 18.897638 GB/s
+Testing size 80 KB, 30 workgroups
+30 workgroups, 80 KB = 18.897638 GB/s
+Testing size 96 KB, 30 workgroups
+30 workgroups, 96 KB = 18.897638 GB/s
+Testing size 112 KB, 30 workgroups
+30 workgroups, 112 KB = 18.750000 GB/s
+Testing size 128 KB, 30 workgroups
+30 workgroups, 128 KB = 18.897638 GB/s
+Testing size 192 KB, 30 workgroups
+30 workgroups, 192 KB = 18.897638 GB/s
+Testing size 256 KB, 30 workgroups
+30 workgroups, 256 KB = 18.897638 GB/s
+Testing size 384 KB, 30 workgroups
+30 workgroups, 384 KB = 16.000000 GB/s
+Testing size 448 KB, 30 workgroups
+30 workgroups, 448 KB = 17.142857 GB/s
+Testing size 512 KB, 30 workgroups
+30 workgroups, 512 KB = 17.142857 GB/s
+Testing size 768 KB, 30 workgroups
+30 workgroups, 768 KB = 16.551723 GB/s
+Testing size 1024 KB, 30 workgroups
+30 workgroups, 1024 KB = 16.216217 GB/s
+Testing size 1536 KB, 30 workgroups
+30 workgroups, 1536 KB = 15.894040 GB/s
+Testing size 2048 KB, 30 workgroups
+30 workgroups, 2048 KB = 16.000000 GB/s
+Testing size 3072 KB, 30 workgroups
+30 workgroups, 3072 KB = 15.894040 GB/s
+Testing size 4096 KB, 30 workgroups
+30 workgroups, 4096 KB = 15.789475 GB/s
+Testing size 6144 KB, 30 workgroups
+30 workgroups, 6144 KB = 14.634148 GB/s
+Testing size 8192 KB, 30 workgroups
+30 workgroups, 8192 KB = 14.457832 GB/s
+Testing size 12288 KB, 30 workgroups
+30 workgroups, 12288 KB = 13.043480 GB/s
+Testing size 16384 KB, 30 workgroups
+30 workgroups, 16384 KB = 12.631580 GB/s
+Testing size 20480 KB, 30 workgroups
+30 workgroups, 20480 KB = 12.765959 GB/s
+Testing size 24576 KB, 30 workgroups
+30 workgroups, 24576 KB = 12.903227 GB/s
+Testing size 32768 KB, 30 workgroups
+30 workgroups, 32768 KB = 12.765959 GB/s
+Testing size 36864 KB, 30 workgroups
+30 workgroups, 36864 KB = 12.500001 GB/s
+Testing size 40960 KB, 30 workgroups
+30 workgroups, 40960 KB = 12.631580 GB/s
+Testing size 49152 KB, 30 workgroups
+30 workgroups, 49152 KB = 12.765959 GB/s
+Testing size 57344 KB, 30 workgroups
+30 workgroups, 57344 KB = 12.500001 GB/s
+Testing size 65536 KB, 30 workgroups
+30 workgroups, 65536 KB = 11.881189 GB/s
+Testing size 98304 KB, 30 workgroups
+30 workgroups, 98304 KB = 10.169493 GB/s
+Testing size 131072 KB, 30 workgroups
+30 workgroups, 131072 KB = 10.169493 GB/s
+Testing size 196608 KB, 30 workgroups
+30 workgroups, 196608 KB = 9.836066 GB/s
+Testing size 262144 KB, 30 workgroups
+30 workgroups, 262144 KB = 10.169493 GB/s
+Testing size 393216 KB, 30 workgroups
+30 workgroups, 393216 KB = 9.917356 GB/s
+Testing size 524288 KB, 30 workgroups
+30 workgroups, 524288 KB = 9.836066 GB/s
+Testing size 786432 KB, 30 workgroups
+30 workgroups, 786432 KB = 9.836066 GB/s
+Testing size 1048576 KB, 30 workgroups
+30 workgroups, 1048576 KB = 9.917356 GB/s
+Testing size 1572832 KB, 30 workgroups
+30 workgroups, 1572832 KB = 9.836066 GB/s
+Testing size 2097152 KB, 30 workgroups
+30 workgroups, 2097152 KB = 9.917356 GB/s
+Testing size 3145728 KB, 30 workgroups
+30 workgroups, 3145728 KB = 9.917356 GB/s
+Testing size 4194304 KB, 30 workgroups
+30 workgroups, 4194304 KB = 9.836066 GB/s
+,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30
+4,0.720721,1.441441,2.162162,2.882883,3.571429,4.324325,5.045045,5.765766,6.486487,7.207208,7.927928,8.571429,9.369370,10.090090,10.810811,11.531531,12.252254,12.972974,13.693695,14.414415,15.135138,15.855857,16.576578,17.297298,18.018021,18.738741,19.285715,20.180180,20.900902,21.621622
+8,0.720721,1.441441,2.162162,2.857143,3.603604,4.324325,5.045045,5.765766,6.486487,7.207208,7.927928,8.648649,9.369370,10.090090,10.810811,11.531531,12.252254,12.972974,13.571429,14.414415,15.135138,15.855857,16.576578,17.297298,18.018021,18.571430,19.459459,20.180180,20.900902,21.621622
+12,0.720721,1.441441,2.142857,2.882883,3.603604,4.324325,5.045045,5.765766,6.486487,7.207208,7.857143,8.648649,9.369370,10.090090,10.810811,11.531531,12.252254,12.857144,13.693695,14.414415,15.135138,15.855857,16.576578,17.297298,17.857145,18.909094,19.459459,20.180180,20.900902,21.621622
+16,0.720721,1.428571,2.162162,2.882883,3.603604,4.324325,5.045045,5.765766,6.486487,7.142858,7.927928,8.648649,9.369370,10.090090,10.810811,11.531531,12.142859,12.972974,13.693695,14.414415,15.135138,15.855857,16.576578,17.142859,18.018021,18.738741,19.459459,20.180180,20.900902,21.621622
+20,0.720721,1.441441,2.162162,2.882883,3.603604,4.324325,5.045045,5.765766,6.428572,7.207208,7.927928,8.648649,9.369370,10.090090,10.810811,11.428572,12.252254,12.972974,13.693695,14.414415,15.135138,15.855857,16.428572,17.297298,18.018021,18.738741,19.459459,20.180180,20.900902,21.621622
+24,0.714286,1.441441,2.162162,2.882883,3.603604,4.324325,5.045045,5.714286,6.486487,7.207208,7.927928,8.648649,9.369370,10.090090,10.810811,11.531531,12.252254,12.972974,13.693695,14.414415,15.135138,15.855857,16.576578,17.297298,18.018021,18.738741,19.459459,20.180180,20.900902,21.621622
+28,0.720721,1.441441,2.162162,2.882883,3.603604,4.324325,5.000000,5.765766,6.486487,7.207208,7.927928,8.648649,9.369370,10.090090,10.714286,11.531531,12.252254,12.972974,13.693695,14.414415,15.135138,15.714287,16.576578,17.297298,18.018021,18.738741,19.459459,20.180180,20.900902,21.428572
+32,0.720721,1.441441,2.162162,2.882883,3.603604,4.324325,5.045045,5.765766,6.486487,7.207208,7.927928,8.648649,9.369370,10.000000,10.810811,11.531531,12.252254,12.972974,13.693695,14.414415,15.000002,15.855857,16.576578,17.297298,18.018021,18.738741,19.459459,20.180180,20.714285,21.621622
+40,0.661157,1.259843,1.920000,2.539683,3.252033,3.840000,4.409449,5.289256,5.901640,6.349207,6.984128,7.741936,8.188977,8.960000,9.523809,10.078740,10.880001,11.338584,12.160001,12.500001,13.440001,14.080001,14.603175,15.118112,16.129034,16.640001,17.007874,17.777779,18.267717,18.897638
+48,0.650406,1.300813,1.889764,2.539683,3.149606,3.870968,4.516129,5.039370,5.669292,6.451613,7.040000,7.559056,8.253969,8.960000,9.448819,10.158731,10.793652,11.338584,11.968505,12.598426,13.440001,13.968255,14.375001,15.238096,15.748034,16.250002,16.875000,17.637794,18.267717,18.897638
+56,0.666667,1.300813,1.920000,2.500000,3.200000,3.779528,4.552845,5.245902,5.714286,6.349207,6.875000,7.619048,8.253969,9.032258,9.448819,10.078740,10.793652,11.338584,12.063493,12.598426,13.228349,13.858269,14.488190,15.118112,15.748034,16.507938,17.007874,17.637794,18.267717,18.897638
+64,0.650406,1.280000,1.875000,2.539683,3.200000,3.809524,4.480000,5.039370,5.669292,6.250000,6.929134,7.559056,8.188977,8.818897,9.448819,10.078740,10.708662,11.162791,11.968505,12.598426,13.228349,13.858269,14.488190,14.883722,15.625002,16.377954,17.007874,17.637794,18.267717,18.897638
+80,0.640000,1.259843,1.951220,2.560000,3.149606,3.779528,4.444445,5.079365,5.669292,6.299213,6.929134,7.559056,8.253969,8.818897,9.523809,10.078740,10.625001,11.338584,11.968505,12.598426,13.228349,13.858269,14.375001,15.000001,15.748034,16.377954,17.007874,17.637794,18.267717,18.897638
+96,0.650406,1.269841,1.967213,2.539683,3.225807,4.000000,4.409449,5.000000,5.714286,6.299213,7.040000,7.559056,8.188977,8.818897,9.448819,10.000000,10.708662,11.428573,11.968505,12.598426,13.228349,13.858269,14.375001,15.118112,15.873018,16.377954,16.875000,17.637794,18.267717,18.897638
+112,0.640000,1.280000,1.889764,2.580645,3.200000,3.840000,4.409449,5.039370,5.669292,6.299213,6.929134,7.619048,8.188977,8.818897,9.375000,10.078740,10.708662,11.338584,11.968505,12.598426,13.228349,13.643412,14.375001,15.118112,15.873018,16.377954,17.007874,17.637794,18.267717,18.750000
+128,0.629921,1.322314,1.920000,2.519685,3.149606,3.779528,4.516129,5.079365,5.669292,6.299213,6.929134,7.559056,8.188977,8.750000,9.448819,10.078740,10.793652,11.338584,11.968505,12.598426,13.125002,13.858269,14.488190,15.118112,15.748034,16.377954,17.007874,17.637794,18.125000,18.897638
+192,0.645161,1.311475,1.889764,2.601626,3.200000,3.840000,4.409449,5.039370,5.669292,6.349207,6.929134,7.559056,8.125001,8.818897,9.448819,10.078740,10.708662,11.338584,11.968505,12.500001,13.228349,13.858269,14.375001,15.118112,15.748034,16.377954,17.007874,17.500000,18.267717,18.897638
+256,0.629921,1.290323,1.935484,2.519685,3.174603,3.779528,4.444445,5.039370,5.714286,6.299213,6.929134,7.500000,8.188977,8.818897,9.448819,10.078740,10.708662,11.338584,11.875001,12.598426,13.228349,13.858269,14.488190,15.000001,15.748034,16.250002,16.875000,17.637794,18.267717,18.897638
+384,0.551724,1.066667,1.589404,2.162162,2.631579,3.178808,3.708609,4.266667,4.736843,5.263158,5.789474,6.442954,6.933334,7.671233,8.219178,8.707483,8.947370,9.600000,10.201344,10.666668,11.506851,11.891892,12.185431,13.061225,13.513515,14.149661,14.594595,15.135135,15.570470,16.000000
+448,0.526316,1.045752,1.568628,2.091503,2.721089,3.265306,3.809524,4.413793,4.931507,5.442177,6.027398,6.274510,7.536233,7.619048,7.947020,8.648648,8.831170,9.473685,10.000001,10.884355,11.914895,11.891892,12.348994,12.885907,14.285716,14.751775,14.896552,15.774648,16.453901,17.142857
+512,0.544218,1.073825,1.589404,2.222222,2.758621,3.116883,3.733333,4.353742,4.897960,5.405406,6.197184,6.315790,6.842106,7.417219,8.450705,8.707483,9.379312,9.729731,9.934641,10.958905,10.980393,12.394367,12.517008,13.617023,14.184399,13.959733,15.211267,15.886525,16.571428,17.142857
+768,0.544218,1.059603,1.578947,2.091503,2.614379,3.137255,3.684211,4.183007,4.800000,5.333334,5.906041,6.442954,6.753248,7.671233,7.843137,8.533334,9.444446,9.473685,9.870131,10.457517,11.506851,11.812081,12.517008,13.150685,13.793105,14.344830,14.896552,15.238095,16.000000,16.551723
+1024,0.519481,1.088435,1.600000,2.133333,2.702703,3.200000,3.758389,4.210526,4.965518,5.333334,5.714286,6.442954,6.933334,7.516778,7.894737,8.707483,9.127518,9.729731,10.410960,10.958905,11.125830,11.812081,12.348994,12.885907,13.513515,14.149661,14.594595,15.448276,15.570470,16.216217
+1536,0.536913,1.045752,1.578947,2.105263,2.649007,3.178808,3.660131,4.183007,4.736843,5.298014,5.866667,6.357616,6.887418,7.417219,7.947020,8.476821,9.066668,9.600000,10.133334,10.526317,11.125830,11.733335,12.266667,12.715233,13.513515,14.054056,14.496644,14.834437,15.570470,15.894040
+2048,0.536913,1.073825,1.558442,2.064516,2.614379,3.243243,3.708609,4.210526,4.768212,5.333334,5.751635,6.233767,6.933334,7.466667,7.947020,8.366014,8.947370,9.411765,9.870131,10.457517,11.200002,11.655630,12.185431,12.800001,13.333335,13.866669,14.210526,14.834437,15.364239,16.000000
+3072,0.544218,1.052632,1.578947,2.091503,2.684564,3.137255,3.636364,4.266667,4.675325,5.405406,5.789474,6.315790,6.887418,7.466667,7.894737,8.366014,8.888889,9.600000,10.066226,10.596027,11.052633,11.578948,12.266667,12.715233,13.245035,13.774836,14.304636,14.736842,15.263158,15.894040
+4096,0.519481,1.038961,1.558442,2.105263,2.631579,3.116884,3.733334,4.155845,4.736843,5.194806,5.789474,6.315791,6.842106,7.272728,7.894738,8.311689,8.717950,9.473685,10.000001,10.526317,11.052633,11.578948,12.105264,12.467535,13.157896,13.866669,14.210528,14.736844,15.263160,15.789475
+6144,0.425532,0.824742,1.348315,1.882353,2.380953,2.758621,3.333334,3.902439,4.235294,4.597702,5.176471,5.647060,6.117648,6.829269,7.142858,7.619048,8.192772,8.571429,9.047620,9.302326,10.120483,10.476192,11.084338,11.428574,11.764708,13.000002,12.857144,13.333335,13.647060,14.634148
+8192,0.425532,0.851064,1.379311,1.797753,2.325582,2.696630,3.255814,3.764706,4.186047,4.705883,5.116280,5.517242,5.777779,6.588236,6.896553,7.111112,7.727273,8.181819,8.837210,9.411765,9.767444,10.476192,10.697675,11.428574,12.048194,12.530122,12.705884,13.333335,13.809525,14.457832
+12288,0.421053,0.833333,1.250000,1.777778,2.173913,2.666667,3.076923,3.516484,4.044944,4.494382,5.000000,5.333334,5.909091,6.363637,6.741574,7.272728,7.472528,8.000001,8.444445,8.988765,9.230770,9.565218,10.000001,10.434785,10.989013,11.428573,12.134832,12.173914,12.747254,13.043480
+16384,0.421053,0.833333,1.263158,1.684211,2.127660,2.526316,2.916667,3.516484,3.956044,4.255320,4.731183,5.052632,5.591399,6.021506,6.451613,6.881721,7.391305,7.912088,8.172044,8.602151,8.936172,9.462366,9.892474,10.434785,10.526317,11.304349,11.739132,11.914895,12.473120,12.631580
+20480,0.425532,0.851064,1.363637,1.777778,2.272727,2.500000,3.076923,3.404256,3.870968,4.255320,4.680851,5.161291,5.531916,5.957448,6.521740,6.956522,7.234043,7.741936,8.085107,8.602151,8.936172,9.565218,9.787234,10.212768,10.752689,11.063831,11.612905,11.914895,12.340426,12.765959
+24576,0.416667,0.851064,1.290323,1.702128,2.150538,2.500000,3.010753,3.333334,3.829787,4.210526,4.782609,5.161291,5.531916,5.957448,6.666667,6.808511,7.157896,7.741936,8.172044,8.247423,8.842107,9.263159,9.787234,10.105265,10.526317,10.833335,11.612905,11.789475,12.340426,12.903227
+32768,0.430108,0.842105,1.263158,1.684211,2.061856,2.500000,2.916667,3.333334,3.750000,4.166667,4.583333,4.948454,5.473685,5.894738,6.315790,6.666667,7.157896,7.578948,8.000001,8.333334,8.750001,9.166667,9.684211,10.000002,10.526317,10.947370,11.134022,11.789475,12.340426,12.765959
+36864,0.421053,0.842105,1.276596,1.702128,2.105263,2.580646,3.010753,3.478261,3.829787,4.255320,4.631579,5.106384,5.416667,5.957448,6.250000,6.736843,7.083334,7.578948,8.085107,8.333334,8.842107,9.166667,9.684211,10.105265,10.526317,10.833335,11.368423,11.666668,12.340426,12.500001
+40960,0.430108,0.833333,1.250000,1.684211,2.127660,2.526316,2.947369,3.404256,3.750000,4.210526,4.631579,5.052632,5.473685,5.894738,6.315790,6.736843,7.157896,7.500000,8.000001,8.333334,8.842107,9.166667,9.583334,10.212768,10.416668,10.947370,11.250001,11.666668,12.210527,12.631580
+49152,0.430108,0.833333,1.276596,1.666667,2.083333,2.580646,3.010753,3.368421,3.829787,4.255320,4.680851,5.000001,5.416667,5.894738,6.382979,6.808511,7.083334,7.826087,7.916667,8.333334,8.936172,9.263159,9.583334,10.000002,10.526317,10.947370,11.368423,11.789475,12.210527,12.765959
+57344,0.412371,0.869565,1.304348,1.739131,2.150538,2.526316,2.978724,3.404256,3.750000,4.166667,4.631579,5.000001,5.531916,5.894738,6.382979,6.666667,7.083334,7.578948,8.000001,8.333334,8.842107,9.263159,9.484537,10.105265,10.526317,10.947370,11.250001,11.666668,12.210527,12.500001
+65536,0.400000,0.800000,1.224490,1.666667,2.000000,2.448980,2.857143,3.298969,3.636364,3.846154,4.536083,5.000001,5.360826,5.773197,6.060606,6.530613,7.083334,7.422681,7.835052,8.247423,8.750001,8.979592,9.484537,10.000002,10.309279,10.833335,11.134022,11.546393,12.083335,11.881189
+98304,0.336134,0.666667,1.000000,1.290323,1.666667,1.951220,2.295082,2.666667,2.926830,3.333333,3.697479,3.966943,4.297521,4.628099,5.172414,5.470086,5.762712,6.050421,6.386555,6.779662,7.118645,7.521368,7.796611,8.135594,8.403362,8.739497,9.075631,9.411766,9.586778,10.169493
+131072,0.333333,0.655738,0.991736,1.333333,1.626016,1.967214,2.295082,2.644628,2.950820,3.305785,3.636364,3.902440,4.262296,4.590165,4.958678,5.289257,5.573771,6.000000,6.229509,6.557377,6.885247,7.272728,7.603306,8.000002,8.333334,8.666668,8.780489,9.105692,9.508198,10.169493
+196608,0.325203,0.650407,0.975610,1.311476,1.652893,1.967214,2.295082,2.622951,2.950820,3.278689,3.577236,3.934427,4.297521,4.628099,4.958678,5.245902,5.619835,5.901640,6.280992,6.611571,6.942150,7.272728,7.603306,7.933886,8.196722,8.595042,8.925621,9.180329,9.586778,9.836066
+262144,0.322581,0.650407,0.983607,1.322314,1.639344,1.967214,2.295082,2.644628,2.950820,3.278689,3.606558,3.934427,4.262296,4.590165,4.918033,5.203252,5.619835,5.950414,6.229509,6.557377,6.885247,7.272728,7.603306,7.933886,8.196722,8.524591,9.000001,9.180329,9.508198,10.169493
+393216,0.330579,0.645161,0.983607,1.311476,1.639344,1.951220,2.295082,2.622951,2.950820,3.278689,3.636364,3.934427,4.227643,4.590165,4.958678,5.245902,5.573771,5.950414,6.280992,6.557377,6.829269,7.272728,7.540984,7.868854,8.264463,8.595042,8.925621,9.180329,9.430895,9.917356
+524288,0.322581,0.650407,0.967742,1.311476,1.652893,1.983471,2.295082,2.622951,2.950820,3.305785,3.577236,3.966943,4.262296,4.590165,4.918033,5.245902,5.619835,5.853659,6.229509,6.611571,6.885247,7.272728,7.603306,7.933886,8.196722,8.595042,8.925621,9.256199,9.586778,9.836066
+786432,0.322581,0.645161,0.983607,1.300813,1.639344,1.967214,2.276423,2.622951,2.950820,3.278689,3.606558,3.934427,4.262296,4.552846,4.918033,5.289257,5.573771,5.950414,6.280992,6.611571,6.885247,7.213115,7.603306,7.933886,8.264463,8.595042,8.925621,9.256199,9.586778,9.836066
+1048576,0.325203,0.655738,0.975610,1.311476,1.626016,1.951220,2.295082,2.622951,2.926830,3.305785,3.636364,3.934427,4.262296,4.590165,4.918033,5.203252,5.619835,5.901640,6.229509,6.557377,6.942150,7.272728,7.540984,7.933886,8.264463,8.595042,8.925621,9.256199,9.586778,9.917356
+1572832,0.320000,0.650407,0.991736,1.311476,1.639344,1.967214,2.276423,2.622951,2.950820,3.278689,3.606558,3.966943,4.262296,4.590165,4.958678,5.245902,5.528456,5.950414,6.280992,6.611571,6.885247,7.272728,7.479675,7.868854,8.264463,8.595042,8.925621,9.256199,9.586778,9.836066
+2097152,0.333333,0.655738,0.983607,1.311476,1.639344,1.967214,2.276423,2.601626,2.950820,3.278689,3.606558,3.934427,4.262296,4.590165,4.878049,5.245902,5.619835,5.901640,6.280992,6.611571,6.942150,7.213115,7.603306,7.933886,8.264463,8.595042,8.925621,9.256199,9.586778,9.917356
+3145728,0.325203,0.650407,0.975610,1.300813,1.639344,1.983471,2.295082,2.622951,2.950820,3.278689,3.606558,3.966943,4.297521,4.590165,4.958678,5.289257,5.573771,5.901640,6.229509,6.611571,6.942150,7.272728,7.540984,7.933886,8.264463,8.595042,8.925621,9.256199,9.586778,9.917356
+4194304,0.333333,0.645161,0.983607,1.311476,1.639344,1.967214,2.276423,2.622951,2.950820,3.278689,3.606558,3.934427,4.262296,4.590165,4.918033,5.245902,5.573771,5.950414,6.280992,6.611571,6.829269,7.272728,7.603306,7.933886,8.264463,8.595042,8.925621,9.256199,9.586778,9.836066

@@ -1,0 +1,40 @@
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Documents/gromacs-bench/crash_9070_20261204_2019/crash_base_upd_cpu_r1
+Command line:
+  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update cpu -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: -1 steps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Water'
+-1 steps, infinite ps.
+
+step 41131: resetting all time and cycle counters
+Warning: Queue error - HSA_STATUS_ERROR_MEMORY_FAULT
+
+****************************************************************************
+*** GPU HANG ANALYSIS - VGPU(0x59ded93e7cb0) Queue(0x75cf7a68a000)
+****************************************************************************
+SWq=0x75cf7a68a000, HWq=0x75cf6d200000, id=1, priority=1, Dispatch Header = 0xd02 (type=2, barrier=1, acquire=2, release=1), setup=3, grid=[11240, 8, 1], workgroup=[8, 8, 1], private_seg_size=0, group_seg_size=1540, kernel_obj=0x75cd32261a00, kernarg_address=0x75cf67a3aa00, completion_signal=0x0, rptr=456219, wptr=456224
+****************************************************************************
+
+:0:rocdevice.cpp            :4010: 0073145342 us:  [host: bryan-B550M-K, GPU index: 0, faulting addr: 0x75d02bf35000, kernel: void gmx::nbnxmKernel<false, false, false, (gmx::ElecType)2, (gmx::VdwType)1, 1, (gmx::PairlistType)3>(gmx::NBAtomDataGpu, gmx::NBParamGpu, gmx::GpuPairlist<(gmx::PairlistType)3>, std::conditional<!(false), gmx::nbnxn_cj_packed_t<(gmx::PairlistType)3> const, gmx::nbnxn_cj_packed_t<(gmx::PairlistType)3> >::type*, gmx::nbnxn_sci_t const*, bool)]
+
+WARNING: Could not free page-locked memory. An unhandled error from a previous HIP operation was detected. HIP error #700 (hipErrorIllegalAddress): an illegal memory access was encountered.
+
+terminate called after throwing an instance of 'gmx::InternalError'
+  what():  hipHostFree failed HIP error #700 (hipErrorIllegalAddress): an illegal memory access was encountered.

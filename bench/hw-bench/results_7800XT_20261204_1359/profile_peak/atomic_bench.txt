@@ -1,0 +1,53 @@
+spread_atomic_bench.hip:137:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  137 |         case 0: hipMemsetAsync(dF, 0, m * sizeof(float));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:139:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  139 |         case 1: hipMemsetAsync(dF, 0, m * sizeof(float));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:141:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  141 |         case 2: hipMemsetAsync(dI, 0, m * sizeof(int));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:144:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  144 |         case 3: hipMemsetAsync(dL, 0, m * sizeof(unsigned long long));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for gfx1101.
+spread_atomic_bench.hip:137:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  137 |         case 0: hipMemsetAsync(dF, 0, m * sizeof(float));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:139:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  139 |         case 1: hipMemsetAsync(dF, 0, m * sizeof(float));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:141:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  141 |         case 2: hipMemsetAsync(dI, 0, m * sizeof(int));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:144:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  144 |         case 3: hipMemsetAsync(dL, 0, m * sizeof(unsigned long long));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for gfx1201.
+spread_atomic_bench.hip:137:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  137 |         case 0: hipMemsetAsync(dF, 0, m * sizeof(float));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:139:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  139 |         case 1: hipMemsetAsync(dF, 0, m * sizeof(float));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:141:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  141 |         case 2: hipMemsetAsync(dI, 0, m * sizeof(int));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+spread_atomic_bench.hip:144:17: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]
+  144 |         case 3: hipMemsetAsync(dL, 0, m * sizeof(unsigned long long));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for host.
+=== agua 48k (malla 100x52x52, igual que el .tpr) ===
+GPU: AMD Radeon RX 7800 XT (gfx1101) | átomos 48000 | malla 100x52x52 (270400 puntos) | 200 iteraciones
+  native       55.6 us por spread    55.20 Gsumas/s   error máx vs native: 0.00e+00 (rel 0.0e+00)
+  cas         254.2 us por spread    12.08 Gsumas/s   error máx vs native: 1.19e-07 (rel 1.7e-07)
+  int32        59.8 us por spread    51.41 Gsumas/s   error máx vs native: 3.05e-07 (rel 4.4e-07)
+  int64       143.8 us por spread    21.36 Gsumas/s   error máx vs native: 1.19e-07 (rel 1.7e-07)
+Referencia GROMACS (agua 48k en la 9070 XT, build cas): pmeSplineAndSpreadKernel ~456 us por paso.
+=== agua 384k (malla 200x104x104) ===
+GPU: AMD Radeon RX 7800 XT (gfx1101) | átomos 384000 | malla 200x104x104 (2163200 puntos) | 50 iteraciones
+  native      404.6 us por spread    60.74 Gsumas/s   error máx vs native: 0.00e+00 (rel 0.0e+00)
+  cas        1878.2 us por spread    13.08 Gsumas/s   error máx vs native: 1.19e-07 (rel 1.6e-07)
+  int32       416.5 us por spread    59.00 Gsumas/s   error máx vs native: 3.28e-07 (rel 4.3e-07)
+  int64      1048.9 us por spread    23.43 Gsumas/s   error máx vs native: 1.19e-07 (rel 1.6e-07)
+Referencia GROMACS (agua 48k en la 9070 XT, build cas): pmeSplineAndSpreadKernel ~456 us por paso.

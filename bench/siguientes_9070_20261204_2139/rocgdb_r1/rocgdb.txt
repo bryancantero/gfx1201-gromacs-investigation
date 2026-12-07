@@ -1,0 +1,70 @@
+warning: AMDGPU precise memory access reporting could not be enabled.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Documents/gromacs-bench/siguientes_9070_20261204_2139/rocgdb_r1
+Command line:
+  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update cpu -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+[New Thread 0x7fffe63ff6c0 (LWP 18077)]
+[New Thread 0x7fffdffff6c0 (LWP 18078)]
+[New Thread 0x7fffe58ff6c0 (LWP 18079)]
+[Thread 0x7fffe58ff6c0 (LWP 18079) exited]
+Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: -1 steps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+[New Thread 0x7ffdcedfe740 (LWP 18080)]
+[New Thread 0x7ffdce5fc7c0 (LWP 18081)]
+[New Thread 0x7ffdcddfa840 (LWP 18082)]
+[New Thread 0x7ffdcd5f88c0 (LWP 18083)]
+[New Thread 0x7ffdccdf6940 (LWP 18084)]
+[New Thread 0x7ffdbfffe9c0 (LWP 18085)]
+[New Thread 0x7ffdbf7fca40 (LWP 18086)]
+starting mdrun 'Water'
+-1 steps, infinite ps.
+
+step 44271: resetting all time and cycle counters
+
+Step 86700: Run time exceeded 0.012 hours, will terminate the run within 100 steps
+
+               Core t (s)   Wall t (s)        (%)
+       Time:      178.736       22.346      799.9
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:      328.883        0.073        0.525            5.710 
+
+GROMACS reminds you: "Some People Say Not to Worry About the Air" (The Talking Heads)
+
+[Thread 0x7fffe63ff6c0 (LWP 18077) exited]
+[Thread 0x7fffdffff6c0 (LWP 18078) exited]
+[Thread 0x7ffdbf7fca40 (LWP 18086) exited]
+[Thread 0x7ffdbfffe9c0 (LWP 18085) exited]
+[Thread 0x7ffdccdf6940 (LWP 18084) exited]
+[Thread 0x7ffdcd5f88c0 (LWP 18083) exited]
+[Thread 0x7ffdcddfa840 (LWP 18082) exited]
+[Thread 0x7ffdce5fc7c0 (LWP 18081) exited]
+[Thread 0x7ffdcedfe740 (LWP 18080) exited]
+[Inferior 1 (process 18074) exited normally]
+  Num  Description       Connection           Executable        
+* 1    <null>                                 /home/bryan/gromacs-hip/bin/gmx 
+No agents are currently active.
+No threads.
+No stack.
+The program has no registers now.
+No registers.
+No thread selected.
+No dispatches are currently active.
+The program is not being run.

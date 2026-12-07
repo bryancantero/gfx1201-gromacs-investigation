@@ -1,0 +1,37 @@
+
+[1;36m[00:07:07] === 1) Compilar war_repro (gfx1201) y revisar su ensamblador ===[0m
+   Secuencia del modo 0 (debe ser 3 atómicas y enseguida 3 ds_bpermute sobre los MISMOS registros de datos):
+
+[1;36m[00:07:09] === 2) Corridas (cada una 3 veces; bad_cells=0 = sumas exactas) ===[0m
+   0 patrón GROMACS, con carga r1                bad_cells=0      sumas_erroneas_est=0.0     (2091 ms)
+   0 patrón GROMACS, con carga r2                bad_cells=0      sumas_erroneas_est=0.0     (2033 ms)
+   0 patrón GROMACS, con carga r3                bad_cells=0      sumas_erroneas_est=0.0     (2033 ms)
+   0 patrón GROMACS, 1 de 4 lanes, carga r1      bad_cells=0      sumas_erroneas_est=0.0     (703 ms)
+   0 patrón GROMACS, 1 de 4 lanes, carga r2      bad_cells=0      sumas_erroneas_est=0.0     (641 ms)
+   0 patrón GROMACS, 1 de 4 lanes, carga r3      bad_cells=0      sumas_erroneas_est=0.0     (650 ms)
+   0 patrón GROMACS, sin carga r1                bad_cells=0      sumas_erroneas_est=0.0     (1822 ms)
+   0 patrón GROMACS, sin carga r2                bad_cells=0      sumas_erroneas_est=0.0     (1827 ms)
+   0 patrón GROMACS, sin carga r3                bad_cells=0      sumas_erroneas_est=0.0     (1830 ms)
+   0 patrón GROMACS, 1 stream, sin carga r1      bad_cells=0      sumas_erroneas_est=0.0     (463 ms)
+   0 patrón GROMACS, 1 stream, sin carga r2      bad_cells=0      sumas_erroneas_est=0.0     (463 ms)
+   0 patrón GROMACS, 1 stream, sin carga r3      bad_cells=0      sumas_erroneas_est=0.0     (460 ms)
+   0 patrón GROMACS, 8 streams, carga r1         bad_cells=0      sumas_erroneas_est=0.0     (3850 ms)
+   0 patrón GROMACS, 8 streams, carga r2         bad_cells=0      sumas_erroneas_est=0.0     (3885 ms)
+   0 patrón GROMACS, 8 streams, carga r3         bad_cells=0      sumas_erroneas_est=0.0     (3831 ms)
+   0 con HWQ=1, carga r1                          bad_cells=0      sumas_erroneas_est=0.0     (2236 ms)
+   0 con HWQ=1, carga r2                          bad_cells=0      sumas_erroneas_est=0.0     (2235 ms)
+   0 con HWQ=1, carga r3                          bad_cells=0      sumas_erroneas_est=0.0     (2232 ms)
+   0 con SERIALIZE_KERNEL, carga r1               bad_cells=0      sumas_erroneas_est=0.0     (1134 ms)
+   0 con SERIALIZE_KERNEL, carga r2               bad_cells=0      sumas_erroneas_est=0.0     (1134 ms)
+   0 con SERIALIZE_KERNEL, carga r3               bad_cells=0      sumas_erroneas_est=0.0     (1132 ms)
+   1 con s_wait_storecnt, carga r1                bad_cells=0      sumas_erroneas_est=0.0     (1980 ms)
+   1 con s_wait_storecnt, carga r2                bad_cells=0      sumas_erroneas_est=0.0     (1991 ms)
+   1 con s_wait_storecnt, carga r3                bad_cells=0      sumas_erroneas_est=0.0     (1988 ms)
+   2 control: otros registros, carga r1           bad_cells=0      sumas_erroneas_est=0.0     (2092 ms)
+   2 control: otros registros, carga r2           bad_cells=0      sumas_erroneas_est=0.0     (2088 ms)
+   2 control: otros registros, carga r3           bad_cells=0      sumas_erroneas_est=0.0     (2101 ms)
+   3 reescritura VALU, carga r1                   bad_cells=0      sumas_erroneas_est=0.0     (2102 ms)
+   3 reescritura VALU, carga r2                   bad_cells=0      sumas_erroneas_est=0.0     (2100 ms)
+   3 reescritura VALU, carga r3                   bad_cells=0      sumas_erroneas_est=0.0     (2033 ms)
+
+[1;36m[00:08:08] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/repro_9070_20261205_0007/resumen.txt ===[0m

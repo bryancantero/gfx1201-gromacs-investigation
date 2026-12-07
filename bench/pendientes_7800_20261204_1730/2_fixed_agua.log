@@ -1,0 +1,38 @@
+[1;36m[17:36:28][0m GPU: AMD Radeon RX 7800 XT (gfx1101) | build: fixed | perfil: standard
+[1;36m[17:36:28][0m Sistemas: 8 | modos: all_gpu | HWQ: default | hilos: 8 | rep: 2
+[1;36m[17:36:28][0m Corridas pendientes: 16  |  tiempo estimado: 0 h 16 min
+[1;36m[17:36:28][0m Calentamiento (20 s, no se guarda)
+[1;36m[17:36:49][0m Corridas reales a ejecutar: 16
+[1;36m[17:36:49][0m [1/16]
+   water_pme_0006   all_gpu    hwq=default nt=8  r1 -> 1346.485 ns/día
+[1;36m[17:37:39][0m [2/16] | ETA 0 h 13 min
+   water_pme_0012   all_gpu    hwq=default nt=8  r1 -> 991.514 ns/día
+[1;36m[17:38:29][0m [3/16] | ETA 0 h 12 min
+   water_pme_0024   all_gpu    hwq=default nt=8  r1 -> 734.703 ns/día
+[1;36m[17:39:19][0m [4/16] | ETA 0 h 11 min
+   water_pme_0096   all_gpu    hwq=default nt=8  r1 -> 287.330 ns/día
+[1;36m[17:40:09][0m [5/16] | ETA 0 h 10 min
+   water_pme_0192   all_gpu    hwq=default nt=8  r1 -> 147.922 ns/día
+[1;36m[17:41:00][0m [6/16] | ETA 0 h 9 min
+   water_pme_0768   all_gpu    hwq=default nt=8  r1 -> 35.176 ns/día
+[1;36m[17:42:13][0m [7/16] | ETA 0 h 8 min
+   water_rf_0003    all_gpu    hwq=default nt=8  r1 -> 2213.318 ns/día
+[1;36m[17:43:03][0m [8/16] | ETA 0 h 7 min
+   water_rf_0384    all_gpu    hwq=default nt=8  r1 -> 76.015 ns/día
+[1;36m[17:43:53][0m [9/16] | ETA 0 h 7 min
+   water_pme_0006   all_gpu    hwq=default nt=8  r2 -> 1302.588 ns/día
+[1;36m[17:44:43][0m [10/16] | ETA 0 h 6 min
+   water_pme_0012   all_gpu    hwq=default nt=8  r2 -> 980.632 ns/día
+[1;36m[17:45:33][0m [11/16] | ETA 0 h 5 min
+   water_pme_0024   all_gpu    hwq=default nt=8  r2 -> 733.889 ns/día
+[1;36m[17:46:23][0m [12/16] | ETA 0 h 4 min
+   water_pme_0096   all_gpu    hwq=default nt=8  r2 -> 288.093 ns/día
+[1;36m[17:47:13][0m [13/16] | ETA 0 h 3 min
+   water_pme_0192   all_gpu    hwq=default nt=8  r2 -> 148.433 ns/día
+[1;36m[17:48:04][0m [14/16] | ETA 0 h 2 min
+   water_pme_0768   all_gpu    hwq=default nt=8  r2 -> 35.162 ns/día
+[1;36m[17:49:17][0m [15/16] | ETA 0 h 1 min
+   water_rf_0003    all_gpu    hwq=default nt=8  r2 -> 2210.757 ns/día
+[1;36m[17:50:07][0m [16/16] | ETA 0 h 0 min
+   water_rf_0384    all_gpu    hwq=default nt=8  r2 -> 75.796 ns/día
+[1;36m[17:50:57][0m Matriz terminada. Resultados en /home/bryan/Documents/gromacs-bench/results/gromacs_runs.csv

@@ -1,0 +1,11 @@
+usage: benchmark.py [-h] [--platform {CPU,Reference}] [--test TEST]
+                    [--ensemble ENSEMBLE] [--pme-cutoff PME_CUTOFF]
+                    [--seconds SECONDS]
+                    [--polarization {direct,extrapolated,mutual}]
+                    [--mutual-epsilon EPSILON]
+                    [--bond-constraints BOND_CONSTRAINTS]
+                    [--disable-pme-stream] [--device DEVICE]
+                    [--opencl-platform OPENCL_PLATFORM]
+                    [--precision PRECISION] [--style {simple,table}]
+                    [--outfile OUTFILE] [--serialize SERIALIZE] [--verbose]
+benchmark.py: error: argument --platform: invalid choice: 'HIP' (choose from CPU, Reference)

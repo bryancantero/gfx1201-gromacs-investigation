@@ -1,0 +1,6 @@
+== intento 1 (22:08:32)
+   rc=0 | última línea: ===== FP32 mul latency =====
+== intento 2 (22:11:31)
+   rc=0 | última línea: ===== FP32 mul latency =====
+== intento 3 (22:14:29)
+   rc=0 | última línea: ===== FP32 mul latency =====

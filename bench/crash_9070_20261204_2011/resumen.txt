@@ -1,0 +1,2 @@
+
+[1;36m[20:11:58] === Test del crash (agua 3k, build stock, 8 corridas por variante, ~32 min) ===[0m

@@ -1,0 +1,84 @@
+
+[1;36m[18:35:19] === 0) Estado y protección térmica ===[0m
+7.0.0-44-generic
+cwsr_enable=1
+    GFX_MEC  feature:  29, ver:      0xDA2
+    MES      feature:   1, ver:       0x97
+
+[1;36m[18:35:25] === 1) Segfault: agua 3k upd_cpu, build stock, 4 corridas x HWQ default/2 (~8 min) ===[0m
+   HWQ=default r1: rc=0  316.746 ns/día
+   HWQ=default r2: rc=134  SIN RESULTADO ns/día
+        Using 8 OpenMP threads 
+        
+        starting mdrun 'Water'
+        -1 steps, infinite ps.
+        Warning: Queue error - HSA_STATUS_ERROR_MEMORY_FAULT
+        
+        ****************************************************************************
+        *** GPU HANG ANALYSIS - VGPU(0x5f2804e71710) Queue(0x711233ae0000)
+        ****************************************************************************
+        SWq=0x711233ae0000, HWq=0x71121c800000, id=3, priority=3, Dispatch Header = 0xd02 (type=2, barrier=1, acquire=2, release=1), setup=3, grid=[752, 4, 16], workgroup=[4, 4, 16], private_seg_size=0, group_seg_size=960, kernel_obj=0x71122892c7c0, kernarg_address=0x71121c27cc00, completion_signal=0x0, rptr=9075, wptr=9085
+        ****************************************************************************
+        
+        :0:rocdevice.cpp            :4010: 0185916290 us:  [host: bryan-B550M-K, GPU index: 0, faulting addr: 0x71120dc11000, kernel: void pmeSplineAndSpreadKernel<4, true, true, true, true, 1, true, (ThreadsPerAtom)1, 32>(PmeGpuKernelParams)]
+        Memory access fault by GPU node-1 (Agent handle: 0x5f2804dca580) on address 0x71120dc11000. Reason: Page not present or supervisor privilege.
+        GPU coredump: kernel core_pattern is a pipe handler; falling back to local file (GPU ELF is incompatible with CPU coredump handlers).  Set HSA_COREDUMP_PATTERN to override.
+   HWQ=default r3: rc=139  SIN RESULTADO ns/día
+        1 GPU selected for this run.
+        Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+          PP:0,PME:0
+        PP tasks will do non-perturbed short-ranged interactions on the GPU
+        PP task will update and constrain coordinates on the CPU
+        PME tasks will do all aspects on the GPU
+        Using 1 MPI thread
+        Using 8 OpenMP threads 
+        
+        starting mdrun 'Water'
+        -1 steps, infinite ps.
+        
+        step 10067: One or more water molecules can not be settled.
+        Check for bad contacts and/or reduce the timestep if appropriate.
+        Wrote pdb files with previous and current coordinates
+   HWQ=default r4: rc=0  323.478 ns/día
+   HWQ=2 r1: rc=0  517.819 ns/día
+   HWQ=2 r2: rc=139  SIN RESULTADO ns/día
+        Overriding nsteps with value passed on the command line: -1 steps
+        Changing nstlist from 10 to 100, rlist from 1 to 1.173
+        
+        
+        1 GPU selected for this run.
+        Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+          PP:0,PME:0
+        PP tasks will do non-perturbed short-ranged interactions on the GPU
+        PP task will update and constrain coordinates on the CPU
+        PME tasks will do all aspects on the GPU
+        Using 1 MPI thread
+        Using 8 OpenMP threads 
+        
+        starting mdrun 'Water'
+        -1 steps, infinite ps.
+   HWQ=2 r3: rc=0  515.218 ns/día
+   HWQ=2 r4: rc=0  515.688 ns/día
+
+[1;36m[18:40:07] === 2) Rellenar repeticiones de la corrida 'tal cual' (solo corre lo que falta, ~5 min) ===[0m
+
+[1;36m[18:44:06] === 3) Build fixed el mismo día: agua upd_cpu + Kutzner, HWQ=2 (~15 min) ===[0m
+   sistema          modo     | 7800 stock def | 9070 stock HWQ2 | 9070 fixed-fw97 HWQ2 | fixed/7800
+   water_pme_0003   all_gpu  |         1640.3 |           685.2 |                660.7 | 0.40
+   water_pme_0003   upd_cpu  |         1310.4 |           515.1 |                497.1 | 0.38
+   water_pme_0048   all_gpu  |          505.3 |           150.2 |                528.1 | 1.05
+   water_pme_0048   upd_cpu  |          356.1 |           134.1 |                370.8 | 1.04
+   water_pme_0384   all_gpu  |           70.5 |            21.5 |                 87.7 | 1.25
+   water_pme_0384   upd_cpu  |           51.5 |            19.0 |                 61.9 | 1.20
+   benchSNC         upd_cpu  |          758.6 |           385.0 |                371.3 | 0.49
+   benchBNC         upd_cpu  |          186.0 |           101.2 |                185.0 | 0.99
+   benchMEM         upd_cpu  |          185.7 |            77.2 |                167.4 | 0.90
+   benchRIB         upd_cpu  |            8.5 |             5.0 |                  8.0 | 0.94
+
+[1;36m[19:03:27] === 4) OpenMM, HIP, HWQ default, PME stream on (~3 min) ===[0m
+   pme 1595.21 ns/día
+   apoa1pme 577.925 ns/día
+   amber20-cellulose 135.921 ns/día
+   amber20-stmv 47.9296 ns/día
+
+[1;36m[19:06:26] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/pendientes_9070_20261204_1835/resumen.txt ===[0m

@@ -1,0 +1,28 @@
+# This file was created Tue Dec  1 19:54:24 2026
+# Created by:
+#          :-) GROMACS - gmx energy, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+# 
+# Executable:   /home/bryan/gromacs-hip-cas/bin/gmx
+# Data prefix:  /home/bryan/gromacs-hip-cas
+# Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/fixedpoint-patch
+# Command line:
+#   gmx energy -f '/home/bryan/Documents/AMD GPUs/gromacs-bench/fixedpoint-patch/validacion_20261201_1949/deriva_cas/ener.edr' -o '/home/bryan/Documents/AMD GPUs/gromacs-bench/fixedpoint-patch/validacion_20261201_1949/deriva_cas/energy.xvg'
+# gmx energy is part of G R O M A C S:
+#
+# Good ROcking Metal Altar for Chronical Sinners
+#
+@    title "GROMACS Energies"
+@    xaxis  label "Time (ps)"
+@    yaxis  label "(kJ/mol), (K), (bar)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "Potential"
+@ s1 legend "Conserved En."
+@ s2 legend "Temperature"
+@ s3 legend "Pressure"
+ 1000.000000  -741155.312500  -628045.562500  301.418121  -70.299194

@@ -1,0 +1,28 @@
+# This file was created Tue Dec  1 21:29:54 2026
+# Created by:
+#          :-) GROMACS - gmx energy, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+# 
+# Executable:   /home/bryan/gromacs-hip-cas/bin/gmx
+# Data prefix:  /home/bryan/gromacs-hip-cas
+# Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench
+# Command line:
+#   gmx energy -f '/home/bryan/Documents/AMD GPUs/gromacs-bench/fixedpoint-patch/validacion_20261201_2125/deriva_cas/ener.edr' -o '/home/bryan/Documents/AMD GPUs/gromacs-bench/fixedpoint-patch/validacion_20261201_2125/deriva_cas/energy.xvg'
+# gmx energy is part of G R O M A C S:
+#
+# GROningen Mixture of Alchemy and Childrens' Stories
+#
+@    title "GROMACS Energies"
+@    xaxis  label "Time (ps)"
+@    yaxis  label "(kJ/mol), (K), (bar)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "Potential"
+@ s1 legend "Conserved En."
+@ s2 legend "Temperature"
+@ s3 legend "Pressure"
+ 1000.000000  -740570.000000  -628007.000000  299.351654   13.487984

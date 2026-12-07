@@ -1,0 +1,10 @@
+== nivel auto: auto
+ 0 BOOTUP_DEFAULT*:
+sclk: 1: 2708Mhz *
+mclk: 0: 96Mhz *
+fclk: 1: 1000Mhz *
+== nivel compute: manual
+ 5        COMPUTE*:
+sclk: S: 2Mhz *
+mclk: 0: 96Mhz *
+fclk: 1: 1000Mhz *

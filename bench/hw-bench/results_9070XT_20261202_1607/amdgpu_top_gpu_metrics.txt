@@ -1,0 +1,60 @@
+amdgpu_top v0.11.5
+
+--------
+#0
+AMD Radeon RX 9070 XT (0000:09:00.0, 0x7550:0xC0)
+
+GPU Metrics: V1_3(
+    gpu_metrics_v1_3 {
+        common_header: metrics_table_header {
+            structure_size: 120,
+            format_revision: 1,
+            content_revision: 3,
+        },
+        temperature_edge: 38,
+        temperature_hotspot: 40,
+        temperature_mem: 60,
+        temperature_vrgfx: 39,
+        temperature_vrsoc: 39,
+        temperature_vrmem: 39,
+        average_gfx_activity: 3,
+        average_umc_activity: 0,
+        average_mm_activity: 0,
+        average_socket_power: 14,
+        energy_accumulator: 18446744073709551615,
+        system_clock_counter: 284671940990,
+        average_gfxclk_frequency: 41,
+        average_socclk_frequency: 65535,
+        average_uclk_frequency: 36,
+        average_vclk0_frequency: 25,
+        average_dclk0_frequency: 25,
+        average_vclk1_frequency: 0,
+        average_dclk1_frequency: 0,
+        current_gfxclk: 41,
+        current_socclk: 417,
+        current_uclk: 96,
+        current_vclk0: 25,
+        current_dclk0: 25,
+        current_vclk1: 25,
+        current_dclk1: 25,
+        throttle_status: 0,
+        current_fan_speed: 0,
+        pcie_link_width: 16,
+        pcie_link_speed: 160,
+        padding: 65535,
+        gfx_activity_acc: 4294967295,
+        mem_activity_acc: 4294967295,
+        temperature_hbm: [
+            65535,
+            65535,
+            65535,
+            65535,
+        ],
+        firmware_timestamp: 18446744073709551615,
+        voltage_soc: 830,
+        voltage_gfx: 615,
+        voltage_mem: 1250,
+        padding1: 65535,
+        indep_throttle_status: 0,
+    },
+)

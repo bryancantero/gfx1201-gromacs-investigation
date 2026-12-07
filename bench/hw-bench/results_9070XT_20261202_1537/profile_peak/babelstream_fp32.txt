@@ -1,0 +1,11 @@
+BabelStream
+Version: 5.0
+Implementation: HIP
+Running  Classic kernels 100 times in  Classic order 
+Number of elements: 268435456
+Precision: float
+Array size: 1073.7 MB
+Total size: 3221.2 MB
+Using HIP device AMD Radeon RX 9070 XT
+Driver: 71726434
+Memory: DEFAULT

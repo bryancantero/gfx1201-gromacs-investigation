@@ -1,0 +1,15 @@
+auto babelstream_fp32 rc=0 | sclk media 3272 MHz (máx 3345), potencia media 187 W
+auto babelstream_fp64 rc=0 | sclk media 3273 MHz (máx 3350), potencia media 172 W
+auto mixbench rc=0 | sclk media 3205 MHz (máx 3205), potencia media 126 W
+auto cc_latencia_vector rc=1 | sin carga registrada
+auto cc_latencia_escalar rc=1 | sin carga registrada
+auto cc_latencia_local rc=1 | sin carga registrada
+auto cc_bw_global rc=1 | sin carga registrada
+auto cc_bw_local rc=1 | sin carga registrada
+auto cc_bw_escalado_cu rc=1 | sin carga registrada
+auto cc_atomic_add_global rc=1 | sin carga registrada
+auto cc_atomic_cas_global rc=1 | sin carga registrada
+auto cc_atomic_add_local rc=1 | sin carga registrada
+auto cc_atomic_cas_local rc=1 | sin carga registrada
+auto cc_enlace_pcie rc=0 | sclk media 3341 MHz (máx 3403), potencia media 75 W
+auto cc_tasa_instrucciones rc=134 | sclk media 3355 MHz (máx 3402), potencia media 113 W

@@ -1,0 +1,6 @@
+GPU: AMD Radeon RX 7800 XT (gfx1101) | átomos 384000 | malla 200x104x104 (2163200 puntos) | 50 iteraciones
+  native      365.0 us por spread    67.32 Gsumas/s   error máx vs native: 0.00e+00 (rel 0.0e+00)
+  cas        1675.4 us por spread    14.67 Gsumas/s   error máx vs native: 1.19e-07 (rel 1.6e-07)
+  int32       368.4 us por spread    66.70 Gsumas/s   error máx vs native: 3.58e-07 (rel 4.7e-07)
+  int64       892.7 us por spread    27.53 Gsumas/s   error máx vs native: 1.79e-07 (rel 2.3e-07)
+Referencia GROMACS (agua 48k en la 9070 XT, build cas): pmeSplineAndSpreadKernel ~456 us por paso.

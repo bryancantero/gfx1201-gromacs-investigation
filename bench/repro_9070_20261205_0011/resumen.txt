@@ -1,0 +1,52 @@
+
+[1;36m[00:11:17] === 1) Compilar war_repro (gfx1201) y revisar su ensamblador ===[0m
+   Secuencia del modo 4 (3 atómicas y enseguida s_or_b32 exec_lo, sin espera):
+      	v_cmp_ne_u32_e64 s0, 0, v1
+      	s_wait_alu depctr_va_sdst(0)
+      	s_and_saveexec_b32 s1, s0
+      	global_atomic_add_f32 v[3:4], v11, off scope:SCOPE_DEV
+      	global_atomic_add_f32 v[3:4], v12, off offset:4 scope:SCOPE_DEV
+      	global_atomic_add_f32 v[3:4], v13, off offset:8 scope:SCOPE_DEV
+      	s_or_b32 exec_lo, exec_lo, s1
+      	;;#ASMEND
+      	v_add_co_u32 v3, vcc_lo, s4, v5
+      	s_wait_alu depctr_va_vcc(0)
+
+[1;36m[00:11:19] === 2) Modos 0-3 otra vez (control, 1 corrida c/u) ===[0m
+   0 reescritura LDS, carga r1                  bad_cells=0      lanes_inactivos_est=0.0        (647 ms)
+   3 reescritura VALU, carga r1                 bad_cells=0      lanes_inactivos_est=0.0        (689 ms)
+
+[1;36m[00:11:21] === 3) Modos 4-7: máscara de lanes + s_or_b32 exec_lo (1 de cada 4 lanes activo) ===[0m
+   4 SIN espera (fuerza i), carga r1            bad_cells=36000  lanes_inactivos_est=-2304000.0 (413 ms)
+   4 SIN espera (fuerza i), carga r2            bad_cells=36000  lanes_inactivos_est=-2304000.0 (413 ms)
+   4 SIN espera (fuerza i), carga r3            bad_cells=36000  lanes_inactivos_est=-2304000.0 (387 ms)
+   4 SIN espera, sin carga r1                   bad_cells=36000  lanes_inactivos_est=-2304000.0 (29 ms)
+   4 SIN espera, sin carga r2                   bad_cells=36000  lanes_inactivos_est=-2304000.0 (29 ms)
+   4 SIN espera, sin carga r3                   bad_cells=36000  lanes_inactivos_est=-2304000.0 (30 ms)
+   4 SIN espera, 1 stream sin carga r1          bad_cells=9000   lanes_inactivos_est=-576000.0  (10 ms)
+   4 SIN espera, 1 stream sin carga r2          bad_cells=9000   lanes_inactivos_est=-576000.0  (9 ms)
+   4 SIN espera, 1 stream sin carga r3          bad_cells=9000   lanes_inactivos_est=-576000.0  (9 ms)
+   4 SIN espera, 1 de 2 lanes, carga r1         bad_cells=36000  lanes_inactivos_est=-4608000.0 (429 ms)
+   4 SIN espera, 1 de 2 lanes, carga r2         bad_cells=36000  lanes_inactivos_est=-4608000.0 (395 ms)
+   4 SIN espera, 1 de 2 lanes, carga r3         bad_cells=36000  lanes_inactivos_est=-4608000.0 (428 ms)
+   4 SIN espera, 8 streams, carga r1            bad_cells=72000  lanes_inactivos_est=-4608000.0 (432 ms)
+   4 SIN espera, 8 streams, carga r2            bad_cells=72000  lanes_inactivos_est=-4608000.0 (415 ms)
+   4 SIN espera, 8 streams, carga r3            bad_cells=72000  lanes_inactivos_est=-4608000.0 (433 ms)
+   4 SIN espera, HWQ=1, carga r1                bad_cells=36000  lanes_inactivos_est=-2304000.0 (419 ms)
+   4 SIN espera, HWQ=1, carga r2                bad_cells=36000  lanes_inactivos_est=-2304000.0 (419 ms)
+   4 SIN espera, HWQ=1, carga r3                bad_cells=36000  lanes_inactivos_est=-2304000.0 (419 ms)
+   4 SIN espera, SERIALIZE_KERNEL r1            bad_cells=36000  lanes_inactivos_est=-1152000.0 (223 ms)
+   4 SIN espera, SERIALIZE_KERNEL r2            bad_cells=36000  lanes_inactivos_est=-1152000.0 (225 ms)
+   4 SIN espera, SERIALIZE_KERNEL r3            bad_cells=36000  lanes_inactivos_est=-1152000.0 (224 ms)
+   5 s_wait_alu sa_sdst (fuerza j) r1           bad_cells=36000  lanes_inactivos_est=-2304000.0 (395 ms)
+   5 s_wait_alu sa_sdst (fuerza j) r2           bad_cells=36000  lanes_inactivos_est=-2304000.0 (412 ms)
+   5 s_wait_alu sa_sdst (fuerza j) r3           bad_cells=36000  lanes_inactivos_est=-2304000.0 (412 ms)
+   6 s_wait_storecnt (workaround) r1            bad_cells=36000  lanes_inactivos_est=-2304000.0 (395 ms)
+   6 s_wait_storecnt (workaround) r2            bad_cells=36000  lanes_inactivos_est=-2304000.0 (410 ms)
+   6 s_wait_storecnt (workaround) r3            bad_cells=36000  lanes_inactivos_est=-2304000.0 (411 ms)
+   7 secuencia completa (4 + LDS) r1            bad_cells=36000  lanes_inactivos_est=-2304000.0 (382 ms)
+   7 secuencia completa (4 + LDS) r2            bad_cells=36000  lanes_inactivos_est=-2304000.0 (392 ms)
+   7 secuencia completa (4 + LDS) r3            bad_cells=36000  lanes_inactivos_est=-2304000.0 (382 ms)
+   (lanes_inactivos_est > 0 = lanes apagados que igual sumaron: la atómica usó la máscara ya ampliada)
+
+[1;36m[00:11:34] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/repro_9070_20261205_0011/resumen.txt ===[0m

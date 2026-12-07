@@ -1,0 +1,48 @@
+W1201 19:02:08.284382 1933853 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.002241 sec
+W1201 19:02:08.286046 1933853 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0048.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -update gpu -nsteps 4000 -notunepme -noconfout -cpt -1 -g md.log' ::     0.000000 sec
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-cas/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-cas
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/prof/gfx1201_cas_water_pme_0048
+Command line:
+  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0048.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -update gpu -nsteps 4000 -notunepme -noconfout -cpt -1 -g md.log
+
+W1201 19:02:08.299409 1933853 tool.cpp:3776] HSA version 1.21.0 initialized (instance=0)
+Reading file /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0048.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: 4000 steps, 8 ps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Water'
+4000 steps,      8.0 ps.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:       21.356        2.673      798.9
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:      258.635        0.093        0.668           71.843 
+
+GROMACS reminds you: "Even the *healthy* people move in clouds of cigarette smoke, women straining polyester, men in raggedly cutoffs slathering mayonnaise on foot-long hot dogs. It's as if the hotel were hosting a conference on adult onset diabetes" (Jess Walter)
+
+W1201 19:02:13.823453 1933853 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0048.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -update gpu -nsteps 4000 -notunepme -noconfout -cpt -1 -g md.log' ::     5.537406 sec
+E1201 19:02:13.850566 1933853 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/prof/gfx1201_cas_water_pme_0048/trace/run_kernel_stats.csv
+E1201 19:02:13.850852 1933853 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/prof/gfx1201_cas_water_pme_0048/trace/run_kernel_trace.csv
+E1201 19:02:14.080383 1933853 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/prof/gfx1201_cas_water_pme_0048/trace/run_memory_copy_stats.csv
+E1201 19:02:14.080605 1933853 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/prof/gfx1201_cas_water_pme_0048/trace/run_memory_copy_trace.csv
+E1201 19:02:14.087888 1933853 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/prof/gfx1201_cas_water_pme_0048/trace/run_agent_info.csv
+E1201 19:02:14.088096 1933853 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/prof/gfx1201_cas_water_pme_0048/trace/run_domain_stats.csv
+[374.142]       perfetto.cc:47314 Configured tracing session 1, #sources:1, duration:0 ms, #buffers:1, total buffer size:1048576 KB, total sessions:1, uid:0 session name: ""
+E1201 19:02:15.341806 1933853 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/prof/gfx1201_cas_water_pme_0048/trace/run_results.pftrace
+W1201 19:02:15.384496 1933853 simple_timer.cpp:55] [rocprofv3] output generation ::     1.559422 sec
+W1201 19:02:15.384882 1933853 simple_timer.cpp:55] [rocprofv3] tool finalization ::     1.559851 sec
+[375.427]       perfetto.cc:48889 Tracing session 1 ended, total sessions:0
+W1201 19:02:15.386164 1933859 tool.cpp:4682] [PPID=1933827][PID=1933853][TID=1933859][signal_finalization_worker] rocprofv3 finalizing after signal 0...

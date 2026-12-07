@@ -1,0 +1,16 @@
+Dec 02 15:52:18 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ERROR: GPU over temperature range(SW CTF) detected!
+Dec 02 15:52:18 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ERROR: System is going to shutdown due to GPU SW CTF!
+Dec 02 15:52:18 bryan-B550M-K kernel: rfkill: input handler enabled
+Dec 02 15:52:18 bryan-B550M-K kernel: audit: type=1400 audit(1796244738.683:435): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=3683797 comm="fusermount3" flags="rw, rprivate"
+Dec 02 15:52:18 bryan-B550M-K kernel: audit: type=1400 audit(1796244738.691:436): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3683783 comm="fusermount3" capability=1  capname="dac_override"
+Dec 02 15:52:18 bryan-B550M-K kernel: audit: type=1400 audit(1796244738.691:437): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3683783 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:52:18 bryan-B550M-K kernel: audit: type=1400 audit(1796244738.691:438): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3683815 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:52:18 bryan-B550M-K kernel: audit: type=1400 audit(1796244738.930:439): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3684120 comm="fusermount3" capability=1  capname="dac_override"
+Dec 02 15:52:18 bryan-B550M-K kernel: audit: type=1400 audit(1796244738.930:440): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3684120 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:52:18 bryan-B550M-K kernel: audit: type=1400 audit(1796244738.930:441): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3684121 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:52:19 bryan-B550M-K kernel: audit: type=1400 audit(1796244739.925:442): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3684156 comm="fusermount3" capability=1  capname="dac_override"
+Dec 02 15:52:19 bryan-B550M-K kernel: audit: type=1400 audit(1796244739.925:443): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3684156 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:52:19 bryan-B550M-K kernel: audit: type=1400 audit(1796244739.925:444): apparmor="DENIED" operation="capable" class="cap" profile="fusermount3" pid=3684160 comm="fusermount3" capability=7  capname="setuid"
+Dec 02 15:52:21 bryan-B550M-K systemd-shutdown[1]: Syncing filesystems and block devices.
+Dec 02 15:52:21 bryan-B550M-K systemd-shutdown[1]: Sending SIGTERM to remaining processes...
+Dec 02 15:52:21 bryan-B550M-K systemd-journald[493]: Received SIGTERM from PID 1 (systemd-shutdow).

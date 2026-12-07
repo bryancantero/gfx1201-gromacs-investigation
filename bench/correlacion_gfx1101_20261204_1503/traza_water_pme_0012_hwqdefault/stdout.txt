@@ -1,0 +1,48 @@
+W1204 15:03:14.629102  132583 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.004035 sec
+W1204 15:03:14.630453  132583 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0012.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log' ::     0.000000 sec
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-fixed
+Working dir:  /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0012_hwqdefault
+Command line:
+  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0012.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log
+
+W1204 15:03:14.631919  132583 tool.cpp:3776] HIP (runtime) version 7.17.0 initialized (instance=0)
+W1204 15:03:14.640100  132583 tool.cpp:3776] HSA version 1.21.0 initialized (instance=0)
+W1204 15:03:14.649073  132583 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 103711510047296; priority and CU mask from the descriptor are not preserved
+Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0012.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: 3000 steps, 6 ps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+W1204 15:03:14.678170  132583 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 103711510047296; priority and CU mask from the descriptor are not preserved
+W1204 15:03:14.690832  132583 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 103711510047296; priority and CU mask from the descriptor are not preserved
+W1204 15:03:14.703007  132583 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 103711510047296; priority and CU mask from the descriptor are not preserved
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Water'
+3000 steps,      6.0 ps.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:        6.372        0.800      796.4
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:      648.116        0.037        0.267           45.008 
+
+GROMACS reminds you: "Measuring programming progress by lines of code is like measuring aircraft building progress by weight." (Bill Gates)
+
+W1204 15:03:17.810891  132583 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0012.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log' ::     3.180438 sec
+E1204 15:03:17.820614  132583 output_stream.cpp:110] Opened result file: /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0012_hwqdefault/trace/run_kernel_trace.csv
+E1204 15:03:17.997138  132583 output_stream.cpp:110] Opened result file: /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0012_hwqdefault/trace/run_hip_api_trace.csv
+E1204 15:03:18.243198  132583 output_stream.cpp:110] Opened result file: /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0012_hwqdefault/trace/run_memory_copy_trace.csv
+E1204 15:03:18.258111  132583 output_stream.cpp:110] Opened result file: /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/traza_water_pme_0012_hwqdefault/trace/run_agent_info.csv
+W1204 15:03:18.262793  132583 simple_timer.cpp:55] [rocprofv3] output generation ::     0.449587 sec
+W1204 15:03:18.263183  132583 simple_timer.cpp:55] [rocprofv3] tool finalization ::     0.450085 sec
+W1204 15:03:18.263452  132590 tool.cpp:4682] [PPID=132581][PID=132583][TID=132590][signal_finalization_worker] rocprofv3 finalizing after signal 0...

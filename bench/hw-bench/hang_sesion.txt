@@ -1,0 +1,6 @@
+Dec 02 15:42:29 bryan-B550M-K gdm-launch-environment][3670459]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60579) by (uid=0)
+Dec 02 15:42:35 bryan-B550M-K gdm-password][3672175]: gkr-pam: unable to locate daemon control file
+Dec 02 15:42:35 bryan-B550M-K gdm-password][3672175]: gkr-pam: stashed password to try later in open session
+Dec 02 15:42:35 bryan-B550M-K gdm-password][3672175]: pam_unix(gdm-password:session): session opened for user bryan(uid=1000) by bryan(uid=0)
+Dec 02 15:42:35 bryan-B550M-K gdm-password][3672175]: gkr-pam: unlocked login keyring
+Dec 02 15:42:37 bryan-B550M-K gdm3[1895]: Gdm: Child process -3670773 was already dead.

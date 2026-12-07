@@ -1,0 +1,7 @@
+3k HWQ=default | RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 iters=5000 natoms=3000 grid=32x32x32 nowait=0 hwq=default serialize_kernel=- serialize_copy=- | bad_iters=0/5000 bad_cells=0 oob=0 | 171.6 us/paso
+3k HWQ=1 | RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 iters=5000 natoms=3000 grid=32x32x32 nowait=0 hwq=1 serialize_kernel=- serialize_copy=- | bad_iters=0/5000 bad_cells=0 oob=0 | 140.0 us/paso
+3k HWQ=2 | RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 iters=5000 natoms=3000 grid=32x32x32 nowait=0 hwq=2 serialize_kernel=- serialize_copy=- | bad_iters=0/5000 bad_cells=0 oob=0 | 81.1 us/paso
+3k HWQ=8 | RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 iters=5000 natoms=3000 grid=32x32x32 nowait=0 hwq=8 serialize_kernel=- serialize_copy=- | bad_iters=0/5000 bad_cells=0 oob=0 | 172.2 us/paso
+48k HWQ=default | RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 iters=2000 natoms=48000 grid=100x52x52 nowait=0 hwq=default serialize_kernel=- serialize_copy=- | bad_iters=0/2000 bad_cells=0 oob=0 | 671.1 us/paso
+3k SERIALIZE_KERNEL | RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 iters=2000 natoms=3000 grid=32x32x32 nowait=0 hwq=default serialize_kernel=3 serialize_copy=- | bad_iters=0/2000 bad_cells=0 oob=0 | 235.3 us/paso
+3k SIN ESPERA (control -) | RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 iters=2000 natoms=3000 grid=32x32x32 nowait=1 hwq=default serialize_kernel=- serialize_copy=- | bad_iters=1/2000 bad_cells=20618 oob=0 | 165.6 us/paso

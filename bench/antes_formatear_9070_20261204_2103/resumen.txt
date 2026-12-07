@@ -1,0 +1,82 @@
+
+[1;36m[21:03:26] === Antes de formatear: estado ===[0m
+   7.0.0-44-generic
+   cwsr_enable=1
+       GFX_MEC  feature:  29, ver:      0xDA2
+       MES      feature:   1, ver:       0x97
+
+[1;36m[21:03:31] === 1) atomic_race: spread con valores enteros (la suma en float debe ser EXACTA) ===[0m
+   native solo HWQ=default            bad_iters=0/1000 bad_cells=0 max_diff=0.000
+   native conc HWQ=default            bad_iters=0/4000 bad_cells=0 max_diff=0.000
+   native shared HWQ=default          bad_iters=0/1000 bad_cells=0 max_diff=0.000
+   cas solo HWQ=default               bad_iters=0/1000 bad_cells=0 max_diff=0.000
+   cas conc HWQ=default               bad_iters=0/4000 bad_cells=0 max_diff=0.000
+   cas shared HWQ=default             bad_iters=0/1000 bad_cells=0 max_diff=0.000
+   int32 solo HWQ=default             bad_iters=0/1000 bad_cells=0 max_diff=0.000
+   int32 conc HWQ=default             bad_iters=0/4000 bad_cells=0 max_diff=0.000
+   int32 shared HWQ=default           bad_iters=0/1000 bad_cells=0 max_diff=0.000
+   native conc HWQ=1                  bad_iters=0/4000 bad_cells=0 max_diff=0.000
+   native shared HWQ=1                bad_iters=0/1000 bad_cells=0 max_diff=0.000
+   native conc HWQ=2                  bad_iters=0/4000 bad_cells=0 max_diff=0.000
+   native conc SERIALIZE_KERNEL       bad_iters=0/4000 bad_cells=0 max_diff=0.000
+   native conc SERIALIZE_COPY         bad_iters=0/4000 bad_cells=0 max_diff=0.000
+   native conc 8 streams              bad_iters=0/4000 bad_cells=0 max_diff=0.000
+   native conc malla 384k             bad_iters=0/1200 bad_cells=0 max_diff=0.000
+   (bad_cells=0 en todo = la atómica suma exacto; cualquier valor > 0 en native = sumas erróneas)
+
+[1;36m[21:04:19] === 2a) Base del día: stock upd_cpu ===[0m
+   af_base r1: rc=0 399.188 ns/día 
+   af_base r2: rc=0 283.837 ns/día 
+   af_base r3: rc=0 310.895 ns/día 
+   af_base r4: rc=0 386.876 ns/día 
+   af_base r5: rc=139  
+   af_base r6: rc=0 315.374 ns/día 
+   af_base r7: rc=0 323.515 ns/día 
+   af_base r8: rc=0 323.552 ns/día 
+   >>> af_base: fallas 1 de 8
+
+[1;36m[21:10:32] === 2b) Solo kernels serializados (AMD_SERIALIZE_KERNEL=3) ===[0m
+   af_serial_kernel r1: rc=0 205.535 ns/día 
+   af_serial_kernel r2: rc=0 205.402 ns/día 
+   af_serial_kernel r3: rc=0 205.921 ns/día 
+   af_serial_kernel r4: rc=0 205.334 ns/día 
+   af_serial_kernel r5: rc=0 231.491 ns/día 
+   af_serial_kernel r6: rc=0 204.821 ns/día 
+   af_serial_kernel r7: rc=0 248.249 ns/día 
+   af_serial_kernel r8: rc=0 204.901 ns/día 
+   >>> af_serial_kernel: fallas 0 de 8
+
+[1;36m[21:16:48] === 2c) Solo copias serializadas (AMD_SERIALIZE_COPY=3) ===[0m
+   af_serial_copy r1: rc=0 288.457 ns/día 
+   af_serial_copy r2: rc=139  
+   af_serial_copy r3: rc=139  
+   af_serial_copy r4: rc=0 193.371 ns/día 
+   af_serial_copy r5: rc=0 268.522 ns/día 
+   af_serial_copy r6: rc=139  SETTLE
+   af_serial_copy r7: rc=0 286.491 ns/día 
+   af_serial_copy r8: rc=139  
+   >>> af_serial_copy: fallas 4 de 8
+
+[1;36m[21:21:44] === 2d) Una sola cola de hardware (GPU_MAX_HW_QUEUES=1) ===[0m
+   af_hwq1 r1: rc=139  SETTLE
+   af_hwq1 r2: rc=0 517.613 ns/día 
+   af_hwq1 r3: rc=139  
+   af_hwq1 r4: rc=139  
+   af_hwq1 r5: rc=0 518.341 ns/día 
+   af_hwq1 r6: rc=139  SETTLE
+   af_hwq1 r7: rc=0 516.872 ns/día 
+   af_hwq1 r8: rc=0 516.539 ns/día 
+   >>> af_hwq1: fallas 4 de 8
+
+[1;36m[21:25:55] === 2e) Build CAS, update en CPU (control del mismo día) ===[0m
+   af_cas r1: rc=0 336.461 ns/día 
+   af_cas r2: rc=0 276.538 ns/día 
+   af_cas r3: rc=0 308.956 ns/día 
+   af_cas r4: rc=0 356.422 ns/día 
+   af_cas r5: rc=0 335.834 ns/día 
+   af_cas r6: rc=0 335.886 ns/día 
+   af_cas r7: rc=0 336.288 ns/día 
+   af_cas r8: rc=0 335.049 ns/día 
+   >>> af_cas: fallas 0 de 8
+
+[1;36m[21:32:11] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/antes_formatear_9070_20261204_2103/resumen.txt ===[0m

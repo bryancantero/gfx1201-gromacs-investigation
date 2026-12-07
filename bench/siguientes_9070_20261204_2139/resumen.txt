@@ -1,0 +1,84 @@
+
+[1;36m[21:39:08] === 0) Estado ===[0m
+   7.0.0-44-generic
+   cwsr_enable=1
+       GFX_MEC  feature:  29, ver:      0xDA2
+       MES      feature:   1, ver:       0x97
+   rocgdb: /usr/bin/rocgdb
+   gdb: /usr/bin/gdb
+
+[1;36m[21:39:13] === 1) Core dumps que ya existen ===[0m
+   gpucore encontrados: 1
+      /home/bryan/Documents/gromacs-bench/pendientes_9070_20261204_1835/1_seg_hwqdefault_r2/gpucore.7258.gpu
+   rocgdb sobre gpucore.7258.gpu: 20 líneas -> 1_rocgdb_gpucore.txt
+      #0  <unavailable> in ?? ()
+      #0  <unavailable> in ?? ()
+
+[1;36m[21:39:13] === 2) coord_race: coordenadas host->GPU en cada paso + spread + no enlazadas en paralelo ===[0m
+   3k HWQ=default                 bad_iters=0/5000 bad_cells=0 oob=0  (171.6 us/paso)
+   3k HWQ=1                       bad_iters=0/5000 bad_cells=0 oob=0  (140.0 us/paso)
+   3k HWQ=2                       bad_iters=0/5000 bad_cells=0 oob=0  (81.1 us/paso)
+   3k HWQ=8                       bad_iters=0/5000 bad_cells=0 oob=0  (172.2 us/paso)
+   48k HWQ=default                bad_iters=0/2000 bad_cells=0 oob=0  (671.1 us/paso)
+   3k SERIALIZE_KERNEL            bad_iters=0/2000 bad_cells=0 oob=0  (235.3 us/paso)
+   3k SIN ESPERA (control -)      bad_iters=1/2000 bad_cells=20618 oob=0  (165.6 us/paso)
+   (lo normal: todo en 0 menos el control SIN ESPERA, que debe dar errores; si no, el test no es sensible)
+
+[1;36m[21:39:22] === 3a) Build nounsafe (sin -munsafe-fp-atomics), upd_cpu ===[0m
+   sg_nounsafe r1: rc=0 315.045 ns/día 
+   sg_nounsafe r2: rc=139  
+   sg_nounsafe r3: rc=0 316.305 ns/día 
+   sg_nounsafe r4: rc=139  
+   sg_nounsafe r5: rc=139  SETTLE
+   sg_nounsafe r6: rc=139  
+   sg_nounsafe r7: rc=0 325.551 ns/día 
+   sg_nounsafe r8: rc=139  SETTLE
+   >>> sg_nounsafe: fallas 5 de 8
+
+[1;36m[21:44:06] === 3b) Stock, FFT de PME en CPU (-pmefft cpu), upd_cpu ===[0m
+   sg_pmefft_cpu r1: rc=0 363.720 ns/día 
+   sg_pmefft_cpu r2: rc=139  
+   sg_pmefft_cpu r3: rc=139  
+   sg_pmefft_cpu r4: rc=139  
+   sg_pmefft_cpu r5: rc=139  SETTLE
+   sg_pmefft_cpu r6: rc=139  SETTLE
+   sg_pmefft_cpu r7: rc=139  SETTLE
+   sg_pmefft_cpu r8: rc=139  SETTLE
+   >>> sg_pmefft_cpu: fallas 7 de 8
+
+[1;36m[21:46:12] === 3c) Stock, PME completo en CPU (-pme cpu), upd_cpu ===[0m
+   sg_pme_cpu r1: rc=139  SETTLE
+   sg_pme_cpu r2: rc=139  SETTLE
+   sg_pme_cpu r3: rc=139  SETTLE
+   sg_pme_cpu r4: rc=139  SETTLE
+   sg_pme_cpu r5: rc=139  SETTLE
+   sg_pme_cpu r6: rc=139  
+   sg_pme_cpu r7: rc=139  
+   sg_pme_cpu r8: rc=139  
+   >>> sg_pme_cpu: fallas 8 de 8
+
+[1;36m[21:47:27] === 4) Stock upd_cpu dentro de rocgdb hasta atrapar un crash (máx. 6 intentos) ===[0m
+   intento 1: sin crash (328.883 ns/día bajo rocgdb)
+   intento 2: CRASH ATRAPADO -> /home/bryan/Documents/gromacs-bench/siguientes_9070_20261204_2139/rocgdb_r2/rocgdb.txt
+      Thread 5 "gmx" received signal SIGSEGV, Segmentation fault.
+      #0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+      #1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+      #2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #6  0x00007ffff1dcaa5f in __kmp_launch_worker(void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #7  0x00007ffff1ea3dba in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:454
+      #8  0x00007ffff1f3758c in __GI___clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+      => 0x7ffff7225bfd <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8477>:	vmovss (%r14,%rax,8),%xmm15
+      #0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+      #1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+      #2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+      #0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+      #1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+      #2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+
+[1;36m[21:48:32] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/siguientes_9070_20261204_2139/resumen.txt ===[0m

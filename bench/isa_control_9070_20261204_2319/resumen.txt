@@ -1,0 +1,54 @@
+
+[1;36m[23:19:08] === 1) Stock, -pme cpu, update cpu: mismo grompp, cambiando solo nstcalcenergy (6 corridas c/u) ===[0m
+   pme.mdp original: nstcalcenergy		 = 100  		; !autogen
+   nstcalcenergy=orig r1: rc=139  
+   nstcalcenergy=orig r2: rc=139  SETTLE
+   nstcalcenergy=orig r3: rc=139  
+   nstcalcenergy=orig r4: rc=139  
+   nstcalcenergy=orig r5: rc=139  
+   nstcalcenergy=orig r6: rc=139  
+   >>> nstcalcenergy=orig: fallas 6 de 6
+   nstcalcenergy=100 r1: rc=139  SETTLE
+   nstcalcenergy=100 r2: rc=139  SETTLE
+   nstcalcenergy=100 r3: rc=139  
+   nstcalcenergy=100 r4: rc=139  SETTLE
+   nstcalcenergy=100 r5: rc=139  
+   nstcalcenergy=100 r6: rc=139  
+   >>> nstcalcenergy=100: fallas 6 de 6
+   nstcalcenergy=10 r1: rc=139  
+   nstcalcenergy=10 r2: rc=139  
+   nstcalcenergy=10 r3: rc=139  
+   nstcalcenergy=10 r4: rc=139  
+   nstcalcenergy=10 r5: rc=139  
+   nstcalcenergy=10 r6: rc=139  SETTLE
+   >>> nstcalcenergy=10: fallas 6 de 6
+   nstcalcenergy=1 r1: rc=0 487.923 ns/día 
+   nstcalcenergy=1 r2: rc=0 491.186 ns/día 
+   nstcalcenergy=1 r3: rc=0 488.721 ns/día 
+   nstcalcenergy=1 r4: rc=0 487.474 ns/día 
+   nstcalcenergy=1 r5: rc=0 488.720 ns/día 
+   nstcalcenergy=1 r6: rc=0 489.393 ns/día 
+   >>> nstcalcenergy=1: fallas 0 de 6
+
+[1;36m[23:27:31] === 2) Código de máquina gfx1201 de los kernels NB (stock vs cas-nbi) ===[0m
+   stock: 8 objetos NB en /home/bryan/Downloads/gromacs-4947-hip-feature-enablement/build
+      nbnxm_hip_kernel_body_f_noprune.cpp.s                        add_f32=8512 cmpswap=0    bpermute=10752
+      nbnxm_hip_kernel_body_f_prune.cpp.s                          add_f32=8512 cmpswap=0    bpermute=10752
+      nbnxm_hip_kernel_body_fv_noprune.cpp.s                       add_f32=8960 cmpswap=0    bpermute=11200
+      nbnxm_hip_kernel_body_fv_prune.cpp.s                         add_f32=8960 cmpswap=0    bpermute=11200
+      nbnxm_hip_kernel.cpp.s                                       add_f32=0    cmpswap=0    bpermute=0   
+      nbnxm_hip_kernel_pruneonly.cpp.s                             add_f32=0    cmpswap=0    bpermute=0   
+      nbnxm_hip_kernel_sci_sort.cpp.s                              add_f32=0    cmpswap=0    bpermute=0   
+      nbnxm_hip_kernel_sum.cpp.s                                   add_f32=10   cmpswap=0    bpermute=40  
+   nbi: 8 objetos NB en /home/bryan/Downloads/gromacs-4947-cas-nbi/build
+      nbnxm_hip_kernel_body_f_noprune.cpp.s                        add_f32=3136 cmpswap=5376 bpermute=10752
+      nbnxm_hip_kernel_body_f_prune.cpp.s                          add_f32=3136 cmpswap=5376 bpermute=10752
+      nbnxm_hip_kernel_body_fv_noprune.cpp.s                       add_f32=3584 cmpswap=5376 bpermute=11200
+      nbnxm_hip_kernel_body_fv_prune.cpp.s                         add_f32=3584 cmpswap=5376 bpermute=11200
+      nbnxm_hip_kernel.cpp.s                                       add_f32=0    cmpswap=0    bpermute=0   
+      nbnxm_hip_kernel_pruneonly.cpp.s                             add_f32=0    cmpswap=0    bpermute=0   
+      nbnxm_hip_kernel_sci_sort.cpp.s                              add_f32=0    cmpswap=0    bpermute=0   
+      nbnxm_hip_kernel_sum.cpp.s                                   add_f32=10   cmpswap=0    bpermute=40  
+   Archivos .s en /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/isa/ (los reviso yo)
+
+[1;36m[23:33:03] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/resumen.txt ===[0m

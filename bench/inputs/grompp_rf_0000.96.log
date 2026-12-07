@@ -1,0 +1,54 @@
+          :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0000.96
+Command line:
+  gmx grompp -f rf.mdp -c conf.gro -p topol.top -o '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_rf_0000.96.tpr' -po mdout_rf.mdp -maxwarn 2
+
+Ignoring obsolete mdp entry 'title'
+Ignoring obsolete mdp entry 'cpp'
+Ignoring obsolete mdp entry 'ns_type'
+Replacing old mdp entry 'nstxtcout' by 'nstxout-compressed'
+Generating 1-4 interactions: fudge = 0.5
+
+NOTE 1 [file unknown]:
+  You are using constraints on all bonds, whereas the forcefield has been
+  parametrized only with constraints involving hydrogen atoms. We suggest
+  using constraints = h-bonds instead, this will also improve performance.
+
+Number of degrees of freedom in T-Coupling group System is 1917.00
+
+-------------------------------------------------------
+Program:     gmx grompp, version 2026.4-2026_HIP_ENABLEMENT-dev
+Source file: src/gromacs/gmxpreprocess/grompp.cpp (line 1932)
+
+Fatal error:
+The pair-list cut-off (1.067 nm) is longer than half the shortest box vector
+or longer than the smallest box diagonal element (1.06406 nm). Increase the
+box size or decrease nstlist or increase verlet-buffer-tolerance.
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------
+Setting the LD random seed to -78730881
+
+Generated 330891 of the 330891 non-bonded parameter combinations
+
+Generated 330891 of the 330891 1-4 parameter combinations
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+turning all bonds into constraints...
+
+Taking velocities from 'conf.gro'
+Analysing residue names:
+There are:   320      Water residues
+
+Determining Verlet buffer for a tolerance of 0.005 kJ/mol/ps at 300 K
+
+Calculated rlist for 1x1 atom pair-list as 1.094 nm, buffer size 0.094 nm
+
+Set rlist, assuming 4x4 atom pair-list, to 1.067 nm, buffer size 0.067 nm
+
+Note that mdrun will redetermine rlist based on the actual pair-list setup

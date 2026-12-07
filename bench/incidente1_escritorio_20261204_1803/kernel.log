@@ -1,0 +1,10 @@
+Dec 04 17:14:42.143202 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 04 17:14:43.669189 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 04 17:16:14.390190 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 04 17:17:59.536189 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 04 17:18:17.290193 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 04 17:19:34.208191 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 04 17:23:21.755188 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 04 17:23:23.083185 bryan-B550M-K kernel: Lockdown: systemd-logind: hibernation is restricted; see man kernel_lockdown.7
+Dec 04 18:00:05.870195 bryan-B550M-K kernel: audit: type=1400 audit(1796425205.868:273): apparmor="DENIED" operation="open" class="file" profile="snap.firmware-updater.firmware-notifier" name="/proc/sys/vm/max_map_count" pid=344578 comm="firmware-notifi" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 04 18:03:12.201694 bryan-B550M-K kernel: hrtimer: interrupt took 4278 ns

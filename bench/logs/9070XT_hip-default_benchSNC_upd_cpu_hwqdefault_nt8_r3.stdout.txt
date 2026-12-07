@@ -1,0 +1,39 @@
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Documents/gromacs-bench/runs/9070XT_hip-default_benchSNC_upd_cpu_hwqdefault_nt8_r3
+Command line:
+  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/benchSNC.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded gpu -update cpu -nsteps -1 -maxh 0.012500 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+Reading file /home/bryan/Documents/gromacs-bench/tprs/benchSNC.tpr, VERSION 2016.6-dev-20180216-a4def62-unknown (single precision)
+Note: file tpx version 110, software tpx version 138
+Overriding nsteps with value passed on the command line: -1 steps
+Changing nstlist from 10 to 100, rlist from 1.2 to 1.347
+
+
+Update groups can not be used for this system because atoms that are (in)directly constrained together are interdispersed with other atoms
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'LIG in water'
+-1 steps, infinite ps.
+
+-------------------------------------------------------
+Program:     gmx mdrun, version 2026.4-2026_HIP_ENABLEMENT-dev
+Source file: boxmatrix.h (line 211)
+Function:    void gmx::invertBoxMatrix(const real (*)[3], real (*)[3])
+
+Range checking error (possible bug):
+Cannot invert matrix, determinant is too close to zero
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------

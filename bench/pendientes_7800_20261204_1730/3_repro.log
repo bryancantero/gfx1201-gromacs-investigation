@@ -1,0 +1,8 @@
+Modo: escritorio | resultados en /home/bryan/Documents/gromacs-bench/incidente1_escritorio_20261204_1803
+== intento 1 (18:03:13)
+   rc=0 | última línea: ===== FP32 mul latency =====
+== intento 2 (18:06:09)
+   rc=0 | última línea: ===== FP32 mul latency =====
+== intento 3 (18:09:05)
+   rc=0 | última línea: ===== FP32 mul latency =====
+Listo. Resumen en /home/bryan/Documents/gromacs-bench/incidente1_escritorio_20261204_1803/eventos.txt

@@ -1,0 +1,73 @@
+HSA directo | gfx1201 | colas máx por agente 128 | modo gap
+kernarg 32 B, group 0 B, private 0 B
+variante                            iters    dur_us  hueco_med  hueco_p10  hueco_p90  host_us/k
+barrera+señal_cada+SISTEMA           256      3.84       4.80       4.72       4.88       8.80
+HSAGAP,barrera+señal_cada+SISTEMA,256,3.840,4.800,4.720,4.880,8.802
+barrera+señal_cada+SISTEMA          1024     13.04       4.96       4.88       5.12      18.19
+HSAGAP,barrera+señal_cada+SISTEMA,1024,13.040,4.960,4.880,5.120,18.188
+barrera+señal_cada+SISTEMA          1536     22.96      31.28      18.84      34.24      53.93
+HSAGAP,barrera+señal_cada+SISTEMA,1536,22.960,31.280,18.840,34.240,53.925
+barrera+señal_cada+SISTEMA          2048     21.48      85.32      83.64      85.92     105.33
+HSAGAP,barrera+señal_cada+SISTEMA,2048,21.480,85.320,83.640,85.920,105.335
+barrera+señal_cada+SISTEMA          4096     41.76     105.52     101.32     106.44     144.53
+HSAGAP,barrera+señal_cada+SISTEMA,4096,41.760,105.520,101.320,106.440,144.525
+barrera+señal_cada+SISTEMA          8192     82.64     105.60      93.92     106.72     184.38
+HSAGAP,barrera+señal_cada+SISTEMA,8192,82.640,105.600,93.920,106.720,184.378
+barrera+señal_cada+SISTEMA         16384    164.12     104.52      72.88     106.36     260.95
+HSAGAP,barrera+señal_cada+SISTEMA,16384,164.120,104.520,72.880,106.360,260.946
+barrera+señal_ultima+SISTEMA         256      3.56       3.20       3.12       3.48       7.31
+HSAGAP,barrera+señal_ultima+SISTEMA,256,3.560,3.200,3.120,3.480,7.305
+barrera+señal_ultima+SISTEMA        1024     11.24       4.04       3.52       4.32      15.66
+HSAGAP,barrera+señal_ultima+SISTEMA,1024,11.240,4.040,3.520,4.320,15.660
+barrera+señal_ultima+SISTEMA        1536     16.24      93.80       4.04      95.16      93.22
+HSAGAP,barrera+señal_ultima+SISTEMA,1536,16.240,93.800,4.040,95.160,93.215
+barrera+señal_ultima+SISTEMA        2048     21.28      95.64       4.16      97.00     103.83
+HSAGAP,barrera+señal_ultima+SISTEMA,2048,21.280,95.640,4.160,97.000,103.831
+barrera+señal_ultima+SISTEMA        4096     41.16      95.68      86.04      96.84     130.72
+HSAGAP,barrera+señal_ultima+SISTEMA,4096,41.160,95.680,86.040,96.840,130.722
+barrera+señal_ultima+SISTEMA        8192     81.28      95.60      71.36      96.68     170.48
+HSAGAP,barrera+señal_ultima+SISTEMA,8192,81.280,95.600,71.360,96.680,170.475
+barrera+señal_ultima+SISTEMA       16384    159.88      95.16      52.24      97.08     247.95
+HSAGAP,barrera+señal_ultima+SISTEMA,16384,159.880,95.160,52.240,97.080,247.952
+barrera+señal_cada+AGENTE            256      3.52       6.52       6.36       6.64      10.50
+HSAGAP,barrera+señal_cada+AGENTE,256,3.520,6.520,6.360,6.640,10.500
+barrera+señal_cada+AGENTE           1024     11.00       6.92       6.80       7.12      18.32
+HSAGAP,barrera+señal_cada+AGENTE,1024,11.000,6.920,6.800,7.120,18.321
+barrera+señal_cada+AGENTE           1536     15.88      84.92      77.56      85.80      96.29
+HSAGAP,barrera+señal_cada+AGENTE,1536,15.880,84.920,77.560,85.800,96.287
+barrera+señal_cada+AGENTE           2048     20.72      84.80      79.68      85.80     102.97
+HSAGAP,barrera+señal_cada+AGENTE,2048,20.720,84.800,79.680,85.800,102.968
+barrera+señal_cada+AGENTE           4096     40.32     105.24      95.28     106.44     143.13
+HSAGAP,barrera+señal_cada+AGENTE,4096,40.320,105.240,95.280,106.440,143.130
+barrera+señal_cada+AGENTE           8192     79.40     105.20      92.28     106.08     181.29
+HSAGAP,barrera+señal_cada+AGENTE,8192,79.400,105.200,92.280,106.080,181.292
+barrera+señal_cada+AGENTE          16384    156.24     104.64      83.80     105.96     254.38
+HSAGAP,barrera+señal_cada+AGENTE,16384,156.240,104.640,83.800,105.960,254.382
+barrera+señal_ultima+AGENTE          256      3.44       3.00       2.96       3.12       6.94
+HSAGAP,barrera+señal_ultima+AGENTE,256,3.440,3.000,2.960,3.120,6.943
+barrera+señal_ultima+AGENTE         1024     10.76       3.36       3.28       3.48      14.59
+HSAGAP,barrera+señal_ultima+AGENTE,1024,10.760,3.360,3.280,3.480,14.591
+barrera+señal_ultima+AGENTE         1536     15.56      93.84       3.88      95.44      88.90
+HSAGAP,barrera+señal_ultima+AGENTE,1536,15.560,93.840,3.880,95.440,88.904
+barrera+señal_ultima+AGENTE         2048     20.36      95.72       3.88      96.48     100.91
+HSAGAP,barrera+señal_ultima+AGENTE,2048,20.360,95.720,3.880,96.480,100.912
+barrera+señal_ultima+AGENTE         4096     39.56      95.64      82.32      96.76     129.78
+HSAGAP,barrera+señal_ultima+AGENTE,4096,39.560,95.640,82.320,96.760,129.776
+barrera+señal_ultima+AGENTE         8192     78.00      95.60      81.08      96.76     167.41
+HSAGAP,barrera+señal_ultima+AGENTE,8192,78.000,95.600,81.080,96.760,167.405
+barrera+señal_ultima+AGENTE        16384    154.92      95.44      92.48      96.84     248.14
+HSAGAP,barrera+señal_ultima+AGENTE,16384,154.920,95.440,92.480,96.840,248.144
+sin_barrera+señal_ultima+SISTEMA     256      4.40      -1.00      -1.08      -0.92       3.89
+HSAGAP,sin_barrera+señal_ultima+SISTEMA,256,4.400,-1.000,-1.080,-0.920,3.891
+sin_barrera+señal_ultima+SISTEMA    1024     22.80     -17.40     -19.60     -15.56       4.88
+HSAGAP,sin_barrera+señal_ultima+SISTEMA,1024,22.800,-17.400,-19.600,-15.560,4.878
+sin_barrera+señal_ultima+SISTEMA    1536     33.40     -28.96     -29.12     -28.24       5.07
+HSAGAP,sin_barrera+señal_ultima+SISTEMA,1536,33.400,-28.960,-29.120,-28.240,5.068
+sin_barrera+señal_ultima+SISTEMA    2048     43.92     -39.48     -40.52     -38.36       5.01
+HSAGAP,sin_barrera+señal_ultima+SISTEMA,2048,43.920,-39.480,-40.520,-38.360,5.006
+sin_barrera+señal_ultima+SISTEMA    4096     85.64     -81.24     -82.28     -80.08       5.17
+HSAGAP,sin_barrera+señal_ultima+SISTEMA,4096,85.640,-81.240,-82.280,-80.080,5.175
+sin_barrera+señal_ultima+SISTEMA    8192    169.56    -165.16    -166.28    -164.04       5.43
+HSAGAP,sin_barrera+señal_ultima+SISTEMA,8192,169.560,-165.160,-166.280,-164.040,5.432
+sin_barrera+señal_ultima+SISTEMA   16384    350.68    -346.12    -354.24    -339.76       5.85
+HSAGAP,sin_barrera+señal_ultima+SISTEMA,16384,350.680,-346.120,-354.240,-339.760,5.848

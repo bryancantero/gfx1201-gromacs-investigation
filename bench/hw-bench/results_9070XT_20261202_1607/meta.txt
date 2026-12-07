@@ -1,0 +1,21 @@
+fecha: 2026-12-02T16:07:29-05:00
+kernel: 7.0.0-44-generic
+gpu: 9070XT gfx1201  pci: 0000:09:00.0  device_id: 0x7550
+vbios: 113-R907XTGOL-F51
+rocm: 
+hipcc: HIP version: 7.17.26434-0000000
+pcie: 32.0 GT/s PCIe x16  (max 32.0 GT/s PCIe x16)
+vram_total: 16304 MiB
+
+--- pp_dpm_sclk
+S: 11Mhz *
+1: 500Mhz 
+2: 2520Mhz 
+--- pp_dpm_mclk
+0: 96Mhz *
+1: 456Mhz 
+2: 772Mhz 
+3: 875Mhz 
+4: 1124Mhz 
+5: 1258Mhz 
+--- power cap: 250 W

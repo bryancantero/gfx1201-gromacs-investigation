@@ -1,0 +1,35 @@
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-cas-nb/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-cas-nb
+Working dir:  /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/crash_p_nb_pmecpu_r8
+Command line:
+  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme cpu -bonded auto -update cpu -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: -1 steps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 1 GPU task in the 1 rank on this node:
+  PP:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Water'
+-1 steps, infinite ps.
+
+step 46781: resetting all time and cycle counters
+
+Step 103100: Run time exceeded 0.012 hours, will terminate the run within 100 steps
+
+               Core t (s)   Wall t (s)        (%)
+       Time:      178.654       22.336      799.8
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:      436.484        0.055        0.396            7.578 
+
+GROMACS reminds you: "Good judgement is the result of experience; experience is the result of bad judgement." (Mark Twain)
+

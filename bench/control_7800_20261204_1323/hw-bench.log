@@ -1,0 +1,106 @@
+[1;36m[13:59:40][0m GPU: 7800XT (gfx1101) | sysfs: /sys/class/drm/card1/device | resultados: /home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359
+[1;36m[13:59:40][0m 1) Metadatos del sistema
+[1;36m[13:59:41][0m    (sudo) leyendo firmware de debugfs y preparando el control de relojes
+fecha: 2026-12-04T13:59:40-05:00
+kernel: 7.0.0-44-generic
+gpu: 7800XT gfx1101  pci: 0000:09:00.0  device_id: 0x747e
+vbios: 113-EXT104128-100
+rocm: 
+hipcc: HIP version: 7.17.26434-0000000
+pcie: 16.0 GT/s PCIe x16  (max 16.0 GT/s PCIe x16)
+vram_total: 16368 MiB
+
+--- pp_dpm_sclk
+0: 500Mhz 
+1: 1929Mhz *
+2: 2124Mhz 
+--- pp_dpm_mclk
+0: 96Mhz *
+1: 456Mhz 
+2: 772Mhz 
+3: 1218Mhz 
+--- power cap: 212 W
+[1;36m[13:59:41][0m 2) Descargando y compilando benchmarks en /home/bryan/Downloads/hw-bench-src
+[1;36m[13:59:41][0m    OK  clpeak
+[1;36m[13:59:41][0m    OK  hip-stream
+[1;36m[13:59:41][0m    OK  mixbench-hip
+[1;36m[13:59:41][0m    OK  GpuMemLatency_amd64
+[1;36m[13:59:43][0m 3) Nivel 'auto' — sclk actual: S: 4Mhz *
+[1;36m[13:59:43][0m    [auto] clpeak
+[1;36m[14:03:45][0m    [auto] babelstream_fp32
+[1;33m[AVISO][0m babelstream_fp32 terminó con rc=200 (ver /home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359/auto/babelstream_fp32.txt)
+[1;36m[14:03:48][0m    [auto] babelstream_fp64
+[1;33m[AVISO][0m babelstream_fp64 terminó con rc=200 (ver /home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359/auto/babelstream_fp64.txt)
+[1;36m[14:03:51][0m    [auto] mixbench
+[1;33m[AVISO][0m mixbench terminó con rc=1 (ver /home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359/auto/mixbench.txt)
+[1;36m[14:03:54][0m    [auto] cc_latencia_vector
+[1;36m[14:05:10][0m    [auto] cc_latencia_escalar
+[1;36m[14:06:14][0m    [auto] cc_latencia_local
+[1;36m[14:06:19][0m    [auto] cc_bw_global
+[1;36m[14:06:35][0m    [auto] cc_bw_local
+[1;36m[14:06:57][0m    [auto] cc_bw_escalado_cu
+[1;36m[14:14:26][0m    [auto] cc_atomic_add_global
+[1;36m[14:14:31][0m    [auto] cc_atomic_cas_global
+[1;36m[14:14:37][0m    [auto] cc_atomic_add_local
+[1;36m[14:14:42][0m    [auto] cc_atomic_cas_local
+[1;36m[14:14:47][0m    [auto] cc_enlace_pcie
+[1;36m[14:15:26][0m    [auto] launch_bench
+[1;36m[14:15:43][0m    [auto] atomic_bench
+[1;36m[14:15:51][0m 3) Nivel 'profile_peak' — sclk actual: 1: 920Mhz *
+[1;36m[14:15:51][0m    [profile_peak] clpeak
+[1;36m[14:19:53][0m    [profile_peak] babelstream_fp32
+[1;33m[AVISO][0m babelstream_fp32 terminó con rc=200 (ver /home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359/profile_peak/babelstream_fp32.txt)
+[1;36m[14:19:56][0m    [profile_peak] babelstream_fp64
+[1;33m[AVISO][0m babelstream_fp64 terminó con rc=200 (ver /home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359/profile_peak/babelstream_fp64.txt)
+[1;36m[14:20:00][0m    [profile_peak] mixbench
+[1;33m[AVISO][0m mixbench terminó con rc=1 (ver /home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359/profile_peak/mixbench.txt)
+[1;36m[14:20:03][0m    [profile_peak] cc_latencia_vector
+[1;36m[14:21:13][0m    [profile_peak] cc_latencia_escalar
+[1;36m[14:22:10][0m    [profile_peak] cc_latencia_local
+[1;36m[14:22:15][0m    [profile_peak] cc_bw_global
+[1;36m[14:22:31][0m    [profile_peak] cc_bw_local
+[1;36m[14:22:54][0m    [profile_peak] cc_bw_escalado_cu
+[1;36m[14:30:01][0m    [profile_peak] cc_atomic_add_global
+[1;36m[14:30:06][0m    [profile_peak] cc_atomic_cas_global
+[1;36m[14:30:11][0m    [profile_peak] cc_atomic_add_local
+[1;36m[14:30:16][0m    [profile_peak] cc_atomic_cas_local
+[1;36m[14:30:22][0m    [profile_peak] cc_enlace_pcie
+[1;36m[14:31:00][0m    [profile_peak] launch_bench
+[1;36m[14:31:17][0m    [profile_peak] atomic_bench
+[1;36m[14:31:23][0m Listo. Resumen:
+auto clpeak rc=0 | sclk media 2593 MHz (máx 2725), potencia media 194 W
+auto babelstream_fp32 rc=200 | sin carga registrada
+auto babelstream_fp64 rc=200 | sin carga registrada
+auto mixbench rc=1 | sin carga registrada
+auto cc_latencia_vector rc=0 | sclk media 2648 MHz (máx 2742), potencia media 53 W
+auto cc_latencia_escalar rc=0 | sclk media 2672 MHz (máx 2742), potencia media 55 W
+auto cc_latencia_local rc=0 | sclk media 2720 MHz (máx 2737), potencia media 52 W
+auto cc_bw_global rc=0 | sclk media 2512 MHz (máx 2739), potencia media 162 W
+auto cc_bw_local rc=0 | sclk media 2417 MHz (máx 2734), potencia media 158 W
+auto cc_bw_escalado_cu rc=0 | sclk media 2343 MHz (máx 2736), potencia media 51 W
+auto cc_atomic_add_global rc=0 | sclk media 2615 MHz (máx 2652), potencia media 44 W
+auto cc_atomic_cas_global rc=0 | sclk media 2666 MHz (máx 2705), potencia media 46 W
+auto cc_atomic_add_local rc=0 | sclk media 2714 MHz (máx 2738), potencia media 51 W
+auto cc_atomic_cas_local rc=0 | sclk media 2727 MHz (máx 2740), potencia media 50 W
+auto cc_enlace_pcie rc=0 | sclk media 2716 MHz (máx 2740), potencia media 69 W
+auto launch_bench rc=0 | sclk media 2471 MHz (máx 2739), potencia media 56 W
+auto atomic_bench rc=0 | sclk media 1474 MHz (máx 1474), potencia media 188 W
+profile_peak clpeak rc=0 | sclk media 2157 MHz (máx 2174), potencia media 146 W
+profile_peak babelstream_fp32 rc=200 | sclk media 2168 MHz (máx 2168), potencia media 125 W
+profile_peak babelstream_fp64 rc=200 | sclk media 2168 MHz (máx 2168), potencia media 125 W
+profile_peak mixbench rc=1 | sclk media 2168 MHz (máx 2168), potencia media 125 W
+profile_peak cc_latencia_vector rc=0 | sclk media 2177 MHz (máx 2180), potencia media 125 W
+profile_peak cc_latencia_escalar rc=0 | sclk media 2178 MHz (máx 2184), potencia media 126 W
+profile_peak cc_latencia_local rc=0 | sclk media 2177 MHz (máx 2179), potencia media 126 W
+profile_peak cc_bw_global rc=0 | sclk media 2168 MHz (máx 2187), potencia media 145 W
+profile_peak cc_bw_local rc=0 | sclk media 2113 MHz (máx 2183), potencia media 178 W
+profile_peak cc_bw_escalado_cu rc=0 | sclk media 2169 MHz (máx 2189), potencia media 126 W
+profile_peak cc_atomic_add_global rc=0 | sclk media 2173 MHz (máx 2181), potencia media 129 W
+profile_peak cc_atomic_cas_global rc=0 | sclk media 2178 MHz (máx 2181), potencia media 127 W
+profile_peak cc_atomic_add_local rc=0 | sclk media 2178 MHz (máx 2178), potencia media 126 W
+profile_peak cc_atomic_cas_local rc=0 | sclk media 2177 MHz (máx 2178), potencia media 127 W
+profile_peak cc_enlace_pcie rc=0 | sclk media 2176 MHz (máx 2178), potencia media 135 W
+profile_peak launch_bench rc=0 | sclk media 2167 MHz (máx 2169), potencia media 129 W
+profile_peak atomic_bench rc=0 | sclk media 2172 MHz (máx 2178), potencia media 135 W
+[1;36m[14:31:23][0m Todo en /home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359
+[1;36m[14:31:25][0m Nivel de rendimiento restaurado a auto

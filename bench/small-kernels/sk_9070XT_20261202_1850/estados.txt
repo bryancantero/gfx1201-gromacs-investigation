@@ -1,0 +1,5 @@
+== nivel auto: auto
+ 0 BOOTUP_DEFAULT*:
+sclk: S: 3Mhz *
+mclk: 0: 96Mhz *
+fclk: 1: 679Mhz *

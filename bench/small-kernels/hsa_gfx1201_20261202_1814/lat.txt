@@ -1,0 +1,13 @@
+HSA directo | gfx1201 | colas máx por agente 128 | modo lat
+kernarg 32 B, group 0 B, private 0 B
+  Q  host_us/k  hueco_med  hueco_p90
+  1       4.26       3.16       3.24
+HSALAT,1,4.259,3.160,3.240
+  2       2.22       0.44       3.32
+HSALAT,2,2.221,0.440,3.320
+  3      15.43      21.44      22.44
+HSALAT,3,15.433,21.440,22.440
+  4      11.44       4.60      22.24
+HSALAT,4,11.442,4.600,22.240
+  8       8.88       3.84      17.28
+HSALAT,8,8.875,3.840,17.280

@@ -1,0 +1,44 @@
+=== ensamblador del bucle, modo 4 ===
+=== ensamblador del bucle, modo 8 ===
+=== war_repro 0 1 1 3 0 (modo streams rondas lanemask carga) ===
+   DEBUG atom 0: esperado 321  obtenido x=321 y=321 z=321
+   DEBUG atom 1: esperado 321  obtenido x=321 y=321 z=321
+   DEBUG atom 2: esperado 321  obtenido x=321 y=321 z=321
+   DEBUG atom 3: esperado 321  obtenido x=321 y=321 z=321
+   DEBUG total stream 0: esperado 3145728 obtenido 3145728 cociente 1.00000
+   RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 mode=0 streams=1 rounds=1 lanemask=3 load=0 natoms=3000 hwq=default serialize_kernel=- | bad_cells=0 excess=0 sumas_erroneas_est=0.0 lanes_inactivos_est=0.0 de 3145728 | 2 ms
+=== war_repro 4 1 1 3 0 (modo streams rondas lanemask carga) ===
+   DEBUG atom 0: esperado 321  obtenido x=21 y=21 z=21
+   DEBUG atom 1: esperado 321  obtenido x=21 y=21 z=21
+   DEBUG atom 2: esperado 321  obtenido x=21 y=21 z=21
+   DEBUG atom 3: esperado 321  obtenido x=21 y=21 z=21
+   DEBUG total stream 0: esperado 3145728 obtenido 196608 cociente 0.06250
+   RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 mode=4 streams=1 rounds=1 lanemask=3 load=0 natoms=3000 hwq=default serialize_kernel=- | bad_cells=9000 excess=-2949120 sumas_erroneas_est=-2882.8 lanes_inactivos_est=-2880.0 de 3145728 | 1 ms
+=== war_repro 4 1 1 0 0 (modo streams rondas lanemask carga) ===
+   DEBUG atom 0: esperado 1284  obtenido x=84 y=84 z=84
+   DEBUG atom 1: esperado 1284  obtenido x=84 y=84 z=84
+   DEBUG atom 2: esperado 1284  obtenido x=84 y=84 z=84
+   DEBUG atom 3: esperado 1284  obtenido x=84 y=84 z=84
+   DEBUG total stream 0: esperado 12582912 obtenido 786432 cociente 0.06250
+   RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 mode=4 streams=1 rounds=1 lanemask=0 load=0 natoms=3000 hwq=default serialize_kernel=- | bad_cells=9000 excess=-11796480 sumas_erroneas_est=-11531.3 lanes_inactivos_est=-11520.0 de 12582912 | 1 ms
+=== war_repro 8 1 1 3 0 (modo streams rondas lanemask carga) ===
+   DEBUG atom 0: esperado 321  obtenido x=21 y=21 z=21
+   DEBUG atom 1: esperado 321  obtenido x=21 y=21 z=21
+   DEBUG atom 2: esperado 321  obtenido x=21 y=21 z=21
+   DEBUG atom 3: esperado 321  obtenido x=21 y=21 z=21
+   DEBUG total stream 0: esperado 3145728 obtenido 196608 cociente 0.06250
+   RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 mode=8 streams=1 rounds=1 lanemask=3 load=0 natoms=3000 hwq=default serialize_kernel=- | bad_cells=9000 excess=-2949120 sumas_erroneas_est=-2882.8 lanes_inactivos_est=-2880.0 de 3145728 | 1 ms
+=== war_repro 8 1 1 0 0 (modo streams rondas lanemask carga) ===
+   DEBUG atom 0: esperado 1284  obtenido x=84 y=84 z=84
+   DEBUG atom 1: esperado 1284  obtenido x=84 y=84 z=84
+   DEBUG atom 2: esperado 1284  obtenido x=84 y=84 z=84
+   DEBUG atom 3: esperado 1284  obtenido x=84 y=84 z=84
+   DEBUG total stream 0: esperado 12582912 obtenido 786432 cociente 0.06250
+   RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 mode=8 streams=1 rounds=1 lanemask=0 load=0 natoms=3000 hwq=default serialize_kernel=- | bad_cells=9000 excess=-11796480 sumas_erroneas_est=-11531.3 lanes_inactivos_est=-11520.0 de 12582912 | 1 ms
+=== war_repro 2 1 1 3 0 (modo streams rondas lanemask carga) ===
+   DEBUG atom 0: esperado 321  obtenido x=321 y=321 z=321
+   DEBUG atom 1: esperado 321  obtenido x=321 y=321 z=321
+   DEBUG atom 2: esperado 321  obtenido x=321 y=321 z=321
+   DEBUG atom 3: esperado 321  obtenido x=321 y=321 z=321
+   DEBUG total stream 0: esperado 3145728 obtenido 3145728 cociente 1.00000
+   RESULT gpu=AMD Radeon RX 9070 XT arch=gfx1201 mode=2 streams=1 rounds=1 lanemask=3 load=0 natoms=3000 hwq=default serialize_kernel=- | bad_cells=0 excess=0 sumas_erroneas_est=0.0 lanes_inactivos_est=0.0 de 3145728 | 2 ms

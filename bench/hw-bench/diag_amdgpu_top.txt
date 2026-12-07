@@ -1,0 +1,22 @@
+== card: /sys/class/drm/card1/device
+== gpu_metrics (cabecera: tamaño, versión format/content)
+00000000: 7800 0103 2000 2200 3700 2000 2200 2000  x... .".7. .". .
+== tamaño total
+120
+== hwmon
+/sys/class/drm/card1/device/hwmon/hwmon6/freq1_input: 660000000
+/sys/class/drm/card1/device/hwmon/hwmon6/freq2_input: 96000000
+/sys/class/drm/card1/device/hwmon/hwmon6/power1_average: 15000000
+/sys/class/drm/card1/device/hwmon/hwmon*/power1_input: cat: '/sys/class/drm/card1/device/hwmon/hwmon*/power1_input': No such file or directory
+/sys/class/drm/card1/device/hwmon/hwmon6/temp1_input: 32000
+/sys/class/drm/card1/device/hwmon/hwmon6/temp2_input: 34000
+/sys/class/drm/card1/device/hwmon/hwmon6/temp3_input: 56000
+== gpu_busy_percent: 0
+== pp_dpm_sclk
+S: 0Mhz *
+1: 500Mhz 
+2: 2520Mhz 
+== amdgpu_top -gm
+amdgpu_top: command not found
+== amdgpu_top -d
+amdgpu_top: command not found

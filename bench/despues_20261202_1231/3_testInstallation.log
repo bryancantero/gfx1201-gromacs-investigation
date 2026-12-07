@@ -1,0 +1,21 @@
+
+OpenMM Version: 8.7
+Git Revision: Unknown
+
+There are 4 Platforms available:
+
+1 Reference - Successfully computed forces
+2 HIP - Successfully computed forces
+3 CPU - Successfully computed forces
+4 OpenCL - Successfully computed forces
+
+Median difference in forces between platforms:
+
+Reference vs. HIP: 6.75785e-06
+Reference vs. CPU: 6.29052e-06
+HIP vs. CPU: 8.56933e-07
+Reference vs. OpenCL: 6.74497e-06
+HIP vs. OpenCL: 5.60245e-07
+CPU vs. OpenCL: 7.27188e-07
+
+All differences are within tolerance.

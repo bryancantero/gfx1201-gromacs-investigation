@@ -1,0 +1,22 @@
+GPU AMD Radeon RX 9070 XT (gfx1201) | multiProcessorCount=32 | wall clock 100.0 MHz | HWQ=default | modo load | tag compute_default
+bloques    kernels       GFLOPS
+      1      10872        296.7
+LOAD,compute_default,1,1796242995.929,1796242998.930,296.7
+      4      10832       1182.4
+LOAD,compute_default,4,1796242999.630,1796243002.632,1182.4
+     16      10824       4727.7
+LOAD,compute_default,16,1796243003.332,1796243006.333,4727.7
+     32      10856       9484.4
+LOAD,compute_default,32,1796243007.033,1796243010.034,9484.4
+     64      10864      18978.8
+LOAD,compute_default,64,1796243010.734,1796243013.735,18978.8
+    128       6256      21843.6
+LOAD,compute_default,128,1796243014.435,1796243017.438,21843.6
+    256       3856      26909.8
+LOAD,compute_default,256,1796243018.138,1796243021.143,26909.8
+    512       2040      28493.9
+LOAD,compute_default,512,1796243021.843,1796243024.846,28493.9
+   1024       1096      30444.7
+LOAD,compute_default,1024,1796243025.546,1796243028.566,30444.7
+   4096        288      31561.6
+LOAD,compute_default,4096,1796243029.266,1796243032.328,31561.6

@@ -1,0 +1,100 @@
+{
+    "benchmarks": [
+        {
+            "test": "pme",
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "cutoff": 0.9,
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "OpenCL",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "gfx1101",
+                "OpenCLPlatformIndex": "0",
+                "OpenCLPlatformName": "AMD Accelerated Parallel Processing",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "DisablePmeStream": "false"
+            },
+            "steps": 51800,
+            "elapsed_time": 28.655311,
+            "ns_per_day": 624.7386392002514
+        },
+        {
+            "test": "apoa1pme",
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "cutoff": 0.9,
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "OpenCL",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "gfx1101",
+                "OpenCLPlatformIndex": "0",
+                "OpenCLPlatformName": "AMD Accelerated Parallel Processing",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "DisablePmeStream": "false"
+            },
+            "steps": 20365,
+            "elapsed_time": 30.301285,
+            "ns_per_day": 232.27212971331082
+        },
+        {
+            "test": "amber20-cellulose",
+            "cutoff": 0.9,
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "OpenCL",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "gfx1101",
+                "OpenCLPlatformIndex": "0",
+                "OpenCLPlatformName": "AMD Accelerated Parallel Processing",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "DisablePmeStream": "false"
+            },
+            "steps": 5104,
+            "elapsed_time": 30.565873,
+            "ns_per_day": 57.70953769257628
+        },
+        {
+            "test": "amber20-stmv",
+            "cutoff": 0.9,
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "OpenCL",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "gfx1101",
+                "OpenCLPlatformIndex": "0",
+                "OpenCLPlatformName": "AMD Accelerated Parallel Processing",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "DisablePmeStream": "false"
+            },
+            "steps": 1825,
+            "elapsed_time": 29.953798,
+            "ns_per_day": 21.056428303349044
+        }
+    ],
+    "system": {
+        "hostname": "bryan-B550M-K",
+        "timestamp": "2026-12-04T20:24:34.442920+00:00",
+        "openmm_version": "8.7.0.dev-Unknown",
+        "cpuinfo": "AMD Ryzen 7 5700X 8-Core Processor",
+        "cpuarch": "",
+        "system": "Linux"
+    }
+}

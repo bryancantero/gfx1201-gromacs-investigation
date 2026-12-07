@@ -1,0 +1,4 @@
+auto cc_latencia_vector rc=0 | sclk media 3291 MHz (máx 3376), potencia media 75 W
+auto cc_latencia_escalar rc=0 | sclk media 3304 MHz (máx 3380), potencia media 72 W
+auto cc_latencia_local rc=0 | sclk media 3323 MHz (máx 3380), potencia media 65 W
+auto cc_bw_global rc=0 | sclk media 2573 MHz (máx 3185), potencia media 151 W

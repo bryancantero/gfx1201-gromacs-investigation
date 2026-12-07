@@ -1,0 +1,14 @@
+== pp_dpm_mclk
+0: 96Mhz *
+1: 456Mhz 
+2: 772Mhz 
+3: 1218Mhz 
+== pp_dpm_fclk
+0: 601Mhz 
+1: 1000Mhz *
+2: 1200Mhz 
+3: 1600Mhz 
+4: 1801Mhz 
+5: 1950Mhz 
+6: 2201Mhz 
+7: 2301Mhz 

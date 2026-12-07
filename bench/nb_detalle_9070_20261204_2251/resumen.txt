@@ -1,0 +1,49 @@
+
+[1;36m[22:51:21] === 1) Instrucciones atómicas en los kernels NB (build stock, gfx1201) ===[0m
+   roc-obj no disponible
+   code objects gfx1201 extraídos: 0
+   Resumen por kernel -> isa/atomicas_nb.txt (0 líneas). Tipos distintos:
+
+[1;36m[22:51:21] === 2a) Build cas-nbi (CAS solo en las sumas de fuerza i) ===[0m
+   Líneas cambiadas:
+      490:        gmxAtomicAdd(&(result[aidx].x), input[0]);
+      491:        gmxAtomicAdd(&(result[aidx].y), input[1]);
+      492:        gmxAtomicAdd(&(result[aidx].z), input[2]);
+   OK: /home/bryan/gromacs-hip-cas-nbi
+
+[1;36m[22:55:40] === 2b) Build cas-nbrest (CAS en todo nbnxm menos las sumas de fuerza i) ===[0m
+   Sumas de fuerza i que quedan nativas:
+      490:        atomicAdd(&(result[aidx].x), input[0]);
+      491:        atomicAdd(&(result[aidx].y), input[1]);
+      492:        atomicAdd(&(result[aidx].z), input[2]);
+   OK: /home/bryan/gromacs-hip-cas-nbrest
+
+[1;36m[23:01:09] === 3) cas-nbi con -pme cpu ===[0m
+   d_nbi r1: rc=0 472.975 ns/día 
+   d_nbi r2: rc=0 407.041 ns/día 
+   d_nbi r3: rc=0 471.443 ns/día 
+   d_nbi r4: rc=0 471.914 ns/día 
+   d_nbi r5: rc=0 417.752 ns/día 
+   d_nbi r6: rc=0 424.954 ns/día 
+   d_nbi r7: rc=0 471.736 ns/día 
+   d_nbi r8: rc=0 474.887 ns/día 
+   >>> d_nbi: fallas 0 de 8
+
+[1;36m[23:07:23] === 3) cas-nbrest con -pme cpu ===[0m
+   d_nbrest r1: rc=139  SETTLE
+   d_nbrest r2: rc=139  
+   d_nbrest r3: rc=139  
+   d_nbrest r4: rc=139  
+   d_nbrest r5: rc=139  SETTLE
+   d_nbrest r6: rc=139  SETTLE
+   d_nbrest r7: rc=139  SETTLE
+   d_nbrest r8: rc=139  
+   >>> d_nbrest: fallas 8 de 8
+
+[1;36m[23:08:52] === 4) Energías paso a paso hasta el crash: stock, -pme cpu ===[0m
+   intento 1: rc=0
+   intento 2: rc=0
+   intento 3: rc=0
+   intento 4: rc=0
+
+[1;36m[23:10:05] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/nb_detalle_9070_20261204_2251/resumen.txt ===[0m

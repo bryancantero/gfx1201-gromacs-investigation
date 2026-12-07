@@ -1,0 +1,30 @@
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-fixed
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/runs/9070XT_fixed_benchRIB_nb_only_hwq1_nt8_r1
+Command line:
+  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/benchRIB.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme cpu -bonded cpu -update cpu -notunepme -nsteps -1 -maxh 0.037500 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+Reading file /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/benchRIB.tpr, VERSION 4.6.2-dev-20130529-36d170c (single precision)
+Note: file tpx version 83, software tpx version 138
+Overriding nsteps with value passed on the command line: -1 steps
+Changing nstlist from 25 to 80, rlist from 1 to 1.125
+
+
+Update groups can not be used for this system because an incompatible virtual site type is used
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 1 GPU task in the 1 rank on this node:
+  PP:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Protein'
+-1 steps, infinite ps.
+
+step 117: One or more water molecules can not be settled.
+Check for bad contacts and/or reduce the timestep if appropriate.
+Wrote pdb files with previous and current coordinates

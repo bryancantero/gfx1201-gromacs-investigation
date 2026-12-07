@@ -1,0 +1,16 @@
+Firmware info:
+    GFX_ME   feature:  29, ver:      0xC26
+    GFX_PFP  feature:  29, ver:      0xC94
+    GFX_RLC  feature: 1000, ver:   0xBE7DA0
+    GFX_MEC  feature:  29, ver:      0xDA2
+    SMC      feature:   0, ver:   0x684C00
+    SDMA     feature: 1081708182, ver:   0x798E96
+    SOS      feature: 3805204, ver:   0x3A1014
+    ASD      feature: 553648393, ver: 0x21000109
+    VCN      feature:   0, ver:  0x910C00F
+    DMCUB    feature:   0, ver:  0xA000800
+    MES_KIQ  feature:   1, ver:       0x97
+    MES      feature:   1, ver:       0x97
+    IMU      feature:   0, ver:  0xC302B00
+
+7.0.0-44-generic

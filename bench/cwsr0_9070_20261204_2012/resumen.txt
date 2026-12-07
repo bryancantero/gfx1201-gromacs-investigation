@@ -1,0 +1,13 @@
+
+[1;36m[20:12:16] === Prueba con CWSR=0 ===[0m
+   cwsr_enable=0  cmdline: amdgpu.ppfeaturemask=0xfff7ffff amdgpu.cwsr_enable=0 
+
+[1;36m[20:12:26] === Crash con CWSR=0: agua 3k upd_cpu stock, 8 corridas (~6 min) ===[0m
+   cwsr0_upd_cpu r1: rc=139  
+   cwsr0_upd_cpu r2: rc=139  
+   cwsr0_upd_cpu r3: rc=0 315.651 ns/día 
+   cwsr0_upd_cpu r4: rc=139  SETTLE
+   cwsr0_upd_cpu r5: rc=0 229.795 ns/día 
+   cwsr0_upd_cpu r6: rc=139  
+   cwsr0_upd_cpu r7: rc=0 329.185 ns/día 
+   cwsr0_upd_cpu r8: rc=134  

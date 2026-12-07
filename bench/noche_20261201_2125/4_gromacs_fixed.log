@@ -1,0 +1,1316 @@
+[1;36m[21:35:45][0m GPU: AMD Radeon RX 9070 XT (gfx1201) | build: fixed | perfil: full
+[1;36m[21:35:45][0m Sistemas: 21 | modos: all_gpu upd_cpu bonded_cpu nb_only | HWQ: default 1 2 4 8 | hilos: 8 | rep: 2
+[1;36m[21:35:45][0m Corridas pendientes: 640  |  tiempo estimado: 13 h 31 min
+[1;36m[21:35:45][0m Metadatos guardados en /home/bryan/Documents/AMD GPUs/gromacs-bench/results/meta_9070XT_fixed.txt
+[1;36m[21:35:45][0m Calentamiento (20 s, no se guarda)
+[1;36m[21:36:06][0m Corridas reales a ejecutar: 640
+[1;36m[21:36:06][0m [1/640]
+   water_pme_0001.5 all_gpu    hwq=default nt=8  r1 -> 404.938 ns/día
+[1;36m[21:36:57][0m [2/640] | ETA 11 h 34 min
+   water_pme_0001.5 all_gpu    hwq=1       nt=8  r1 -> 537.097 ns/día
+[1;36m[21:37:47][0m [3/640] | ETA 11 h 26 min
+   water_pme_0001.5 all_gpu    hwq=2       nt=8  r1 -> 484.073 ns/día
+[1;36m[21:38:37][0m [4/640] | ETA 11 h 23 min
+   water_pme_0001.5 all_gpu    hwq=4       nt=8  r1 -> 316.139 ns/día
+[1;36m[21:39:27][0m [5/640] | ETA 11 h 21 min
+   water_pme_0001.5 all_gpu    hwq=8       nt=8  r1 -> 328.890 ns/día
+[1;36m[21:40:17][0m [6/640] | ETA 11 h 20 min
+   water_pme_0001.5 upd_cpu    hwq=default nt=8  r1 -> 384.338 ns/día
+[1;36m[21:41:07][0m [7/640] | ETA 11 h 18 min
+   water_pme_0001.5 upd_cpu    hwq=1       nt=8  r1 -> 398.360 ns/día
+[1;36m[21:41:57][0m [8/640] | ETA 11 h 17 min
+   water_pme_0001.5 upd_cpu    hwq=2       nt=8  r1 -> 558.633 ns/día
+[1;36m[21:42:48][0m [9/640] | ETA 11 h 18 min
+   water_pme_0001.5 upd_cpu    hwq=4       nt=8  r1 -> 411.196 ns/día
+[1;36m[21:43:38][0m [10/640] | ETA 11 h 16 min
+   water_pme_0001.5 upd_cpu    hwq=8       nt=8  r1 -> 332.192 ns/día
+[1;36m[21:44:28][0m [11/640] | ETA 11 h 15 min
+   water_pme_0001.5 nb_only    hwq=default nt=8  r1 -> 511.995 ns/día
+[1;36m[21:45:18][0m [12/640] | ETA 11 h 14 min
+   water_pme_0001.5 nb_only    hwq=1       nt=8  r1 -> 455.826 ns/día
+[1;36m[21:46:08][0m [13/640] | ETA 11 h 13 min
+   water_pme_0001.5 nb_only    hwq=2       nt=8  r1 -> 455.914 ns/día
+[1;36m[21:46:58][0m [14/640] | ETA 11 h 12 min
+   water_pme_0001.5 nb_only    hwq=4       nt=8  r1 -> 436.105 ns/día
+[1;36m[21:47:48][0m [15/640] | ETA 11 h 11 min
+   water_pme_0001.5 nb_only    hwq=8       nt=8  r1 -> 600.113 ns/día
+[1;36m[21:48:38][0m [16/640] | ETA 11 h 10 min
+   water_pme_0003   all_gpu    hwq=default nt=8  r1 -> 338.336 ns/día
+[1;36m[21:49:28][0m [17/640] | ETA 11 h 9 min
+   water_pme_0003   all_gpu    hwq=1       nt=8  r1 -> 509.006 ns/día
+[1;36m[21:50:18][0m [18/640] | ETA 11 h 8 min
+   water_pme_0003   all_gpu    hwq=2       nt=8  r1 -> 608.216 ns/día
+[1;36m[21:51:08][0m [19/640] | ETA 11 h 7 min
+   water_pme_0003   all_gpu    hwq=4       nt=8  r1 -> 404.988 ns/día
+[1;36m[21:51:58][0m [20/640] | ETA 11 h 7 min
+   water_pme_0003   all_gpu    hwq=8       nt=8  r1 -> 435.816 ns/día
+[1;36m[21:52:48][0m [21/640] | ETA 11 h 6 min
+   water_pme_0003   upd_cpu    hwq=default nt=8  r1 -> 444.544 ns/día
+[1;36m[21:53:38][0m [22/640] | ETA 11 h 5 min
+   water_pme_0003   upd_cpu    hwq=1       nt=8  r1 -> 581.582 ns/día
+[1;36m[21:54:28][0m [23/640] | ETA 11 h 4 min
+   water_pme_0003   upd_cpu    hwq=2       nt=8  r1 -> 573.651 ns/día
+[1;36m[21:55:17][0m [24/640] | ETA 11 h 2 min
+   water_pme_0003   upd_cpu    hwq=4       nt=8  r1 -> 441.290 ns/día
+[1;36m[21:56:07][0m [25/640] | ETA 11 h 2 min
+   water_pme_0003   upd_cpu    hwq=8       nt=8  r1 -> 443.694 ns/día
+[1;36m[21:56:57][0m [26/640] | ETA 11 h 1 min
+   water_pme_0003   nb_only    hwq=default nt=8  r1 -> 612.633 ns/día
+[1;36m[21:57:47][0m [27/640] | ETA 11 h 0 min
+   water_pme_0003   nb_only    hwq=1       nt=8  r1 -> 665.855 ns/día
+[1;36m[21:58:37][0m [28/640] | ETA 10 h 59 min
+   water_pme_0003   nb_only    hwq=2       nt=8  r1 -> 656.458 ns/día
+[1;36m[21:59:27][0m [29/640] | ETA 10 h 58 min
+   water_pme_0003   nb_only    hwq=4       nt=8  r1 -> 607.801 ns/día
+[1;36m[22:00:17][0m [30/640] | ETA 10 h 57 min
+   water_pme_0003   nb_only    hwq=8       nt=8  r1 -> 624.215 ns/día
+[1;36m[22:01:07][0m [31/640] | ETA 10 h 56 min
+   water_pme_0006   all_gpu    hwq=default nt=8  r1 -> 451.506 ns/día
+[1;36m[22:01:57][0m [32/640] | ETA 10 h 56 min
+   water_pme_0006   all_gpu    hwq=1       nt=8  r1 -> 759.610 ns/día
+[1;36m[22:02:47][0m [33/640] | ETA 10 h 55 min
+   water_pme_0006   all_gpu    hwq=2       nt=8  r1 -> 886.729 ns/día
+[1;36m[22:03:37][0m [34/640] | ETA 10 h 54 min
+   water_pme_0006   all_gpu    hwq=4       nt=8  r1 -> 447.033 ns/día
+[1;36m[22:04:27][0m [35/640] | ETA 10 h 53 min
+   water_pme_0006   all_gpu    hwq=8       nt=8  r1 -> 446.727 ns/día
+[1;36m[22:05:17][0m [36/640] | ETA 10 h 52 min
+   water_pme_0006   upd_cpu    hwq=default nt=8  r1 -> 452.134 ns/día
+[1;36m[22:06:07][0m [37/640] | ETA 10 h 51 min
+   water_pme_0006   upd_cpu    hwq=1       nt=8  r1 -> 697.421 ns/día
+[1;36m[22:06:57][0m [38/640] | ETA 10 h 50 min
+   water_pme_0006   upd_cpu    hwq=2       nt=8  r1 -> 684.227 ns/día
+[1;36m[22:07:47][0m [39/640] | ETA 10 h 50 min
+   water_pme_0006   upd_cpu    hwq=4       nt=8  r1 -> 444.558 ns/día
+[1;36m[22:08:37][0m [40/640] | ETA 10 h 49 min
+   water_pme_0006   upd_cpu    hwq=8       nt=8  r1 -> 455.946 ns/día
+[1;36m[22:09:27][0m [41/640] | ETA 10 h 48 min
+   water_pme_0006   nb_only    hwq=default nt=8  r1 -> 746.527 ns/día
+[1;36m[22:10:16][0m [42/640] | ETA 10 h 47 min
+   water_pme_0006   nb_only    hwq=1       nt=8  r1 -> 778.945 ns/día
+[1;36m[22:11:06][0m [43/640] | ETA 10 h 46 min
+   water_pme_0006   nb_only    hwq=2       nt=8  r1 -> 782.718 ns/día
+[1;36m[22:11:56][0m [44/640] | ETA 10 h 45 min
+   water_pme_0006   nb_only    hwq=4       nt=8  r1 -> 749.266 ns/día
+[1;36m[22:12:46][0m [45/640] | ETA 10 h 44 min
+   water_pme_0006   nb_only    hwq=8       nt=8  r1 -> 777.747 ns/día
+[1;36m[22:13:36][0m [46/640] | ETA 10 h 43 min
+   water_pme_0012   all_gpu    hwq=default nt=8  r1 -> 512.302 ns/día
+[1;36m[22:14:26][0m [47/640] | ETA 10 h 43 min
+   water_pme_0012   all_gpu    hwq=1       nt=8  r1 -> 759.700 ns/día
+[1;36m[22:15:16][0m [48/640] | ETA 10 h 42 min
+   water_pme_0012   all_gpu    hwq=2       nt=8  r1 -> 892.535 ns/día
+[1;36m[22:16:06][0m [49/640] | ETA 10 h 41 min
+   water_pme_0012   all_gpu    hwq=4       nt=8  r1 -> 415.227 ns/día
+[1;36m[22:16:56][0m [50/640] | ETA 10 h 40 min
+   water_pme_0012   all_gpu    hwq=8       nt=8  r1 -> 433.574 ns/día
+[1;36m[22:17:46][0m [51/640] | ETA 10 h 39 min
+   water_pme_0012   upd_cpu    hwq=default nt=8  r1 -> 493.228 ns/día
+[1;36m[22:18:36][0m [52/640] | ETA 10 h 38 min
+   water_pme_0012   upd_cpu    hwq=1       nt=8  r1 -> 658.114 ns/día
+[1;36m[22:19:26][0m [53/640] | ETA 10 h 38 min
+   water_pme_0012   upd_cpu    hwq=2       nt=8  r1 -> 651.576 ns/día
+[1;36m[22:20:16][0m [54/640] | ETA 10 h 37 min
+   water_pme_0012   upd_cpu    hwq=4       nt=8  r1 -> 490.376 ns/día
+[1;36m[22:21:06][0m [55/640] | ETA 10 h 36 min
+   water_pme_0012   upd_cpu    hwq=8       nt=8  r1 -> 496.231 ns/día
+[1;36m[22:21:56][0m [56/640] | ETA 10 h 35 min
+   water_pme_0012   nb_only    hwq=default nt=8  r1 -> 598.461 ns/día
+[1;36m[22:22:45][0m [57/640] | ETA 10 h 34 min
+   water_pme_0012   nb_only    hwq=1       nt=8  r1 -> 587.685 ns/día
+[1;36m[22:23:35][0m [58/640] | ETA 10 h 33 min
+   water_pme_0012   nb_only    hwq=2       nt=8  r1 -> 581.457 ns/día
+[1;36m[22:24:25][0m [59/640] | ETA 10 h 32 min
+   water_pme_0012   nb_only    hwq=4       nt=8  r1 -> 595.878 ns/día
+[1;36m[22:25:15][0m [60/640] | ETA 10 h 32 min
+   water_pme_0012   nb_only    hwq=8       nt=8  r1 -> 569.393 ns/día
+[1;36m[22:26:05][0m [61/640] | ETA 10 h 31 min
+   water_pme_0024   all_gpu    hwq=default nt=8  r1 -> 389.486 ns/día
+[1;36m[22:26:55][0m [62/640] | ETA 10 h 30 min
+   water_pme_0024   all_gpu    hwq=1       nt=8  r1 -> 670.889 ns/día
+[1;36m[22:27:45][0m [63/640] | ETA 10 h 29 min
+   water_pme_0024   all_gpu    hwq=2       nt=8  r1 -> 777.051 ns/día
+[1;36m[22:28:35][0m [64/640] | ETA 10 h 28 min
+   water_pme_0024   all_gpu    hwq=4       nt=8  r1 -> 387.856 ns/día
+[1;36m[22:29:25][0m [65/640] | ETA 10 h 27 min
+   water_pme_0024   all_gpu    hwq=8       nt=8  r1 -> 502.396 ns/día
+[1;36m[22:30:15][0m [66/640] | ETA 10 h 27 min
+   water_pme_0024   upd_cpu    hwq=default nt=8  r1 -> 415.359 ns/día
+[1;36m[22:31:05][0m [67/640] | ETA 10 h 26 min
+   water_pme_0024   upd_cpu    hwq=1       nt=8  r1 -> 533.604 ns/día
+[1;36m[22:31:55][0m [68/640] | ETA 10 h 25 min
+   water_pme_0024   upd_cpu    hwq=2       nt=8  r1 -> 530.073 ns/día
+[1;36m[22:32:45][0m [69/640] | ETA 10 h 24 min
+   water_pme_0024   upd_cpu    hwq=4       nt=8  r1 -> 412.458 ns/día
+[1;36m[22:33:35][0m [70/640] | ETA 10 h 23 min
+   water_pme_0024   upd_cpu    hwq=8       nt=8  r1 -> 412.390 ns/día
+[1;36m[22:34:25][0m [71/640] | ETA 10 h 22 min
+   water_pme_0024   nb_only    hwq=default nt=8  r1 -> 373.364 ns/día
+[1;36m[22:35:15][0m [72/640] | ETA 10 h 22 min
+   water_pme_0024   nb_only    hwq=1       nt=8  r1 -> 380.044 ns/día
+[1;36m[22:36:05][0m [73/640] | ETA 10 h 21 min
+   water_pme_0024   nb_only    hwq=2       nt=8  r1 -> 377.283 ns/día
+[1;36m[22:36:55][0m [74/640] | ETA 10 h 20 min
+   water_pme_0024   nb_only    hwq=4       nt=8  r1 -> 374.190 ns/día
+[1;36m[22:37:45][0m [75/640] | ETA 10 h 19 min
+   water_pme_0024   nb_only    hwq=8       nt=8  r1 -> 361.672 ns/día
+[1;36m[22:38:35][0m [76/640] | ETA 10 h 18 min
+   water_pme_0048   all_gpu    hwq=default nt=8  r1 -> 403.948 ns/día
+[1;36m[22:39:25][0m [77/640] | ETA 10 h 17 min
+   water_pme_0048   all_gpu    hwq=1       nt=8  r1 -> 493.011 ns/día
+[1;36m[22:40:15][0m [78/640] | ETA 10 h 17 min
+   water_pme_0048   all_gpu    hwq=2       nt=8  r1 -> 544.096 ns/día
+[1;36m[22:41:06][0m [79/640] | ETA 10 h 16 min
+   water_pme_0048   all_gpu    hwq=4       nt=8  r1 -> 323.822 ns/día
+[1;36m[22:41:56][0m [80/640] | ETA 10 h 15 min
+   water_pme_0048   all_gpu    hwq=8       nt=8  r1 -> 371.224 ns/día
+[1;36m[22:42:46][0m [81/640] | ETA 10 h 14 min
+   water_pme_0048   upd_cpu    hwq=default nt=8  r1 -> 298.879 ns/día
+[1;36m[22:43:37][0m [82/640] | ETA 10 h 14 min
+   water_pme_0048   upd_cpu    hwq=1       nt=8  r1 -> 368.116 ns/día
+[1;36m[22:44:27][0m [83/640] | ETA 10 h 13 min
+   water_pme_0048   upd_cpu    hwq=2       nt=8  r1 -> 367.681 ns/día
+[1;36m[22:45:17][0m [84/640] | ETA 10 h 12 min
+   water_pme_0048   upd_cpu    hwq=4       nt=8  r1 -> 298.444 ns/día
+[1;36m[22:46:08][0m [85/640] | ETA 10 h 11 min
+   water_pme_0048   upd_cpu    hwq=8       nt=8  r1 -> 290.590 ns/día
+[1;36m[22:46:58][0m [86/640] | ETA 10 h 10 min
+   water_pme_0048   nb_only    hwq=default nt=8  r1 -> 217.915 ns/día
+[1;36m[22:47:48][0m [87/640] | ETA 10 h 10 min
+   water_pme_0048   nb_only    hwq=1       nt=8  r1 -> 221.358 ns/día
+[1;36m[22:48:38][0m [88/640] | ETA 10 h 9 min
+   water_pme_0048   nb_only    hwq=2       nt=8  r1 -> 220.760 ns/día
+[1;36m[22:49:29][0m [89/640] | ETA 10 h 8 min
+   water_pme_0048   nb_only    hwq=4       nt=8  r1 -> 218.734 ns/día
+[1;36m[22:50:19][0m [90/640] | ETA 10 h 7 min
+   water_pme_0048   nb_only    hwq=8       nt=8  r1 -> 216.633 ns/día
+[1;36m[22:51:09][0m [91/640] | ETA 10 h 6 min
+   water_pme_0096   all_gpu    hwq=default nt=8  r1 -> 247.479 ns/día
+[1;36m[22:51:59][0m [92/640] | ETA 10 h 6 min
+   water_pme_0096   all_gpu    hwq=1       nt=8  r1 -> 317.819 ns/día
+[1;36m[22:52:50][0m [93/640] | ETA 10 h 5 min
+   water_pme_0096   all_gpu    hwq=2       nt=8  r1 -> 338.515 ns/día
+[1;36m[22:53:40][0m [94/640] | ETA 10 h 4 min
+   water_pme_0096   all_gpu    hwq=4       nt=8  r1 -> 237.347 ns/día
+[1;36m[22:54:30][0m [95/640] | ETA 10 h 3 min
+   water_pme_0096   all_gpu    hwq=8       nt=8  r1 -> 240.272 ns/día
+[1;36m[22:55:20][0m [96/640] | ETA 10 h 2 min
+   water_pme_0096   upd_cpu    hwq=default nt=8  r1 -> 183.203 ns/día
+[1;36m[22:56:11][0m [97/640] | ETA 10 h 2 min
+   water_pme_0096   upd_cpu    hwq=1       nt=8  r1 -> 220.508 ns/día
+[1;36m[22:57:01][0m [98/640] | ETA 10 h 1 min
+   water_pme_0096   upd_cpu    hwq=2       nt=8  r1 -> 221.158 ns/día
+[1;36m[22:57:51][0m [99/640] | ETA 10 h 0 min
+   water_pme_0096   upd_cpu    hwq=4       nt=8  r1 -> 183.491 ns/día
+[1;36m[22:58:41][0m [100/640] | ETA 9 h 59 min
+   water_pme_0096   upd_cpu    hwq=8       nt=8  r1 -> 183.491 ns/día
+[1;36m[22:59:32][0m [101/640] | ETA 9 h 58 min
+   water_pme_0096   nb_only    hwq=default nt=8  r1 -> 126.523 ns/día
+[1;36m[23:00:22][0m [102/640] | ETA 9 h 58 min
+   water_pme_0096   nb_only    hwq=1       nt=8  r1 -> 126.983 ns/día
+[1;36m[23:01:12][0m [103/640] | ETA 9 h 57 min
+   water_pme_0096   nb_only    hwq=2       nt=8  r1 -> 126.145 ns/día
+[1;36m[23:02:03][0m [104/640] | ETA 9 h 56 min
+   water_pme_0096   nb_only    hwq=4       nt=8  r1 -> 126.254 ns/día
+[1;36m[23:02:53][0m [105/640] | ETA 9 h 55 min
+   water_pme_0096   nb_only    hwq=8       nt=8  r1 -> 123.539 ns/día
+[1;36m[23:03:43][0m [106/640] | ETA 9 h 54 min
+   water_pme_0192   all_gpu    hwq=default nt=8  r1 -> 149.906 ns/día
+[1;36m[23:04:34][0m [107/640] | ETA 9 h 54 min
+   water_pme_0192   all_gpu    hwq=1       nt=8  r1 -> 180.334 ns/día
+[1;36m[23:05:25][0m [108/640] | ETA 9 h 53 min
+   water_pme_0192   all_gpu    hwq=2       nt=8  r1 -> 184.426 ns/día
+[1;36m[23:06:16][0m [109/640] | ETA 9 h 52 min
+   water_pme_0192   all_gpu    hwq=4       nt=8  r1 -> 144.330 ns/día
+[1;36m[23:07:06][0m [110/640] | ETA 9 h 51 min
+   water_pme_0192   all_gpu    hwq=8       nt=8  r1 -> 149.905 ns/día
+[1;36m[23:07:57][0m [111/640] | ETA 9 h 50 min
+   water_pme_0192   upd_cpu    hwq=default nt=8  r1 -> 110.265 ns/día
+[1;36m[23:08:48][0m [112/640] | ETA 9 h 50 min
+   water_pme_0192   upd_cpu    hwq=1       nt=8  r1 -> 124.699 ns/día
+[1;36m[23:09:39][0m [113/640] | ETA 9 h 49 min
+   water_pme_0192   upd_cpu    hwq=2       nt=8  r1 -> 124.562 ns/día
+[1;36m[23:10:30][0m [114/640] | ETA 9 h 48 min
+   water_pme_0192   upd_cpu    hwq=4       nt=8  r1 -> 110.748 ns/día
+[1;36m[23:11:21][0m [115/640] | ETA 9 h 48 min
+   water_pme_0192   upd_cpu    hwq=8       nt=8  r1 -> 110.311 ns/día
+[1;36m[23:12:12][0m [116/640] | ETA 9 h 47 min
+   water_pme_0192   nb_only    hwq=default nt=8  r1 -> 50.312 ns/día
+[1;36m[23:13:03][0m [117/640] | ETA 9 h 46 min
+   water_pme_0192   nb_only    hwq=1       nt=8  r1 -> 50.599 ns/día
+[1;36m[23:13:54][0m [118/640] | ETA 9 h 45 min
+   water_pme_0192   nb_only    hwq=2       nt=8  r1 -> 50.207 ns/día
+[1;36m[23:14:45][0m [119/640] | ETA 9 h 45 min
+   water_pme_0192   nb_only    hwq=4       nt=8  r1 -> 50.492 ns/día
+[1;36m[23:15:36][0m [120/640] | ETA 9 h 44 min
+   water_pme_0192   nb_only    hwq=8       nt=8  r1 -> 49.606 ns/día
+[1;36m[23:16:27][0m [121/640] | ETA 9 h 43 min
+   water_pme_0384   all_gpu    hwq=default nt=8  r1 -> 80.474 ns/día
+[1;36m[23:17:18][0m [122/640] | ETA 9 h 42 min
+   water_pme_0384   all_gpu    hwq=1       nt=8  r1 -> 90.430 ns/día
+[1;36m[23:18:10][0m [123/640] | ETA 9 h 42 min
+   water_pme_0384   all_gpu    hwq=2       nt=8  r1 -> 91.660 ns/día
+[1;36m[23:19:01][0m [124/640] | ETA 9 h 41 min
+   water_pme_0384   all_gpu    hwq=4       nt=8  r1 -> 79.975 ns/día
+[1;36m[23:19:53][0m [125/640] | ETA 9 h 40 min
+   water_pme_0384   all_gpu    hwq=8       nt=8  r1 -> 79.763 ns/día
+[1;36m[23:20:44][0m [126/640] | ETA 9 h 39 min
+   water_pme_0384   upd_cpu    hwq=default nt=8  r1 -> 57.724 ns/día
+[1;36m[23:21:36][0m [127/640] | ETA 9 h 39 min
+   water_pme_0384   upd_cpu    hwq=1       nt=8  r1 -> 62.993 ns/día
+[1;36m[23:22:27][0m [128/640] | ETA 9 h 38 min
+   water_pme_0384   upd_cpu    hwq=2       nt=8  r1 -> 63.198 ns/día
+[1;36m[23:23:19][0m [129/640] | ETA 9 h 37 min
+   water_pme_0384   upd_cpu    hwq=4       nt=8  r1 -> 56.476 ns/día
+[1;36m[23:24:10][0m [130/640] | ETA 9 h 36 min
+   water_pme_0384   upd_cpu    hwq=8       nt=8  r1 -> 57.952 ns/día
+[1;36m[23:25:02][0m [131/640] | ETA 9 h 36 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=default nt=8  r1 -> 9.698 ns/día
+[1;36m[23:26:43][0m [132/640] | ETA 9 h 39 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=1       nt=8  r1 -> 9.712 ns/día
+[1;36m[23:28:24][0m [133/640] | ETA 9 h 43 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=2       nt=8  r1 -> 9.694 ns/día
+[1;36m[23:30:04][0m [134/640] | ETA 9 h 46 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=4       nt=8  r1 -> 9.703 ns/día
+[1;36m[23:31:45][0m [135/640] | ETA 9 h 50 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=8       nt=8  r1 -> 9.469 ns/día
+[1;36m[23:33:26][0m [136/640] | ETA 9 h 53 min
+   water_pme_0768   all_gpu    hwq=default nt=8  r1 -> 43.040 ns/día
+[1;36m[23:34:39][0m [137/640] | ETA 9 h 52 min
+   water_pme_0768   all_gpu    hwq=1       nt=8  r1 -> 45.331 ns/día
+[1;36m[23:35:52][0m [138/640] | ETA 9 h 51 min
+   water_pme_0768   all_gpu    hwq=2       nt=8  r1 -> 45.801 ns/día
+[1;36m[23:37:06][0m [139/640] | ETA 9 h 50 min
+   water_pme_0768   all_gpu    hwq=4       nt=8  r1 -> 43.026 ns/día
+[1;36m[23:38:19][0m [140/640] | ETA 9 h 49 min
+   water_pme_0768   all_gpu    hwq=8       nt=8  r1 -> 42.960 ns/día
+[1;36m[23:39:32][0m [141/640] | ETA 9 h 47 min
+   water_pme_0768   upd_cpu    hwq=default nt=8  r1 -> 28.511 ns/día
+[1;36m[23:40:46][0m [142/640] | ETA 9 h 46 min
+   water_pme_0768   upd_cpu    hwq=1       nt=8  r1 -> 29.685 ns/día
+[1;36m[23:42:00][0m [143/640] | ETA 9 h 45 min
+   water_pme_0768   upd_cpu    hwq=2       nt=8  r1 -> 29.541 ns/día
+[1;36m[23:43:13][0m [144/640] | ETA 9 h 44 min
+   water_pme_0768   upd_cpu    hwq=4       nt=8  r1 -> 28.473 ns/día
+[1;36m[23:44:27][0m [145/640] | ETA 9 h 43 min
+   water_pme_0768   upd_cpu    hwq=8       nt=8  r1 -> 28.654 ns/día
+[1;36m[23:45:40][0m [146/640] | ETA 9 h 42 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=default nt=8  r1 -> 3.836 ns/día
+[1;36m[23:48:05][0m [147/640] | ETA 9 h 46 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=1       nt=8  r1 -> 3.841 ns/día
+[1;36m[23:50:30][0m [148/640] | ETA 9 h 50 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=2       nt=8  r1 -> 3.833 ns/día
+[1;36m[23:52:55][0m [149/640] | ETA 9 h 54 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=4       nt=8  r1 -> 3.842 ns/día
+[1;36m[23:55:20][0m [150/640] | ETA 9 h 58 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=8       nt=8  r1 -> 3.844 ns/día
+[1;36m[23:57:45][0m [151/640] | ETA 10 h 2 min
+   water_pme_1536   all_gpu    hwq=default nt=8  r1 -> 20.807 ns/día
+[1;36m[23:58:59][0m [152/640] | ETA 10 h 1 min
+   water_pme_1536   all_gpu    hwq=1       nt=8  r1 -> 22.121 ns/día
+[1;36m[00:00:14][0m [153/640] | ETA 9 h 59 min
+   water_pme_1536   all_gpu    hwq=2       nt=8  r1 -> 22.453 ns/día
+[1;36m[00:01:29][0m [154/640] | ETA 9 h 58 min
+   water_pme_1536   all_gpu    hwq=4       nt=8  r1 -> 21.665 ns/día
+[1;36m[00:02:44][0m [155/640] | ETA 9 h 57 min
+   water_pme_1536   all_gpu    hwq=8       nt=8  r1 -> 20.830 ns/día
+[1;36m[00:03:59][0m [156/640] | ETA 9 h 55 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=default nt=8  r1 -> 10.324 ns/día
+[1;36m[00:06:22][0m [157/640] | ETA 9 h 59 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=1       nt=8  r1 -> 10.627 ns/día
+[1;36m[00:08:46][0m [158/640] | ETA 10 h 2 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=2       nt=8  r1 -> 10.656 ns/día
+[1;36m[00:11:09][0m [159/640] | ETA 10 h 5 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=4       nt=8  r1 -> 10.346 ns/día
+[1;36m[00:13:34][0m [160/640] | ETA 10 h 8 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=8       nt=8  r1 -> 10.378 ns/día
+[1;36m[00:15:59][0m [161/640] | ETA 10 h 11 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=default nt=8  r1 -> 1.619 ns/día
+[1;36m[00:18:40][0m [162/640] | ETA 10 h 15 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=1       nt=8  r1 -> 1.628 ns/día
+[1;36m[00:21:20][0m [163/640] | ETA 10 h 19 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=2       nt=8  r1 -> 1.618 ns/día
+[1;36m[00:24:01][0m [164/640] | ETA 10 h 22 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=4       nt=8  r1 -> 1.614 ns/día
+[1;36m[00:26:42][0m [165/640] | ETA 10 h 26 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=8       nt=8  r1 -> 1.618 ns/día
+[1;36m[00:29:23][0m [166/640] | ETA 10 h 30 min
+   water_rf_0003    all_gpu    hwq=default nt=8  r1 -> 443.391 ns/día
+[1;36m[00:30:13][0m [167/640] | ETA 10 h 28 min
+   water_rf_0003    all_gpu    hwq=1       nt=8  r1 -> 647.253 ns/día
+[1;36m[00:31:02][0m [168/640] | ETA 10 h 27 min
+   water_rf_0003    all_gpu    hwq=2       nt=8  r1 -> 661.322 ns/día
+[1;36m[00:31:52][0m [169/640] | ETA 10 h 25 min
+   water_rf_0003    all_gpu    hwq=4       nt=8  r1 -> 445.081 ns/día
+[1;36m[00:32:42][0m [170/640] | ETA 10 h 24 min
+   water_rf_0003    all_gpu    hwq=8       nt=8  r1 -> 660.113 ns/día
+[1;36m[00:33:32][0m [171/640] | ETA 10 h 22 min
+   water_rf_0003    upd_cpu    hwq=default nt=8  r1 -> 567.186 ns/día
+[1;36m[00:34:21][0m [172/640] | ETA 10 h 20 min
+   water_rf_0003    upd_cpu    hwq=1       nt=8  r1 -> 616.935 ns/día
+[1;36m[00:35:11][0m [173/640] | ETA 10 h 19 min
+   water_rf_0003    upd_cpu    hwq=2       nt=8  r1 -> 617.368 ns/día
+[1;36m[00:36:01][0m [174/640] | ETA 10 h 18 min
+   water_rf_0003    upd_cpu    hwq=4       nt=8  r1 -> 572.095 ns/día
+[1;36m[00:36:51][0m [175/640] | ETA 10 h 16 min
+   water_rf_0003    upd_cpu    hwq=8       nt=8  r1 -> 616.963 ns/día
+[1;36m[00:37:40][0m [176/640] | ETA 10 h 15 min
+   water_rf_0048    all_gpu    hwq=default nt=8  r1 -> 381.862 ns/día
+[1;36m[00:38:30][0m [177/640] | ETA 10 h 13 min
+   water_rf_0048    all_gpu    hwq=1       nt=8  r1 -> 536.174 ns/día
+[1;36m[00:39:20][0m [178/640] | ETA 10 h 12 min
+   water_rf_0048    all_gpu    hwq=2       nt=8  r1 -> 545.231 ns/día
+[1;36m[00:40:10][0m [179/640] | ETA 10 h 10 min
+   water_rf_0048    all_gpu    hwq=4       nt=8  r1 -> 378.906 ns/día
+[1;36m[00:40:59][0m [180/640] | ETA 10 h 9 min
+   water_rf_0048    all_gpu    hwq=8       nt=8  r1 -> 545.230 ns/día
+[1;36m[00:41:49][0m [181/640] | ETA 10 h 7 min
+   water_rf_0048    upd_cpu    hwq=default nt=8  r1 -> 401.263 ns/día
+[1;36m[00:42:39][0m [182/640] | ETA 10 h 6 min
+   water_rf_0048    upd_cpu    hwq=1       nt=8  r1 -> 411.475 ns/día
+[1;36m[00:43:29][0m [183/640] | ETA 10 h 5 min
+   water_rf_0048    upd_cpu    hwq=2       nt=8  r1 -> 413.408 ns/día
+[1;36m[00:44:18][0m [184/640] | ETA 10 h 3 min
+   water_rf_0048    upd_cpu    hwq=4       nt=8  r1 -> 401.451 ns/día
+[1;36m[00:45:08][0m [185/640] | ETA 10 h 2 min
+   water_rf_0048    upd_cpu    hwq=8       nt=8  r1 -> 412.427 ns/día
+[1;36m[00:45:58][0m [186/640] | ETA 10 h 0 min
+   water_rf_0384    all_gpu    hwq=default nt=8  r1 -> 79.072 ns/día
+[1;36m[00:46:48][0m [187/640] | ETA 9 h 59 min
+   water_rf_0384    all_gpu    hwq=1       nt=8  r1 -> 84.687 ns/día
+[1;36m[00:47:38][0m [188/640] | ETA 9 h 58 min
+   water_rf_0384    all_gpu    hwq=2       nt=8  r1 -> 85.094 ns/día
+[1;36m[00:48:27][0m [189/640] | ETA 9 h 56 min
+   water_rf_0384    all_gpu    hwq=4       nt=8  r1 -> 78.631 ns/día
+[1;36m[00:49:17][0m [190/640] | ETA 9 h 55 min
+   water_rf_0384    all_gpu    hwq=8       nt=8  r1 -> 84.972 ns/día
+[1;36m[00:50:07][0m [191/640] | ETA 9 h 53 min
+   water_rf_0384    upd_cpu    hwq=default nt=8  r1 -> 59.813 ns/día
+[1;36m[00:50:57][0m [192/640] | ETA 9 h 52 min
+   water_rf_0384    upd_cpu    hwq=1       nt=8  r1 -> 60.431 ns/día
+[1;36m[00:51:47][0m [193/640] | ETA 9 h 51 min
+   water_rf_0384    upd_cpu    hwq=2       nt=8  r1 -> 60.412 ns/día
+[1;36m[00:52:37][0m [194/640] | ETA 9 h 49 min
+   water_rf_0384    upd_cpu    hwq=4       nt=8  r1 -> 59.191 ns/día
+[1;36m[00:53:27][0m [195/640] | ETA 9 h 48 min
+   water_rf_0384    upd_cpu    hwq=8       nt=8  r1 -> 60.087 ns/día
+[1;36m[00:54:17][0m [196/640] | ETA 9 h 47 min
+   benchSNC         all_gpu    hwq=default nt=8  r1 -> FALLÓ 
+[1;36m[00:54:22][0m [201/640] | ETA 9 h 43 min
+   benchSNC         upd_cpu    hwq=default nt=8  r1 -> 338.141 ns/día
+[1;36m[00:55:12][0m [202/640] | ETA 9 h 42 min
+   benchSNC         upd_cpu    hwq=1       nt=8  r1 -> 412.602 ns/día
+[1;36m[00:56:03][0m [203/640] | ETA 9 h 40 min
+   benchSNC         upd_cpu    hwq=2       nt=8  r1 -> 453.807 ns/día
+[1;36m[00:56:53][0m [204/640] | ETA 9 h 39 min
+   benchSNC         upd_cpu    hwq=4       nt=8  r1 -> 339.641 ns/día
+[1;36m[00:57:44][0m [205/640] | ETA 9 h 38 min
+   benchSNC         upd_cpu    hwq=8       nt=8  r1 -> 406.254 ns/día
+[1;36m[00:58:34][0m [206/640] | ETA 9 h 37 min
+   benchSNC         bonded_cpu hwq=default nt=8  r1 -> 335.283 ns/día
+[1;36m[00:59:25][0m [207/640] | ETA 9 h 35 min
+   benchSNC         bonded_cpu hwq=1       nt=8  r1 -> 393.168 ns/día
+[1;36m[01:00:15][0m [208/640] | ETA 9 h 34 min
+   benchSNC         bonded_cpu hwq=2       nt=8  r1 -> 433.294 ns/día
+[1;36m[01:01:06][0m [209/640] | ETA 9 h 33 min
+   benchSNC         bonded_cpu hwq=4       nt=8  r1 -> 340.926 ns/día
+[1;36m[01:01:56][0m [210/640] | ETA 9 h 32 min
+   benchSNC         bonded_cpu hwq=8       nt=8  r1 -> 345.096 ns/día
+[1;36m[01:02:47][0m [211/640] | ETA 9 h 30 min
+   benchSNC         nb_only    hwq=default nt=8  r1 -> 414.223 ns/día
+[1;36m[01:03:37][0m [212/640] | ETA 9 h 29 min
+   benchSNC         nb_only    hwq=1       nt=8  r1 -> 414.234 ns/día
+[1;36m[01:04:27][0m [213/640] | ETA 9 h 28 min
+   benchSNC         nb_only    hwq=2       nt=8  r1 -> 415.234 ns/día
+[1;36m[01:05:18][0m [214/640] | ETA 9 h 27 min
+   benchSNC         nb_only    hwq=4       nt=8  r1 -> 341.348 ns/día
+[1;36m[01:06:08][0m [215/640] | ETA 9 h 25 min
+   benchSNC         nb_only    hwq=8       nt=8  r1 -> 342.605 ns/día
+[1;36m[01:06:58][0m [216/640] | ETA 9 h 24 min
+   benchBNC         all_gpu    hwq=default nt=8  r1 -> FALLÓ 
+[1;36m[01:07:05][0m [221/640] | ETA 9 h 21 min
+   benchBNC         upd_cpu    hwq=default nt=8  r1 -> 170.428 ns/día
+[1;36m[01:07:58][0m [222/640] | ETA 9 h 20 min
+   benchBNC         upd_cpu    hwq=1       nt=8  r1 -> 177.170 ns/día
+[1;36m[01:08:51][0m [223/640] | ETA 9 h 19 min
+   benchBNC         upd_cpu    hwq=2       nt=8  r1 -> 187.483 ns/día
+[1;36m[01:09:44][0m [224/640] | ETA 9 h 18 min
+   benchBNC         upd_cpu    hwq=4       nt=8  r1 -> 169.793 ns/día
+[1;36m[01:10:37][0m [225/640] | ETA 9 h 16 min
+   benchBNC         upd_cpu    hwq=8       nt=8  r1 -> 171.825 ns/día
+[1;36m[01:11:30][0m [226/640] | ETA 9 h 15 min
+   benchBNC         bonded_cpu hwq=default nt=8  r1 -> 179.345 ns/día
+[1;36m[01:12:23][0m [227/640] | ETA 9 h 14 min
+   benchBNC         bonded_cpu hwq=1       nt=8  r1 -> 183.363 ns/día
+[1;36m[01:13:16][0m [228/640] | ETA 9 h 13 min
+   benchBNC         bonded_cpu hwq=2       nt=8  r1 -> 191.058 ns/día
+[1;36m[01:14:09][0m [229/640] | ETA 9 h 12 min
+   benchBNC         bonded_cpu hwq=4       nt=8  r1 -> 179.190 ns/día
+[1;36m[01:15:02][0m [230/640] | ETA 9 h 11 min
+   benchBNC         bonded_cpu hwq=8       nt=8  r1 -> 181.282 ns/día
+[1;36m[01:15:55][0m [231/640] | ETA 9 h 10 min
+   benchBNC         nb_only    hwq=default nt=8  r1 -> 114.192 ns/día
+[1;36m[01:16:47][0m [232/640] | ETA 9 h 9 min
+   benchBNC         nb_only    hwq=1       nt=8  r1 -> 122.044 ns/día
+[1;36m[01:17:40][0m [233/640] | ETA 9 h 8 min
+   benchBNC         nb_only    hwq=2       nt=8  r1 -> 128.421 ns/día
+[1;36m[01:18:33][0m [234/640] | ETA 9 h 7 min
+   benchBNC         nb_only    hwq=4       nt=8  r1 -> 119.004 ns/día
+[1;36m[01:19:26][0m [235/640] | ETA 9 h 6 min
+   benchBNC         nb_only    hwq=8       nt=8  r1 -> 121.107 ns/día
+[1;36m[01:20:19][0m [236/640] | ETA 9 h 4 min
+   benchMEM         all_gpu    hwq=default nt=8  r1 -> FALLÓ 
+[1;36m[01:20:25][0m [241/640] | ETA 9 h 1 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   benchMEM         upd_cpu    hwq=default nt=8  r1 -> 143.847 ns/día
+[1;36m[01:22:02][0m [242/640] | ETA 9 h 2 min
+   benchMEM         upd_cpu    hwq=1       nt=8  r1 -> 167.317 ns/día
+[1;36m[01:22:54][0m [243/640] | ETA 9 h 1 min
+   benchMEM         upd_cpu    hwq=2       nt=8  r1 -> 168.580 ns/día
+[1;36m[01:23:45][0m [244/640] | ETA 9 h 0 min
+   benchMEM         upd_cpu    hwq=4       nt=8  r1 -> 144.281 ns/día
+[1;36m[01:24:37][0m [245/640] | ETA 8 h 59 min
+   benchMEM         upd_cpu    hwq=8       nt=8  r1 -> 143.035 ns/día
+[1;36m[01:25:29][0m [246/640] | ETA 8 h 58 min
+   benchMEM         bonded_cpu hwq=default nt=8  r1 -> 188.911 ns/día
+[1;36m[01:26:20][0m [247/640] | ETA 8 h 57 min
+   benchMEM         bonded_cpu hwq=1       nt=8  r1 -> 193.530 ns/día
+[1;36m[01:27:12][0m [248/640] | ETA 8 h 55 min
+   benchMEM         bonded_cpu hwq=2       nt=8  r1 -> 188.839 ns/día
+[1;36m[01:28:03][0m [249/640] | ETA 8 h 54 min
+   benchMEM         bonded_cpu hwq=4       nt=8  r1 -> 188.800 ns/día
+[1;36m[01:28:55][0m [250/640] | ETA 8 h 53 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   benchMEM         bonded_cpu hwq=8       nt=8  r1 -> 157.768 ns/día
+[1;36m[01:30:32][0m [251/640] | ETA 8 h 54 min
+   benchMEM         nb_only    hwq=default nt=8  r1 -> 112.757 ns/día
+[1;36m[01:31:24][0m [252/640] | ETA 8 h 53 min
+   benchMEM         nb_only    hwq=1       nt=8  r1 -> 111.815 ns/día
+[1;36m[01:32:16][0m [253/640] | ETA 8 h 52 min
+   benchMEM         nb_only    hwq=2       nt=8  r1 -> 112.906 ns/día
+[1;36m[01:33:07][0m [254/640] | ETA 8 h 50 min
+   benchMEM         nb_only    hwq=4       nt=8  r1 -> 113.281 ns/día
+[1;36m[01:33:59][0m [255/640] | ETA 8 h 49 min
+   benchMEM         nb_only    hwq=8       nt=8  r1 -> 110.091 ns/día
+[1;36m[01:34:50][0m [256/640] | ETA 8 h 48 min
+   benchRIB         all_gpu    hwq=default nt=8  r1 -> FALLÓ 
+[1;36m[01:35:10][0m [261/640] | ETA 8 h 44 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=default nt=8  r1 -> 8.297 ns/día
+[1;36m[01:39:22][0m [262/640] | ETA 8 h 47 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=1       nt=8  r1 -> 8.692 ns/día
+[1;36m[01:43:34][0m [263/640] | ETA 8 h 51 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=2       nt=8  r1 -> 8.686 ns/día
+[1;36m[01:47:46][0m [264/640] | ETA 8 h 55 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=4       nt=8  r1 -> 8.267 ns/día
+[1;36m[01:52:01][0m [265/640] | ETA 8 h 59 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=8       nt=8  r1 -> 7.926 ns/día
+[1;36m[01:56:14][0m [266/640] | ETA 9 h 2 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=default nt=8  r1 -> 7.752 ns/día
+[1;36m[02:00:29][0m [267/640] | ETA 9 h 5 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=1       nt=8  r1 -> 8.080 ns/día
+[1;36m[02:04:42][0m [268/640] | ETA 9 h 9 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=2       nt=8  r1 -> 8.073 ns/día
+[1;36m[02:08:55][0m [269/640] | ETA 9 h 12 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=4       nt=8  r1 -> 7.724 ns/día
+[1;36m[02:13:10][0m [270/640] | ETA 9 h 15 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=8       nt=8  r1 -> 7.745 ns/día
+[1;36m[02:17:26][0m [271/640] | ETA 9 h 18 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=default nt=8  r1 -> 1.311 ns/día
+[1;36m[02:22:12][0m [272/640] | ETA 9 h 22 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+/home/bryan/Documents/AMD GPUs/gromacs-bench/run_gromacs_bench.sh: line 284: 2490520 Segmentation fault         (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
+   benchRIB         nb_only    hwq=1       nt=8  r1 -> FALLÓ 
+[1;36m[02:24:44][0m [273/640] | ETA 9 h 22 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=2       nt=8  r1 -> 1.310 ns/día
+[1;36m[02:29:30][0m [274/640] | ETA 9 h 25 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=4       nt=8  r1 -> 1.312 ns/día
+[1;36m[02:34:16][0m [275/640] | ETA 9 h 29 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=8       nt=8  r1 -> 1.307 ns/día
+[1;36m[02:39:03][0m [276/640] | ETA 9 h 33 min
+   water_pme_3072   all_gpu    hwq=default nt=8  r1 -> 10.584 ns/día
+[1;36m[02:40:43][0m [277/640] | ETA 9 h 30 min
+   water_pme_3072   all_gpu    hwq=1       nt=8  r1 -> 10.553 ns/día
+[1;36m[02:42:23][0m [278/640] | ETA 9 h 28 min
+   water_pme_3072   all_gpu    hwq=2       nt=8  r1 -> 10.562 ns/día
+[1;36m[02:44:02][0m [279/640] | ETA 9 h 26 min
+   water_pme_3072   all_gpu    hwq=4       nt=8  r1 -> 10.054 ns/día
+[1;36m[02:45:42][0m [280/640] | ETA 9 h 23 min
+   water_pme_3072   all_gpu    hwq=8       nt=8  r1 -> 10.565 ns/día
+[1;36m[02:47:22][0m [281/640] | ETA 9 h 21 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=default nt=8  r1 -> 3.861 ns/día
+[1;36m[02:50:37][0m [282/640] | ETA 9 h 21 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=1       nt=8  r1 -> 3.917 ns/día
+[1;36m[02:53:56][0m [283/640] | ETA 9 h 22 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=2       nt=8  r1 -> 3.911 ns/día
+[1;36m[02:57:14][0m [284/640] | ETA 9 h 23 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=4       nt=8  r1 -> 3.864 ns/día
+[1;36m[03:00:29][0m [285/640] | ETA 9 h 23 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=8       nt=8  r1 -> 3.882 ns/día
+[1;36m[03:03:45][0m [286/640] | ETA 9 h 23 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=default nt=8  r1 -> 0.744 ns/día
+[1;36m[03:07:25][0m [287/640] | ETA 9 h 24 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=1       nt=8  r1 -> 0.745 ns/día
+[1;36m[03:11:07][0m [288/640] | ETA 9 h 25 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=2       nt=8  r1 -> 0.743 ns/día
+[1;36m[03:14:50][0m [289/640] | ETA 9 h 26 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=4       nt=8  r1 -> 0.745 ns/día
+[1;36m[03:18:33][0m [290/640] | ETA 9 h 27 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=8       nt=8  r1 -> 0.747 ns/día
+[1;36m[03:22:15][0m [291/640] | ETA 9 h 28 min
+   water_rf_1536    all_gpu    hwq=default nt=8  r1 -> 20.262 ns/día
+[1;36m[03:23:27][0m [292/640] | ETA 9 h 26 min
+   water_rf_1536    all_gpu    hwq=1       nt=8  r1 -> 20.626 ns/día
+[1;36m[03:24:39][0m [293/640] | ETA 9 h 24 min
+   water_rf_1536    all_gpu    hwq=2       nt=8  r1 -> 20.748 ns/día
+[1;36m[03:25:51][0m [294/640] | ETA 9 h 22 min
+   water_rf_1536    all_gpu    hwq=4       nt=8  r1 -> 20.206 ns/día
+[1;36m[03:27:03][0m [295/640] | ETA 9 h 20 min
+   water_rf_1536    all_gpu    hwq=8       nt=8  r1 -> 20.751 ns/día
+[1;36m[03:28:16][0m [296/640] | ETA 9 h 18 min
+   water_rf_1536    upd_cpu    hwq=default nt=8  r1 -> 9.376 ns/día
+[1;36m[03:29:28][0m [297/640] | ETA 9 h 16 min
+   water_rf_1536    upd_cpu    hwq=1       nt=8  r1 -> 9.443 ns/día
+[1;36m[03:30:41][0m [298/640] | ETA 9 h 14 min
+   water_rf_1536    upd_cpu    hwq=2       nt=8  r1 -> 9.298 ns/día
+[1;36m[03:31:53][0m [299/640] | ETA 9 h 12 min
+   water_rf_1536    upd_cpu    hwq=4       nt=8  r1 -> 9.230 ns/día
+[1;36m[03:33:06][0m [300/640] | ETA 9 h 10 min
+   water_rf_1536    upd_cpu    hwq=8       nt=8  r1 -> 9.418 ns/día
+[1;36m[03:34:18][0m [301/640] | ETA 9 h 8 min
+   benchPEP-h       all_gpu    hwq=default nt=8  r1 -> 2.017 ns/día
+[1;36m[03:37:41][0m [302/640] | ETA 9 h 3 min
+   benchPEP-h       all_gpu    hwq=1       nt=8  r1 -> 2.025 ns/día
+[1;36m[03:41:04][0m [303/640] | ETA 8 h 59 min
+   benchPEP-h       all_gpu    hwq=2       nt=8  r1 -> 2.026 ns/día
+[1;36m[03:44:25][0m [304/640] | ETA 8 h 55 min
+   benchPEP-h       all_gpu    hwq=4       nt=8  r1 -> 2.024 ns/día
+[1;36m[03:47:48][0m [305/640] | ETA 8 h 51 min
+   benchPEP-h       all_gpu    hwq=8       nt=8  r1 -> 2.024 ns/día
+[1;36m[03:51:10][0m [306/640] | ETA 8 h 47 min
+   benchPEP-h       upd_cpu    hwq=default nt=8  r1 -> 0.904 ns/día
+[1;36m[03:54:54][0m [307/640] | ETA 8 h 43 min
+   benchPEP-h       upd_cpu    hwq=1       nt=8  r1 -> 0.909 ns/día
+[1;36m[03:58:36][0m [308/640] | ETA 8 h 40 min
+   benchPEP-h       upd_cpu    hwq=2       nt=8  r1 -> 0.910 ns/día
+[1;36m[04:02:19][0m [309/640] | ETA 8 h 36 min
+   benchPEP-h       upd_cpu    hwq=4       nt=8  r1 -> 0.905 ns/día
+[1;36m[04:06:02][0m [310/640] | ETA 8 h 32 min
+   benchPEP-h       upd_cpu    hwq=8       nt=8  r1 -> 0.912 ns/día
+[1;36m[04:09:44][0m [311/640] | ETA 8 h 29 min
+   benchPEP-h       bonded_cpu hwq=default nt=8  r1 -> 0.890 ns/día
+[1;36m[04:13:32][0m [312/640] | ETA 8 h 25 min
+   benchPEP-h       bonded_cpu hwq=1       nt=8  r1 -> 0.897 ns/día
+[1;36m[04:17:17][0m [313/640] | ETA 8 h 22 min
+/home/bryan/Documents/AMD GPUs/gromacs-bench/run_gromacs_bench.sh: line 284: 2686075 Aborted                    (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
+   benchPEP-h       bonded_cpu hwq=2       nt=8  r1 -> FALLÓ 
+[1;36m[04:28:37][0m [314/640] | ETA 8 h 27 min
+   benchPEP-h       bonded_cpu hwq=4       nt=8  r1 -> 0.883 ns/día
+[1;36m[04:32:26][0m [315/640] | ETA 8 h 24 min
+   benchPEP-h       bonded_cpu hwq=8       nt=8  r1 -> 0.892 ns/día
+[1;36m[04:36:13][0m [316/640] | ETA 8 h 20 min
+   benchPEP-h       nb_only    hwq=default nt=8  r1 -> 0.227 ns/día
+[1;36m[04:41:35][0m [317/640] | ETA 8 h 18 min
+   benchPEP-h       nb_only    hwq=1       nt=8  r1 -> 0.227 ns/día
+[1;36m[04:46:58][0m [318/640] | ETA 8 h 16 min
+   benchPEP-h       nb_only    hwq=2       nt=8  r1 -> 0.227 ns/día
+[1;36m[04:52:20][0m [319/640] | ETA 8 h 14 min
+   benchPEP-h       nb_only    hwq=4       nt=8  r1 -> 0.227 ns/día
+[1;36m[04:57:42][0m [320/640] | ETA 8 h 12 min
+   benchPEP-h       nb_only    hwq=8       nt=8  r1 -> 0.227 ns/día
+[1;36m[05:03:05][0m [321/640] | ETA 8 h 10 min
+   water_pme_0001.5 all_gpu    hwq=default nt=8  r2 -> 313.436 ns/día
+[1;36m[05:03:56][0m [322/640] | ETA 8 h 9 min
+   water_pme_0001.5 all_gpu    hwq=1       nt=8  r2 -> 498.829 ns/día
+[1;36m[05:04:46][0m [323/640] | ETA 8 h 7 min
+   water_pme_0001.5 all_gpu    hwq=2       nt=8  r2 -> 752.180 ns/día
+[1;36m[05:05:36][0m [324/640] | ETA 8 h 6 min
+   water_pme_0001.5 all_gpu    hwq=4       nt=8  r2 -> 426.767 ns/día
+[1;36m[05:06:26][0m [325/640] | ETA 8 h 4 min
+   water_pme_0001.5 all_gpu    hwq=8       nt=8  r2 -> 400.215 ns/día
+[1;36m[05:07:16][0m [326/640] | ETA 8 h 3 min
+   water_pme_0001.5 upd_cpu    hwq=default nt=8  r2 -> 357.046 ns/día
+[1;36m[05:08:06][0m [327/640] | ETA 8 h 1 min
+   water_pme_0001.5 upd_cpu    hwq=1       nt=8  r2 -> 505.523 ns/día
+[1;36m[05:08:56][0m [328/640] | ETA 8 h 0 min
+   water_pme_0001.5 upd_cpu    hwq=2       nt=8  r2 -> 426.084 ns/día
+[1;36m[05:09:46][0m [329/640] | ETA 7 h 58 min
+   water_pme_0001.5 upd_cpu    hwq=4       nt=8  r2 -> 412.613 ns/día
+[1;36m[05:10:36][0m [330/640] | ETA 7 h 57 min
+   water_pme_0001.5 upd_cpu    hwq=8       nt=8  r2 -> 412.812 ns/día
+[1;36m[05:11:27][0m [331/640] | ETA 7 h 56 min
+   water_pme_0001.5 nb_only    hwq=default nt=8  r2 -> 542.046 ns/día
+[1;36m[05:12:17][0m [332/640] | ETA 7 h 54 min
+   water_pme_0001.5 nb_only    hwq=1       nt=8  r2 -> 592.552 ns/día
+[1;36m[05:13:07][0m [333/640] | ETA 7 h 53 min
+   water_pme_0001.5 nb_only    hwq=2       nt=8  r2 -> 587.644 ns/día
+[1;36m[05:13:56][0m [334/640] | ETA 7 h 51 min
+   water_pme_0001.5 nb_only    hwq=4       nt=8  r2 -> 541.120 ns/día
+[1;36m[05:14:46][0m [335/640] | ETA 7 h 50 min
+   water_pme_0001.5 nb_only    hwq=8       nt=8  r2 -> 586.872 ns/día
+[1;36m[05:15:36][0m [336/640] | ETA 7 h 48 min
+   water_pme_0003   all_gpu    hwq=default nt=8  r2 -> 393.374 ns/día
+[1;36m[05:16:26][0m [337/640] | ETA 7 h 47 min
+   water_pme_0003   all_gpu    hwq=1       nt=8  r2 -> 575.792 ns/día
+[1;36m[05:17:16][0m [338/640] | ETA 7 h 45 min
+   water_pme_0003   all_gpu    hwq=2       nt=8  r2 -> 617.302 ns/día
+[1;36m[05:18:06][0m [339/640] | ETA 7 h 44 min
+   water_pme_0003   all_gpu    hwq=4       nt=8  r2 -> 339.111 ns/día
+[1;36m[05:18:56][0m [340/640] | ETA 7 h 43 min
+   water_pme_0003   all_gpu    hwq=8       nt=8  r2 -> 377.338 ns/día
+[1;36m[05:19:46][0m [341/640] | ETA 7 h 41 min
+   water_pme_0003   upd_cpu    hwq=default nt=8  r2 -> 427.674 ns/día
+[1;36m[05:20:36][0m [342/640] | ETA 7 h 40 min
+   water_pme_0003   upd_cpu    hwq=1       nt=8  r2 -> 583.075 ns/día
+[1;36m[05:21:26][0m [343/640] | ETA 7 h 38 min
+   water_pme_0003   upd_cpu    hwq=2       nt=8  r2 -> 550.764 ns/día
+[1;36m[05:22:16][0m [344/640] | ETA 7 h 37 min
+   water_pme_0003   upd_cpu    hwq=4       nt=8  r2 -> 401.924 ns/día
+[1;36m[05:23:06][0m [345/640] | ETA 7 h 35 min
+   water_pme_0003   upd_cpu    hwq=8       nt=8  r2 -> 392.012 ns/día
+[1;36m[05:23:56][0m [346/640] | ETA 7 h 34 min
+   water_pme_0003   nb_only    hwq=default nt=8  r2 -> 515.118 ns/día
+[1;36m[05:24:46][0m [347/640] | ETA 7 h 33 min
+   water_pme_0003   nb_only    hwq=1       nt=8  r2 -> 664.767 ns/día
+[1;36m[05:25:36][0m [348/640] | ETA 7 h 31 min
+   water_pme_0003   nb_only    hwq=2       nt=8  r2 -> 657.192 ns/día
+[1;36m[05:26:25][0m [349/640] | ETA 7 h 30 min
+   water_pme_0003   nb_only    hwq=4       nt=8  r2 -> 584.475 ns/día
+[1;36m[05:27:15][0m [350/640] | ETA 7 h 28 min
+   water_pme_0003   nb_only    hwq=8       nt=8  r2 -> 555.971 ns/día
+[1;36m[05:28:05][0m [351/640] | ETA 7 h 27 min
+   water_pme_0006   all_gpu    hwq=default nt=8  r2 -> 515.448 ns/día
+[1;36m[05:28:55][0m [352/640] | ETA 7 h 26 min
+   water_pme_0006   all_gpu    hwq=1       nt=8  r2 -> 722.858 ns/día
+[1;36m[05:29:45][0m [353/640] | ETA 7 h 24 min
+   water_pme_0006   all_gpu    hwq=2       nt=8  r2 -> 884.638 ns/día
+[1;36m[05:30:35][0m [354/640] | ETA 7 h 23 min
+   water_pme_0006   all_gpu    hwq=4       nt=8  r2 -> 438.652 ns/día
+[1;36m[05:31:25][0m [355/640] | ETA 7 h 21 min
+   water_pme_0006   all_gpu    hwq=8       nt=8  r2 -> 513.247 ns/día
+[1;36m[05:32:15][0m [356/640] | ETA 7 h 20 min
+   water_pme_0006   upd_cpu    hwq=default nt=8  r2 -> 414.620 ns/día
+[1;36m[05:33:05][0m [357/640] | ETA 7 h 19 min
+   water_pme_0006   upd_cpu    hwq=1       nt=8  r2 -> 619.477 ns/día
+[1;36m[05:33:55][0m [358/640] | ETA 7 h 17 min
+   water_pme_0006   upd_cpu    hwq=2       nt=8  r2 -> 601.524 ns/día
+[1;36m[05:34:45][0m [359/640] | ETA 7 h 16 min
+   water_pme_0006   upd_cpu    hwq=4       nt=8  r2 -> 419.011 ns/día
+[1;36m[05:35:35][0m [360/640] | ETA 7 h 14 min
+   water_pme_0006   upd_cpu    hwq=8       nt=8  r2 -> 454.705 ns/día
+[1;36m[05:36:25][0m [361/640] | ETA 7 h 13 min
+   water_pme_0006   nb_only    hwq=default nt=8  r2 -> 714.037 ns/día
+[1;36m[05:37:15][0m [362/640] | ETA 7 h 12 min
+   water_pme_0006   nb_only    hwq=1       nt=8  r2 -> 765.794 ns/día
+[1;36m[05:38:05][0m [363/640] | ETA 7 h 10 min
+   water_pme_0006   nb_only    hwq=2       nt=8  r2 -> 690.452 ns/día
+[1;36m[05:38:55][0m [364/640] | ETA 7 h 9 min
+   water_pme_0006   nb_only    hwq=4       nt=8  r2 -> 713.267 ns/día
+[1;36m[05:39:44][0m [365/640] | ETA 7 h 8 min
+   water_pme_0006   nb_only    hwq=8       nt=8  r2 -> 736.173 ns/día
+[1;36m[05:40:34][0m [366/640] | ETA 7 h 6 min
+   water_pme_0012   all_gpu    hwq=default nt=8  r2 -> 553.984 ns/día
+[1;36m[05:41:24][0m [367/640] | ETA 7 h 5 min
+   water_pme_0012   all_gpu    hwq=1       nt=8  r2 -> 757.375 ns/día
+[1;36m[05:42:14][0m [368/640] | ETA 7 h 4 min
+   water_pme_0012   all_gpu    hwq=2       nt=8  r2 -> 889.942 ns/día
+[1;36m[05:43:04][0m [369/640] | ETA 7 h 2 min
+   water_pme_0012   all_gpu    hwq=4       nt=8  r2 -> 399.435 ns/día
+[1;36m[05:43:54][0m [370/640] | ETA 7 h 1 min
+   water_pme_0012   all_gpu    hwq=8       nt=8  r2 -> 377.369 ns/día
+[1;36m[05:44:44][0m [371/640] | ETA 6 h 59 min
+   water_pme_0012   upd_cpu    hwq=default nt=8  r2 -> 484.808 ns/día
+[1;36m[05:45:34][0m [372/640] | ETA 6 h 58 min
+   water_pme_0012   upd_cpu    hwq=1       nt=8  r2 -> 655.961 ns/día
+[1;36m[05:46:24][0m [373/640] | ETA 6 h 57 min
+   water_pme_0012   upd_cpu    hwq=2       nt=8  r2 -> 646.881 ns/día
+[1;36m[05:47:14][0m [374/640] | ETA 6 h 55 min
+   water_pme_0012   upd_cpu    hwq=4       nt=8  r2 -> 478.131 ns/día
+[1;36m[05:48:04][0m [375/640] | ETA 6 h 54 min
+   water_pme_0012   upd_cpu    hwq=8       nt=8  r2 -> 474.228 ns/día
+[1;36m[05:48:54][0m [376/640] | ETA 6 h 53 min
+   water_pme_0012   nb_only    hwq=default nt=8  r2 -> 592.843 ns/día
+[1;36m[05:49:44][0m [377/640] | ETA 6 h 51 min
+   water_pme_0012   nb_only    hwq=1       nt=8  r2 -> 587.501 ns/día
+[1;36m[05:50:34][0m [378/640] | ETA 6 h 50 min
+   water_pme_0012   nb_only    hwq=2       nt=8  r2 -> 600.231 ns/día
+[1;36m[05:51:24][0m [379/640] | ETA 6 h 49 min
+   water_pme_0012   nb_only    hwq=4       nt=8  r2 -> 589.117 ns/día
+[1;36m[05:52:13][0m [380/640] | ETA 6 h 47 min
+   water_pme_0012   nb_only    hwq=8       nt=8  r2 -> 563.790 ns/día
+[1;36m[05:53:03][0m [381/640] | ETA 6 h 46 min
+   water_pme_0024   all_gpu    hwq=default nt=8  r2 -> 451.554 ns/día
+[1;36m[05:53:53][0m [382/640] | ETA 6 h 45 min
+   water_pme_0024   all_gpu    hwq=1       nt=8  r2 -> 669.416 ns/día
+[1;36m[05:54:43][0m [383/640] | ETA 6 h 43 min
+   water_pme_0024   all_gpu    hwq=2       nt=8  r2 -> 773.702 ns/día
+[1;36m[05:55:33][0m [384/640] | ETA 6 h 42 min
+   water_pme_0024   all_gpu    hwq=4       nt=8  r2 -> 389.711 ns/día
+[1;36m[05:56:23][0m [385/640] | ETA 6 h 41 min
+   water_pme_0024   all_gpu    hwq=8       nt=8  r2 -> 380.339 ns/día
+[1;36m[05:57:13][0m [386/640] | ETA 6 h 39 min
+   water_pme_0024   upd_cpu    hwq=default nt=8  r2 -> 411.877 ns/día
+[1;36m[05:58:03][0m [387/640] | ETA 6 h 38 min
+   water_pme_0024   upd_cpu    hwq=1       nt=8  r2 -> 536.177 ns/día
+[1;36m[05:58:53][0m [388/640] | ETA 6 h 37 min
+   water_pme_0024   upd_cpu    hwq=2       nt=8  r2 -> 536.632 ns/día
+[1;36m[05:59:43][0m [389/640] | ETA 6 h 36 min
+   water_pme_0024   upd_cpu    hwq=4       nt=8  r2 -> 412.869 ns/día
+[1;36m[06:00:33][0m [390/640] | ETA 6 h 34 min
+   water_pme_0024   upd_cpu    hwq=8       nt=8  r2 -> 389.477 ns/día
+[1;36m[06:01:24][0m [391/640] | ETA 6 h 33 min
+   water_pme_0024   nb_only    hwq=default nt=8  r2 -> 376.135 ns/día
+[1;36m[06:02:13][0m [392/640] | ETA 6 h 32 min
+   water_pme_0024   nb_only    hwq=1       nt=8  r2 -> 377.468 ns/día
+[1;36m[06:03:03][0m [393/640] | ETA 6 h 30 min
+   water_pme_0024   nb_only    hwq=2       nt=8  r2 -> 377.767 ns/día
+[1;36m[06:03:53][0m [394/640] | ETA 6 h 29 min
+   water_pme_0024   nb_only    hwq=4       nt=8  r2 -> 372.760 ns/día
+[1;36m[06:04:43][0m [395/640] | ETA 6 h 28 min
+   water_pme_0024   nb_only    hwq=8       nt=8  r2 -> 359.128 ns/día
+[1;36m[06:05:33][0m [396/640] | ETA 6 h 26 min
+   water_pme_0048   all_gpu    hwq=default nt=8  r2 -> 323.461 ns/día
+[1;36m[06:06:23][0m [397/640] | ETA 6 h 25 min
+   water_pme_0048   all_gpu    hwq=1       nt=8  r2 -> 492.379 ns/día
+[1;36m[06:07:14][0m [398/640] | ETA 6 h 24 min
+   water_pme_0048   all_gpu    hwq=2       nt=8  r2 -> 543.342 ns/día
+[1;36m[06:08:04][0m [399/640] | ETA 6 h 23 min
+   water_pme_0048   all_gpu    hwq=4       nt=8  r2 -> 324.358 ns/día
+[1;36m[06:08:54][0m [400/640] | ETA 6 h 21 min
+   water_pme_0048   all_gpu    hwq=8       nt=8  r2 -> 319.146 ns/día
+[1;36m[06:09:45][0m [401/640] | ETA 6 h 20 min
+   water_pme_0048   upd_cpu    hwq=default nt=8  r2 -> 297.813 ns/día
+[1;36m[06:10:35][0m [402/640] | ETA 6 h 19 min
+   water_pme_0048   upd_cpu    hwq=1       nt=8  r2 -> 367.914 ns/día
+[1;36m[06:11:25][0m [403/640] | ETA 6 h 17 min
+   water_pme_0048   upd_cpu    hwq=2       nt=8  r2 -> 365.734 ns/día
+[1;36m[06:12:16][0m [404/640] | ETA 6 h 16 min
+   water_pme_0048   upd_cpu    hwq=4       nt=8  r2 -> 295.739 ns/día
+[1;36m[06:13:06][0m [405/640] | ETA 6 h 15 min
+   water_pme_0048   upd_cpu    hwq=8       nt=8  r2 -> 297.602 ns/día
+[1;36m[06:13:56][0m [406/640] | ETA 6 h 14 min
+   water_pme_0048   nb_only    hwq=default nt=8  r2 -> 217.881 ns/día
+[1;36m[06:14:47][0m [407/640] | ETA 6 h 12 min
+   water_pme_0048   nb_only    hwq=1       nt=8  r2 -> 219.389 ns/día
+[1;36m[06:15:37][0m [408/640] | ETA 6 h 11 min
+   water_pme_0048   nb_only    hwq=2       nt=8  r2 -> 219.467 ns/día
+[1;36m[06:16:27][0m [409/640] | ETA 6 h 10 min
+   water_pme_0048   nb_only    hwq=4       nt=8  r2 -> 217.253 ns/día
+[1;36m[06:17:17][0m [410/640] | ETA 6 h 9 min
+   water_pme_0048   nb_only    hwq=8       nt=8  r2 -> 215.193 ns/día
+[1;36m[06:18:08][0m [411/640] | ETA 6 h 7 min
+   water_pme_0096   all_gpu    hwq=default nt=8  r2 -> 236.654 ns/día
+[1;36m[06:18:58][0m [412/640] | ETA 6 h 6 min
+   water_pme_0096   all_gpu    hwq=1       nt=8  r2 -> 316.755 ns/día
+[1;36m[06:19:48][0m [413/640] | ETA 6 h 5 min
+   water_pme_0096   all_gpu    hwq=2       nt=8  r2 -> 338.263 ns/día
+[1;36m[06:20:38][0m [414/640] | ETA 6 h 3 min
+   water_pme_0096   all_gpu    hwq=4       nt=8  r2 -> 236.671 ns/día
+[1;36m[06:21:28][0m [415/640] | ETA 6 h 2 min
+   water_pme_0096   all_gpu    hwq=8       nt=8  r2 -> 235.970 ns/día
+[1;36m[06:22:19][0m [416/640] | ETA 6 h 1 min
+   water_pme_0096   upd_cpu    hwq=default nt=8  r2 -> 183.608 ns/día
+[1;36m[06:23:09][0m [417/640] | ETA 6 h 0 min
+   water_pme_0096   upd_cpu    hwq=1       nt=8  r2 -> 219.894 ns/día
+[1;36m[06:23:59][0m [418/640] | ETA 5 h 58 min
+   water_pme_0096   upd_cpu    hwq=2       nt=8  r2 -> 220.329 ns/día
+[1;36m[06:24:49][0m [419/640] | ETA 5 h 57 min
+   water_pme_0096   upd_cpu    hwq=4       nt=8  r2 -> 183.657 ns/día
+[1;36m[06:25:40][0m [420/640] | ETA 5 h 56 min
+   water_pme_0096   upd_cpu    hwq=8       nt=8  r2 -> 184.046 ns/día
+[1;36m[06:26:30][0m [421/640] | ETA 5 h 55 min
+   water_pme_0096   nb_only    hwq=default nt=8  r2 -> 123.574 ns/día
+[1;36m[06:27:20][0m [422/640] | ETA 5 h 53 min
+   water_pme_0096   nb_only    hwq=1       nt=8  r2 -> 124.239 ns/día
+[1;36m[06:28:10][0m [423/640] | ETA 5 h 52 min
+   water_pme_0096   nb_only    hwq=2       nt=8  r2 -> 123.519 ns/día
+[1;36m[06:29:01][0m [424/640] | ETA 5 h 51 min
+   water_pme_0096   nb_only    hwq=4       nt=8  r2 -> 122.414 ns/día
+[1;36m[06:29:51][0m [425/640] | ETA 5 h 50 min
+   water_pme_0096   nb_only    hwq=8       nt=8  r2 -> 120.323 ns/día
+[1;36m[06:30:41][0m [426/640] | ETA 5 h 48 min
+   water_pme_0192   all_gpu    hwq=default nt=8  r2 -> 145.749 ns/día
+[1;36m[06:31:32][0m [427/640] | ETA 5 h 47 min
+   water_pme_0192   all_gpu    hwq=1       nt=8  r2 -> 179.214 ns/día
+[1;36m[06:32:23][0m [428/640] | ETA 5 h 46 min
+   water_pme_0192   all_gpu    hwq=2       nt=8  r2 -> 183.681 ns/día
+[1;36m[06:33:14][0m [429/640] | ETA 5 h 45 min
+   water_pme_0192   all_gpu    hwq=4       nt=8  r2 -> 145.792 ns/día
+[1;36m[06:34:05][0m [430/640] | ETA 5 h 44 min
+   water_pme_0192   all_gpu    hwq=8       nt=8  r2 -> 144.128 ns/día
+[1;36m[06:34:55][0m [431/640] | ETA 5 h 42 min
+   water_pme_0192   upd_cpu    hwq=default nt=8  r2 -> 106.797 ns/día
+[1;36m[06:35:46][0m [432/640] | ETA 5 h 41 min
+   water_pme_0192   upd_cpu    hwq=1       nt=8  r2 -> 119.383 ns/día
+[1;36m[06:36:37][0m [433/640] | ETA 5 h 40 min
+   water_pme_0192   upd_cpu    hwq=2       nt=8  r2 -> 119.523 ns/día
+[1;36m[06:37:28][0m [434/640] | ETA 5 h 39 min
+   water_pme_0192   upd_cpu    hwq=4       nt=8  r2 -> 106.500 ns/día
+[1;36m[06:38:19][0m [435/640] | ETA 5 h 37 min
+   water_pme_0192   upd_cpu    hwq=8       nt=8  r2 -> 107.482 ns/día
+[1;36m[06:39:10][0m [436/640] | ETA 5 h 36 min
+   water_pme_0192   nb_only    hwq=default nt=8  r2 -> 48.947 ns/día
+[1;36m[06:40:01][0m [437/640] | ETA 5 h 35 min
+   water_pme_0192   nb_only    hwq=1       nt=8  r2 -> 49.167 ns/día
+[1;36m[06:40:52][0m [438/640] | ETA 5 h 34 min
+   water_pme_0192   nb_only    hwq=2       nt=8  r2 -> 49.102 ns/día
+[1;36m[06:41:43][0m [439/640] | ETA 5 h 33 min
+   water_pme_0192   nb_only    hwq=4       nt=8  r2 -> 49.272 ns/día
+[1;36m[06:42:34][0m [440/640] | ETA 5 h 31 min
+   water_pme_0192   nb_only    hwq=8       nt=8  r2 -> 48.223 ns/día
+[1;36m[06:43:26][0m [441/640] | ETA 5 h 30 min
+   water_pme_0384   all_gpu    hwq=default nt=8  r2 -> 78.407 ns/día
+[1;36m[06:44:17][0m [442/640] | ETA 5 h 29 min
+   water_pme_0384   all_gpu    hwq=1       nt=8  r2 -> 88.283 ns/día
+[1;36m[06:45:09][0m [443/640] | ETA 5 h 28 min
+   water_pme_0384   all_gpu    hwq=2       nt=8  r2 -> 89.208 ns/día
+[1;36m[06:46:00][0m [444/640] | ETA 5 h 27 min
+   water_pme_0384   all_gpu    hwq=4       nt=8  r2 -> 78.433 ns/día
+[1;36m[06:46:52][0m [445/640] | ETA 5 h 25 min
+   water_pme_0384   all_gpu    hwq=8       nt=8  r2 -> 78.524 ns/día
+[1;36m[06:47:43][0m [446/640] | ETA 5 h 24 min
+   water_pme_0384   upd_cpu    hwq=default nt=8  r2 -> 56.764 ns/día
+[1;36m[06:48:35][0m [447/640] | ETA 5 h 23 min
+   water_pme_0384   upd_cpu    hwq=1       nt=8  r2 -> 61.585 ns/día
+[1;36m[06:49:26][0m [448/640] | ETA 5 h 22 min
+   water_pme_0384   upd_cpu    hwq=2       nt=8  r2 -> 62.069 ns/día
+[1;36m[06:50:18][0m [449/640] | ETA 5 h 21 min
+   water_pme_0384   upd_cpu    hwq=4       nt=8  r2 -> 56.828 ns/día
+[1;36m[06:51:09][0m [450/640] | ETA 5 h 19 min
+   water_pme_0384   upd_cpu    hwq=8       nt=8  r2 -> 56.763 ns/día
+[1;36m[06:52:01][0m [451/640] | ETA 5 h 18 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=default nt=8  r2 -> 9.657 ns/día
+[1;36m[06:53:42][0m [452/640] | ETA 5 h 17 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=1       nt=8  r2 -> 9.676 ns/día
+[1;36m[06:55:23][0m [453/640] | ETA 5 h 17 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=2       nt=8  r2 -> 9.663 ns/día
+[1;36m[06:57:04][0m [454/640] | ETA 5 h 16 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=4       nt=8  r2 -> 9.665 ns/día
+[1;36m[06:58:45][0m [455/640] | ETA 5 h 15 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   water_pme_0384   nb_only    hwq=8       nt=8  r2 -> 9.373 ns/día
+[1;36m[07:00:25][0m [456/640] | ETA 5 h 15 min
+   water_pme_0768   all_gpu    hwq=default nt=8  r2 -> 43.684 ns/día
+[1;36m[07:01:38][0m [457/640] | ETA 5 h 13 min
+   water_pme_0768   all_gpu    hwq=1       nt=8  r2 -> 44.351 ns/día
+[1;36m[07:02:51][0m [458/640] | ETA 5 h 11 min
+   water_pme_0768   all_gpu    hwq=2       nt=8  r2 -> 44.650 ns/día
+[1;36m[07:04:05][0m [459/640] | ETA 5 h 10 min
+   water_pme_0768   all_gpu    hwq=4       nt=8  r2 -> 42.315 ns/día
+[1;36m[07:05:18][0m [460/640] | ETA 5 h 8 min
+   water_pme_0768   all_gpu    hwq=8       nt=8  r2 -> 42.009 ns/día
+[1;36m[07:06:32][0m [461/640] | ETA 5 h 6 min
+   water_pme_0768   upd_cpu    hwq=default nt=8  r2 -> 27.830 ns/día
+[1;36m[07:07:45][0m [462/640] | ETA 5 h 5 min
+   water_pme_0768   upd_cpu    hwq=1       nt=8  r2 -> 28.804 ns/día
+[1;36m[07:08:59][0m [463/640] | ETA 5 h 3 min
+   water_pme_0768   upd_cpu    hwq=2       nt=8  r2 -> 28.665 ns/día
+[1;36m[07:10:12][0m [464/640] | ETA 5 h 2 min
+   water_pme_0768   upd_cpu    hwq=4       nt=8  r2 -> 27.771 ns/día
+[1;36m[07:11:26][0m [465/640] | ETA 5 h 0 min
+   water_pme_0768   upd_cpu    hwq=8       nt=8  r2 -> 27.646 ns/día
+[1;36m[07:12:40][0m [466/640] | ETA 4 h 58 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=default nt=8  r2 -> 3.812 ns/día
+[1;36m[07:15:05][0m [467/640] | ETA 4 h 57 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=1       nt=8  r2 -> 3.814 ns/día
+[1;36m[07:17:31][0m [468/640] | ETA 4 h 56 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=2       nt=8  r2 -> 3.802 ns/día
+[1;36m[07:19:57][0m [469/640] | ETA 4 h 55 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=4       nt=8  r2 -> 3.813 ns/día
+[1;36m[07:22:23][0m [470/640] | ETA 4 h 54 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_0768   nb_only    hwq=8       nt=8  r2 -> 3.808 ns/día
+[1;36m[07:24:48][0m [471/640] | ETA 4 h 53 min
+   water_pme_1536   all_gpu    hwq=default nt=8  r2 -> 22.082 ns/día
+[1;36m[07:26:03][0m [472/640] | ETA 4 h 52 min
+   water_pme_1536   all_gpu    hwq=1       nt=8  r2 -> 21.947 ns/día
+[1;36m[07:27:18][0m [473/640] | ETA 4 h 50 min
+   water_pme_1536   all_gpu    hwq=2       nt=8  r2 -> 22.226 ns/día
+[1;36m[07:28:32][0m [474/640] | ETA 4 h 49 min
+   water_pme_1536   all_gpu    hwq=4       nt=8  r2 -> 21.592 ns/día
+[1;36m[07:29:47][0m [475/640] | ETA 4 h 47 min
+   water_pme_1536   all_gpu    hwq=8       nt=8  r2 -> 20.654 ns/día
+[1;36m[07:31:02][0m [476/640] | ETA 4 h 45 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=default nt=8  r2 -> 8.744 ns/día
+[1;36m[07:33:25][0m [477/640] | ETA 4 h 44 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=1       nt=8  r2 -> 8.759 ns/día
+[1;36m[07:35:51][0m [478/640] | ETA 4 h 43 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=2       nt=8  r2 -> 8.887 ns/día
+[1;36m[07:38:15][0m [479/640] | ETA 4 h 42 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=4       nt=8  r2 -> 8.706 ns/día
+[1;36m[07:40:38][0m [480/640] | ETA 4 h 41 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   upd_cpu    hwq=8       nt=8  r2 -> 8.678 ns/día
+[1;36m[07:43:02][0m [481/640] | ETA 4 h 40 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=default nt=8  r2 -> 1.603 ns/día
+[1;36m[07:45:45][0m [482/640] | ETA 4 h 39 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=1       nt=8  r2 -> 1.597 ns/día
+[1;36m[07:48:28][0m [483/640] | ETA 4 h 38 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=2       nt=8  r2 -> 1.596 ns/día
+[1;36m[07:51:11][0m [484/640] | ETA 4 h 37 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=4       nt=8  r2 -> 1.596 ns/día
+[1;36m[07:53:54][0m [485/640] | ETA 4 h 36 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 100 s)
+   water_pme_1536   nb_only    hwq=8       nt=8  r2 -> 1.602 ns/día
+[1;36m[07:56:36][0m [486/640] | ETA 4 h 35 min
+   water_rf_0003    all_gpu    hwq=default nt=8  r2 -> 377.948 ns/día
+[1;36m[07:57:26][0m [487/640] | ETA 4 h 34 min
+   water_rf_0003    all_gpu    hwq=1       nt=8  r2 -> 536.425 ns/día
+[1;36m[07:58:16][0m [488/640] | ETA 4 h 33 min
+   water_rf_0003    all_gpu    hwq=2       nt=8  r2 -> 548.002 ns/día
+[1;36m[07:59:05][0m [489/640] | ETA 4 h 32 min
+   water_rf_0003    all_gpu    hwq=4       nt=8  r2 -> 377.950 ns/día
+[1;36m[07:59:55][0m [490/640] | ETA 4 h 30 min
+   water_rf_0003    all_gpu    hwq=8       nt=8  r2 -> 526.772 ns/día
+[1;36m[08:00:45][0m [491/640] | ETA 4 h 29 min
+   water_rf_0003    upd_cpu    hwq=default nt=8  r2 -> 481.120 ns/día
+[1;36m[08:01:35][0m [492/640] | ETA 4 h 28 min
+   water_rf_0003    upd_cpu    hwq=1       nt=8  r2 -> 517.581 ns/día
+[1;36m[08:02:24][0m [493/640] | ETA 4 h 27 min
+   water_rf_0003    upd_cpu    hwq=2       nt=8  r2 -> 514.262 ns/día
+[1;36m[08:03:14][0m [494/640] | ETA 4 h 26 min
+   water_rf_0003    upd_cpu    hwq=4       nt=8  r2 -> 479.064 ns/día
+[1;36m[08:04:04][0m [495/640] | ETA 4 h 24 min
+   water_rf_0003    upd_cpu    hwq=8       nt=8  r2 -> 513.718 ns/día
+[1;36m[08:04:53][0m [496/640] | ETA 4 h 23 min
+   water_rf_0048    all_gpu    hwq=default nt=8  r2 -> 379.852 ns/día
+[1;36m[08:05:43][0m [497/640] | ETA 4 h 22 min
+   water_rf_0048    all_gpu    hwq=1       nt=8  r2 -> 531.382 ns/día
+[1;36m[08:06:33][0m [498/640] | ETA 4 h 21 min
+   water_rf_0048    all_gpu    hwq=2       nt=8  r2 -> 542.253 ns/día
+[1;36m[08:07:23][0m [499/640] | ETA 4 h 20 min
+   water_rf_0048    all_gpu    hwq=4       nt=8  r2 -> 378.718 ns/día
+[1;36m[08:08:12][0m [500/640] | ETA 4 h 18 min
+   water_rf_0048    all_gpu    hwq=8       nt=8  r2 -> 542.861 ns/día
+[1;36m[08:09:02][0m [501/640] | ETA 4 h 17 min
+   water_rf_0048    upd_cpu    hwq=default nt=8  r2 -> 397.688 ns/día
+[1;36m[08:09:52][0m [502/640] | ETA 4 h 16 min
+   water_rf_0048    upd_cpu    hwq=1       nt=8  r2 -> 407.882 ns/día
+[1;36m[08:10:42][0m [503/640] | ETA 4 h 15 min
+   water_rf_0048    upd_cpu    hwq=2       nt=8  r2 -> 406.916 ns/día
+[1;36m[08:11:31][0m [504/640] | ETA 4 h 14 min
+   water_rf_0048    upd_cpu    hwq=4       nt=8  r2 -> 398.263 ns/día
+[1;36m[08:12:21][0m [505/640] | ETA 4 h 12 min
+   water_rf_0048    upd_cpu    hwq=8       nt=8  r2 -> 405.378 ns/día
+[1;36m[08:13:11][0m [506/640] | ETA 4 h 11 min
+   water_rf_0384    all_gpu    hwq=default nt=8  r2 -> 72.064 ns/día
+[1;36m[08:14:01][0m [507/640] | ETA 4 h 10 min
+   water_rf_0384    all_gpu    hwq=1       nt=8  r2 -> 76.330 ns/día
+[1;36m[08:14:51][0m [508/640] | ETA 4 h 9 min
+   water_rf_0384    all_gpu    hwq=2       nt=8  r2 -> 77.078 ns/día
+[1;36m[08:15:40][0m [509/640] | ETA 4 h 8 min
+   water_rf_0384    all_gpu    hwq=4       nt=8  r2 -> 72.566 ns/día
+[1;36m[08:16:30][0m [510/640] | ETA 4 h 6 min
+   water_rf_0384    all_gpu    hwq=8       nt=8  r2 -> 77.637 ns/día
+[1;36m[08:17:20][0m [511/640] | ETA 4 h 5 min
+   water_rf_0384    upd_cpu    hwq=default nt=8  r2 -> 53.577 ns/día
+[1;36m[08:18:10][0m [512/640] | ETA 4 h 4 min
+   water_rf_0384    upd_cpu    hwq=1       nt=8  r2 -> 50.761 ns/día
+[1;36m[08:19:00][0m [513/640] | ETA 4 h 3 min
+   water_rf_0384    upd_cpu    hwq=2       nt=8  r2 -> 53.511 ns/día
+[1;36m[08:19:50][0m [514/640] | ETA 4 h 2 min
+   water_rf_0384    upd_cpu    hwq=4       nt=8  r2 -> 57.104 ns/día
+[1;36m[08:20:40][0m [515/640] | ETA 4 h 1 min
+   water_rf_0384    upd_cpu    hwq=8       nt=8  r2 -> 56.029 ns/día
+[1;36m[08:21:30][0m [521/640] | ETA 3 h 59 min
+   benchSNC         upd_cpu    hwq=default nt=8  r2 -> 233.562 ns/día
+[1;36m[08:22:20][0m [522/640] | ETA 3 h 58 min
+   benchSNC         upd_cpu    hwq=1       nt=8  r2 -> 383.654 ns/día
+[1;36m[08:23:11][0m [523/640] | ETA 3 h 57 min
+   benchSNC         upd_cpu    hwq=2       nt=8  r2 -> 369.741 ns/día
+[1;36m[08:24:01][0m [524/640] | ETA 3 h 56 min
+   benchSNC         upd_cpu    hwq=4       nt=8  r2 -> 285.743 ns/día
+[1;36m[08:24:52][0m [525/640] | ETA 3 h 55 min
+   benchSNC         upd_cpu    hwq=8       nt=8  r2 -> 322.716 ns/día
+[1;36m[08:25:42][0m [526/640] | ETA 3 h 54 min
+   benchSNC         bonded_cpu hwq=default nt=8  r2 -> 338.384 ns/día
+[1;36m[08:26:33][0m [527/640] | ETA 3 h 52 min
+   benchSNC         bonded_cpu hwq=1       nt=8  r2 -> 393.151 ns/día
+[1;36m[08:27:23][0m [528/640] | ETA 3 h 51 min
+   benchSNC         bonded_cpu hwq=2       nt=8  r2 -> 432.769 ns/día
+[1;36m[08:28:14][0m [529/640] | ETA 3 h 50 min
+   benchSNC         bonded_cpu hwq=4       nt=8  r2 -> 339.272 ns/día
+[1;36m[08:29:04][0m [530/640] | ETA 3 h 49 min
+   benchSNC         bonded_cpu hwq=8       nt=8  r2 -> 359.745 ns/día
+[1;36m[08:29:55][0m [531/640] | ETA 3 h 48 min
+   benchSNC         nb_only    hwq=default nt=8  r2 -> 413.210 ns/día
+[1;36m[08:30:45][0m [532/640] | ETA 3 h 47 min
+   benchSNC         nb_only    hwq=1       nt=8  r2 -> 416.637 ns/día
+[1;36m[08:31:35][0m [533/640] | ETA 3 h 45 min
+   benchSNC         nb_only    hwq=2       nt=8  r2 -> 412.427 ns/día
+[1;36m[08:32:26][0m [534/640] | ETA 3 h 44 min
+   benchSNC         nb_only    hwq=4       nt=8  r2 -> 342.350 ns/día
+[1;36m[08:33:16][0m [535/640] | ETA 3 h 43 min
+   benchSNC         nb_only    hwq=8       nt=8  r2 -> 340.083 ns/día
+[1;36m[08:34:06][0m [541/640] | ETA 3 h 42 min
+   benchBNC         upd_cpu    hwq=default nt=8  r2 -> 170.217 ns/día
+[1;36m[08:34:59][0m [542/640] | ETA 3 h 41 min
+   benchBNC         upd_cpu    hwq=1       nt=8  r2 -> 177.133 ns/día
+[1;36m[08:35:52][0m [543/640] | ETA 3 h 40 min
+   benchBNC         upd_cpu    hwq=2       nt=8  r2 -> 187.695 ns/día
+[1;36m[08:36:45][0m [544/640] | ETA 3 h 39 min
+   benchBNC         upd_cpu    hwq=4       nt=8  r2 -> 170.115 ns/día
+[1;36m[08:37:38][0m [545/640] | ETA 3 h 37 min
+   benchBNC         upd_cpu    hwq=8       nt=8  r2 -> 170.055 ns/día
+[1;36m[08:38:31][0m [546/640] | ETA 3 h 36 min
+   benchBNC         bonded_cpu hwq=default nt=8  r2 -> 179.106 ns/día
+[1;36m[08:39:24][0m [547/640] | ETA 3 h 35 min
+   benchBNC         bonded_cpu hwq=1       nt=8  r2 -> 183.006 ns/día
+[1;36m[08:40:17][0m [548/640] | ETA 3 h 34 min
+   benchBNC         bonded_cpu hwq=2       nt=8  r2 -> 189.722 ns/día
+[1;36m[08:41:10][0m [549/640] | ETA 3 h 33 min
+   benchBNC         bonded_cpu hwq=4       nt=8  r2 -> 178.916 ns/día
+[1;36m[08:42:03][0m [550/640] | ETA 3 h 32 min
+   benchBNC         bonded_cpu hwq=8       nt=8  r2 -> 178.594 ns/día
+[1;36m[08:42:56][0m [551/640] | ETA 3 h 31 min
+   benchBNC         nb_only    hwq=default nt=8  r2 -> 127.582 ns/día
+[1;36m[08:43:49][0m [552/640] | ETA 3 h 29 min
+   benchBNC         nb_only    hwq=1       nt=8  r2 -> 127.099 ns/día
+[1;36m[08:44:42][0m [553/640] | ETA 3 h 28 min
+   benchBNC         nb_only    hwq=2       nt=8  r2 -> 128.193 ns/día
+[1;36m[08:45:35][0m [554/640] | ETA 3 h 27 min
+   benchBNC         nb_only    hwq=4       nt=8  r2 -> 119.454 ns/día
+[1;36m[08:46:28][0m [555/640] | ETA 3 h 26 min
+   benchBNC         nb_only    hwq=8       nt=8  r2 -> 127.263 ns/día
+[1;36m[08:47:20][0m [561/640] | ETA 3 h 25 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   benchMEM         upd_cpu    hwq=default nt=8  r2 -> 143.939 ns/día
+[1;36m[08:48:58][0m [562/640] | ETA 3 h 24 min
+   benchMEM         upd_cpu    hwq=1       nt=8  r2 -> 166.931 ns/día
+[1;36m[08:49:50][0m [563/640] | ETA 3 h 23 min
+   benchMEM         upd_cpu    hwq=2       nt=8  r2 -> 167.753 ns/día
+[1;36m[08:50:41][0m [564/640] | ETA 3 h 22 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   benchMEM         upd_cpu    hwq=4       nt=8  r2 -> 143.686 ns/día
+[1;36m[08:52:19][0m [565/640] | ETA 3 h 21 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   benchMEM         upd_cpu    hwq=8       nt=8  r2 -> 170.019 ns/día
+[1;36m[08:53:56][0m [566/640] | ETA 3 h 20 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   benchMEM         bonded_cpu hwq=default nt=8  r2 -> 191.790 ns/día
+[1;36m[08:55:34][0m [567/640] | ETA 3 h 19 min
+   benchMEM         bonded_cpu hwq=1       nt=8  r2 -> 191.960 ns/día
+[1;36m[08:56:25][0m [568/640] | ETA 3 h 18 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   benchMEM         bonded_cpu hwq=2       nt=8  r2 -> 191.585 ns/día
+[1;36m[08:58:03][0m [569/640] | ETA 3 h 17 min
+   benchMEM         bonded_cpu hwq=4       nt=8  r2 -> 193.113 ns/día
+[1;36m[08:58:54][0m [570/640] | ETA 3 h 16 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 67 s)
+   benchMEM         bonded_cpu hwq=8       nt=8  r2 -> 156.940 ns/día
+[1;36m[09:00:32][0m [571/640] | ETA 3 h 15 min
+   benchMEM         nb_only    hwq=default nt=8  r2 -> 112.961 ns/día
+[1;36m[09:01:23][0m [572/640] | ETA 3 h 14 min
+   benchMEM         nb_only    hwq=1       nt=8  r2 -> 113.013 ns/día
+[1;36m[09:02:15][0m [573/640] | ETA 3 h 13 min
+   benchMEM         nb_only    hwq=2       nt=8  r2 -> 112.034 ns/día
+[1;36m[09:03:06][0m [574/640] | ETA 3 h 11 min
+   benchMEM         nb_only    hwq=4       nt=8  r2 -> 110.608 ns/día
+[1;36m[09:03:58][0m [575/640] | ETA 3 h 10 min
+   benchMEM         nb_only    hwq=8       nt=8  r2 -> 110.772 ns/día
+[1;36m[09:04:50][0m [581/640] | ETA 3 h 9 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=default nt=8  r2 -> 8.280 ns/día
+[1;36m[09:09:01][0m [582/640] | ETA 3 h 8 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=1       nt=8  r2 -> 8.672 ns/día
+[1;36m[09:13:14][0m [583/640] | ETA 3 h 7 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=2       nt=8  r2 -> 8.683 ns/día
+[1;36m[09:17:28][0m [584/640] | ETA 3 h 5 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=4       nt=8  r2 -> 8.267 ns/día
+[1;36m[09:21:40][0m [585/640] | ETA 3 h 4 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         upd_cpu    hwq=8       nt=8  r2 -> 8.720 ns/día
+[1;36m[09:25:52][0m [586/640] | ETA 3 h 3 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=default nt=8  r2 -> 8.362 ns/día
+[1;36m[09:30:08][0m [587/640] | ETA 3 h 1 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=1       nt=8  r2 -> 8.782 ns/día
+[1;36m[09:34:22][0m [588/640] | ETA 3 h 0 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=2       nt=8  r2 -> 8.789 ns/día
+[1;36m[09:38:36][0m [589/640] | ETA 2 h 59 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=4       nt=8  r2 -> 8.368 ns/día
+[1;36m[09:42:52][0m [590/640] | ETA 2 h 57 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         bonded_cpu hwq=8       nt=8  r2 -> 8.405 ns/día
+[1;36m[09:47:07][0m [591/640] | ETA 2 h 56 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=default nt=8  r2 -> 1.339 ns/día
+[1;36m[09:51:49][0m [592/640] | ETA 2 h 54 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=1       nt=8  r2 -> 1.342 ns/día
+[1;36m[09:56:30][0m [593/640] | ETA 2 h 53 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=2       nt=8  r2 -> 1.337 ns/día
+[1;36m[10:01:11][0m [594/640] | ETA 2 h 52 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=4       nt=8  r2 -> 1.337 ns/día
+[1;36m[10:05:53][0m [595/640] | ETA 2 h 50 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   benchRIB         nb_only    hwq=8       nt=8  r2 -> 1.341 ns/día
+[1;36m[10:10:35][0m [596/640] | ETA 2 h 49 min
+   water_pme_3072   all_gpu    hwq=default nt=8  r2 -> 10.620 ns/día
+[1;36m[10:12:15][0m [597/640] | ETA 2 h 47 min
+   water_pme_3072   all_gpu    hwq=1       nt=8  r2 -> 10.608 ns/día
+[1;36m[10:13:56][0m [598/640] | ETA 2 h 45 min
+   water_pme_3072   all_gpu    hwq=2       nt=8  r2 -> 10.661 ns/día
+[1;36m[10:15:35][0m [599/640] | ETA 2 h 43 min
+   water_pme_3072   all_gpu    hwq=4       nt=8  r2 -> 10.096 ns/día
+[1;36m[10:17:16][0m [600/640] | ETA 2 h 41 min
+   water_pme_3072   all_gpu    hwq=8       nt=8  r2 -> 10.619 ns/día
+[1;36m[10:18:56][0m [601/640] | ETA 2 h 39 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=default nt=8  r2 -> 4.456 ns/día
+[1;36m[10:22:13][0m [602/640] | ETA 2 h 37 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=1       nt=8  r2 -> 4.548 ns/día
+[1;36m[10:25:33][0m [603/640] | ETA 2 h 35 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=2       nt=8  r2 -> 4.544 ns/día
+[1;36m[10:28:48][0m [604/640] | ETA 2 h 33 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=4       nt=8  r2 -> 4.466 ns/día
+[1;36m[10:32:05][0m [605/640] | ETA 2 h 32 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   upd_cpu    hwq=8       nt=8  r2 -> 4.462 ns/día
+[1;36m[10:35:23][0m [606/640] | ETA 2 h 30 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=default nt=8  r2 -> 0.764 ns/día
+[1;36m[10:39:01][0m [607/640] | ETA 2 h 28 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=1       nt=8  r2 -> 0.763 ns/día
+[1;36m[10:42:39][0m [608/640] | ETA 2 h 26 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=2       nt=8  r2 -> 0.762 ns/día
+[1;36m[10:46:17][0m [609/640] | ETA 2 h 25 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=4       nt=8  r2 -> 0.763 ns/día
+[1;36m[10:49:55][0m [610/640] | ETA 2 h 23 min
+   (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
+   water_pme_3072   nb_only    hwq=8       nt=8  r2 -> 0.765 ns/día
+[1;36m[10:53:33][0m [611/640] | ETA 2 h 21 min
+   water_rf_1536    all_gpu    hwq=default nt=8  r2 -> 20.973 ns/día
+[1;36m[10:54:45][0m [612/640] | ETA 2 h 19 min
+   water_rf_1536    all_gpu    hwq=1       nt=8  r2 -> 21.432 ns/día
+[1;36m[10:55:57][0m [613/640] | ETA 2 h 18 min
+   water_rf_1536    all_gpu    hwq=2       nt=8  r2 -> 21.517 ns/día
+[1;36m[10:57:09][0m [614/640] | ETA 2 h 16 min
+   water_rf_1536    all_gpu    hwq=4       nt=8  r2 -> 20.880 ns/día
+[1;36m[10:58:21][0m [615/640] | ETA 2 h 15 min
+   water_rf_1536    all_gpu    hwq=8       nt=8  r2 -> 21.504 ns/día
+[1;36m[10:59:33][0m [616/640] | ETA 2 h 13 min
+   water_rf_1536    upd_cpu    hwq=default nt=8  r2 -> 10.626 ns/día
+[1;36m[11:00:45][0m [617/640] | ETA 2 h 11 min
+   water_rf_1536    upd_cpu    hwq=1       nt=8  r2 -> 10.721 ns/día
+[1;36m[11:01:58][0m [618/640] | ETA 2 h 10 min
+   water_rf_1536    upd_cpu    hwq=2       nt=8  r2 -> 10.667 ns/día
+[1;36m[11:03:10][0m [619/640] | ETA 2 h 8 min
+   water_rf_1536    upd_cpu    hwq=4       nt=8  r2 -> 10.629 ns/día
+[1;36m[11:04:23][0m [620/640] | ETA 2 h 6 min
+   water_rf_1536    upd_cpu    hwq=8       nt=8  r2 -> 10.570 ns/día
+[1;36m[11:05:35][0m [621/640] | ETA 2 h 5 min
+   benchPEP-h       all_gpu    hwq=default nt=8  r2 -> 2.020 ns/día
+[1;36m[11:08:58][0m [622/640] | ETA 2 h 1 min
+   benchPEP-h       all_gpu    hwq=1       nt=8  r2 -> 2.031 ns/día
+[1;36m[11:12:20][0m [623/640] | ETA 1 h 57 min
+   benchPEP-h       all_gpu    hwq=2       nt=8  r2 -> 1.998 ns/día
+[1;36m[11:15:44][0m [624/640] | ETA 1 h 53 min
+   benchPEP-h       all_gpu    hwq=4       nt=8  r2 -> 2.025 ns/día
+[1;36m[11:19:06][0m [625/640] | ETA 1 h 49 min
+   benchPEP-h       all_gpu    hwq=8       nt=8  r2 -> 2.026 ns/día
+[1;36m[11:22:28][0m [626/640] | ETA 1 h 45 min
+   benchPEP-h       upd_cpu    hwq=default nt=8  r2 -> 0.937 ns/día
+[1;36m[11:26:04][0m [627/640] | ETA 1 h 42 min
+   benchPEP-h       upd_cpu    hwq=1       nt=8  r2 -> 0.943 ns/día
+[1;36m[11:29:39][0m [628/640] | ETA 1 h 38 min
+   benchPEP-h       upd_cpu    hwq=2       nt=8  r2 -> 0.949 ns/día
+[1;36m[11:33:14][0m [629/640] | ETA 1 h 34 min
+   benchPEP-h       upd_cpu    hwq=4       nt=8  r2 -> 0.936 ns/día
+[1;36m[11:36:51][0m [630/640] | ETA 1 h 30 min
+   benchPEP-h       upd_cpu    hwq=8       nt=8  r2 -> 0.949 ns/día
+[1;36m[11:40:26][0m [631/640] | ETA 1 h 26 min
+/home/bryan/Documents/AMD GPUs/gromacs-bench/run_gromacs_bench.sh: line 284: 3430321 Aborted                    (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
+   benchPEP-h       bonded_cpu hwq=default nt=8  r2 -> FALLÓ 
+[1;36m[11:46:59][0m [632/640] | ETA 1 h 23 min
+   benchPEP-h       bonded_cpu hwq=1       nt=8  r2 -> 0.915 ns/día
+[1;36m[11:50:41][0m [633/640] | ETA 1 h 19 min
+   benchPEP-h       bonded_cpu hwq=2       nt=8  r2 -> 0.921 ns/día
+[1;36m[11:54:21][0m [634/640] | ETA 1 h 15 min
+   benchPEP-h       bonded_cpu hwq=4       nt=8  r2 -> 0.913 ns/día
+[1;36m[11:58:03][0m [635/640] | ETA 1 h 11 min
+   benchPEP-h       bonded_cpu hwq=8       nt=8  r2 -> 0.920 ns/día
+[1;36m[12:01:43][0m [636/640] | ETA 1 h 8 min
+   benchPEP-h       nb_only    hwq=default nt=8  r2 -> 0.231 ns/día
+[1;36m[12:07:01][0m [637/640] | ETA 1 h 4 min
+   benchPEP-h       nb_only    hwq=1       nt=8  r2 -> 0.230 ns/día
+[1;36m[12:12:20][0m [638/640] | ETA 1 h 0 min
+   benchPEP-h       nb_only    hwq=2       nt=8  r2 -> 0.226 ns/día
+[1;36m[12:17:42][0m [639/640] | ETA 0 h 56 min
+   benchPEP-h       nb_only    hwq=4       nt=8  r2 -> 0.226 ns/día
+[1;36m[12:23:06][0m [640/640] | ETA 0 h 53 min
+   benchPEP-h       nb_only    hwq=8       nt=8  r2 -> 0.227 ns/día
+[1;36m[12:28:29][0m Matriz terminada. Resultados en /home/bryan/Documents/AMD GPUs/gromacs-bench/results/gromacs_runs.csv

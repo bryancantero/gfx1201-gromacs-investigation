@@ -1,0 +1,89 @@
+
+[1;36m[22:14:48] === Build cas-nb (CAS solo en nbnxm) ===[0m
+   Copiando el árbol stock -> /home/bryan/Downloads/gromacs-4947-cas-nb
+   Archivos parcheados en nbnxm: 5
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_pruneonly.cpp                 1
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_utils.h                       9
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_sum.cpp                       5
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_sci_sort.cpp                  1
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_body.h                        2
+   Siguen con atomicAdd nativo (fuera de nbnxm):
+      src/gromacs/mdlib/lincs_gpu_internal_hip.cpp
+      src/gromacs/mdlib/settle_gpu_internal_hip.cpp
+      src/gromacs/gpu_utils/vectype_ops_hip.h
+      src/gromacs/gpu_utils/hip_sycl_kernel_utils.h
+      src/gromacs/gpu_utils/vectype_ops_cuda_hip_shared_declarations.h
+      src/gromacs/listed_forces/listed_forces_gpu_internal_hip.cpp
+      src/gromacs/ewald/pme_solve_hip.cpp
+      src/gromacs/ewald/pme_spread_hip.cpp
+   Compilando nb (log: /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/build_nb.log)
+   OK: /home/bryan/gromacs-hip-cas-nb
+
+[1;36m[22:19:08] === Build cas-pme (CAS solo en ewald) ===[0m
+   Copiando el árbol stock -> /home/bryan/Downloads/gromacs-4947-cas-pme
+   Archivos parcheados en ewald: 2
+      src/gromacs/ewald/pme_solve_hip.cpp                                  1
+      src/gromacs/ewald/pme_spread_hip.cpp                                 3
+   Siguen con atomicAdd nativo (fuera de ewald):
+      src/gromacs/mdlib/lincs_gpu_internal_hip.cpp
+      src/gromacs/mdlib/settle_gpu_internal_hip.cpp
+      src/gromacs/gpu_utils/vectype_ops_hip.h
+      src/gromacs/gpu_utils/hip_sycl_kernel_utils.h
+      src/gromacs/gpu_utils/vectype_ops_cuda_hip_shared_declarations.h
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_pruneonly.cpp
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_utils.h
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_sum.cpp
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_sci_sort.cpp
+      src/gromacs/nbnxm/hip/nbnxm_hip_kernel_body.h
+      src/gromacs/listed_forces/listed_forces_gpu_internal_hip.cpp
+   Compilando pme (log: /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/build_pme.log)
+   OK: /home/bryan/gromacs-hip-cas-pme
+
+[1;36m[22:26:02] === cas-nb con PME en CPU (-pme cpu): stock aquí falla 8 de 8 ===[0m
+   p_nb_pmecpu r1: rc=0 469.731 ns/día 
+   p_nb_pmecpu r2: rc=0 466.231 ns/día 
+   p_nb_pmecpu r3: rc=0 470.537 ns/día 
+   p_nb_pmecpu r4: rc=0 506.482 ns/día 
+   p_nb_pmecpu r5: rc=0 471.901 ns/día 
+   p_nb_pmecpu r6: rc=0 469.605 ns/día 
+   p_nb_pmecpu r7: rc=0 470.830 ns/día 
+   p_nb_pmecpu r8: rc=0 436.484 ns/día 
+   >>> p_nb_pmecpu: fallas 0 de 8
+
+[1;36m[22:32:16] === cas-nb normal (PME en GPU): stock aquí falla ~1-7 de 8 ===[0m
+   p_nb_pmegpu r1: rc=0 367.412 ns/día 
+   p_nb_pmegpu r2: rc=0 368.566 ns/día 
+   p_nb_pmegpu r3: rc=0 368.214 ns/día 
+   p_nb_pmegpu r4: rc=0 367.333 ns/día 
+   p_nb_pmegpu r5: rc=0 368.354 ns/día 
+   p_nb_pmegpu r6: rc=0 366.828 ns/día 
+   p_nb_pmegpu r7: rc=0 367.981 ns/día 
+   p_nb_pmegpu r8: rc=0 366.636 ns/día 
+   >>> p_nb_pmegpu: fallas 0 de 8
+
+[1;36m[22:38:32] === cas-pme con PME en CPU (-pme cpu): stock aquí falla 8 de 8 ===[0m
+   p_pme_pmecpu r1: rc=139  SETTLE
+   p_pme_pmecpu r2: rc=139  SETTLE
+   p_pme_pmecpu r3: rc=139  
+   p_pme_pmecpu r4: rc=139  
+   p_pme_pmecpu r5: rc=139  
+   p_pme_pmecpu r6: rc=139  
+   p_pme_pmecpu r7: rc=139  
+   p_pme_pmecpu r8: rc=139  
+   >>> p_pme_pmecpu: fallas 8 de 8
+
+[1;36m[22:40:02] === cas-pme normal (PME en GPU): stock aquí falla ~1-7 de 8 ===[0m
+   p_pme_pmegpu r1: rc=0 275.112 ns/día 
+   p_pme_pmegpu r2: rc=139  SETTLE
+   p_pme_pmegpu r3: rc=139  SETTLE
+   p_pme_pmegpu r4: rc=139  
+   p_pme_pmegpu r5: rc=139  
+   p_pme_pmegpu r6: rc=139  SETTLE
+   p_pme_pmegpu r7: rc=139  
+   p_pme_pmegpu r8: rc=134  memory fault
+   >>> p_pme_pmegpu: fallas 7 de 8
+
+[1;36m[22:44:09] === Energías paso a paso hasta el crash: stock, -pme cpu (¿qué término explota primero?) ===[0m
+   grompp falló (ver /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/grompp.log)
+
+[1;36m[22:44:09] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/resumen.txt ===[0m

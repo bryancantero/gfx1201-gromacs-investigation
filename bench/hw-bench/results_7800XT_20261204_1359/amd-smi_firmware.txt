@@ -1,0 +1,36 @@
+GPU: 0
+    FW_LIST:
+        FW 0:
+            FW_ID: CP_PFP
+            FW_VERSION: 2640
+        FW 1:
+            FW_ID: CP_ME
+            FW_VERSION: 2470
+        FW 2:
+            FW_ID: CP_MEC1
+            FW_VERSION: 2680
+        FW 3:
+            FW_ID: RLC
+            FW_VERSION: 100
+        FW 4:
+            FW_ID: SDMA0
+            FW_VERSION: 29
+        FW 5:
+            FW_ID: SDMA1
+            FW_VERSION: 29
+        FW 6:
+            FW_ID: VCN
+            FW_VERSION: 09.11.80.10
+        FW 7:
+            FW_ID: PSP_SOSDRV
+            FW_VERSION: 00.32.17.17
+        FW 8:
+            FW_ID: ASD
+            FW_VERSION: 553648393
+        FW 9:
+            FW_ID: TA_RAS
+            FW_VERSION: 1B.32.00.0C
+        FW 10:
+            FW_ID: PM
+            FW_VERSION: 00.80.86.00
+

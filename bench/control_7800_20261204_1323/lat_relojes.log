@@ -1,0 +1,14 @@
+[1;36m[13:52:52][0m auto
+auto          L2    93.1 ns | IC   201.4 ns | VRAM   753.8 ns | sclk 2739 mclk 96 fclk 1000 MHz
+[1;36m[13:54:07][0m solo_mclk
+solo_mclk     L2    93.0 ns | IC   155.1 ns | VRAM   243.2 ns | sclk 2739 mclk 1218 fclk 1950 MHz
+[1;36m[13:55:06][0m solo_fclk
+solo_fclk     L2    92.9 ns | IC   148.0 ns | VRAM   704.5 ns | sclk 2739 mclk 96 fclk 2301 MHz
+[1;36m[13:56:15][0m mclk_fclk
+mclk_fclk     L2    92.9 ns | IC   147.4 ns | VRAM   236.3 ns | sclk 2739 mclk 1218 fclk 2301 MHz
+[1;36m[13:57:14][0m compute
+compute       L2    93.1 ns | IC   184.5 ns | VRAM   240.0 ns | sclk 2739 mclk 96 fclk 1000 MHz
+[1;36m[13:58:16][0m profile_peak
+profile_peak  L2   119.4 ns | IC   176.4 ns | VRAM   264.2 ns | sclk 2170 mclk 1218 fclk 2301 MHz
+[1;36m[13:59:23][0m Listo: /home/bryan/Documents/gromacs-bench/hw-bench/lat_relojes_20261204_1352
+[1;36m[13:59:23][0m energía restaurada (auto)

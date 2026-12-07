@@ -1,0 +1,7 @@
+== zero RPM: 0   límite: 250 W
+0: 40C 30%
+1: 60C 45%
+2: 75C 65%
+3: 85C 85%
+4: 95C 100%
+== ahora: ventilador 12 RPM | borde 40 °C | unión 41 °C | memoria 60 °C

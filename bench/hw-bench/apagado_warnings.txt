@@ -1,0 +1,43 @@
+Dec 02 15:52:18 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ERROR: GPU over temperature range(SW CTF) detected!
+Dec 02 15:52:18 bryan-B550M-K kernel: amdgpu 0000:09:00.0: ERROR: System is going to shutdown due to GPU SW CTF!
+Dec 02 15:52:18 bryan-B550M-K rsyslogd[1507]: get tty for session '3' failed with [61]:No data available  [v8.2512.0]
+Dec 02 15:52:18 bryan-B550M-K gdm3[1895]: Gdm: Failed to list cached users: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name :1.7 was not provided by any .service files
+Dec 02 15:52:18 bryan-B550M-K systemd[4047]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1000.slice/user@1000.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+Dec 02 15:52:18 bryan-B550M-K localsearch-3[3673087]: Owner of volume monitor org.gtk.vfs.GPhoto2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K localsearch-3[3673087]: Owner of volume monitor org.gtk.vfs.AfcVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K localsearch-3[3673087]: Owner of volume monitor org.gtk.vfs.GoaVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K systemd[1]: gdm.service: Failed with result 'exit-code'.
+Dec 02 15:52:18 bryan-B550M-K systemd[1]: gdm.service: Failed to enqueue OnFailure=plymouth-quit.service job, ignoring: Transaction for plymouth-quit.service/start is destructive (systemd-random-seed.service has 'stop' job queued, but 'start' is included in transaction).
+Dec 02 15:52:18 bryan-B550M-K gnome-shell[3672719]: Owner of volume monitor org.gtk.vfs.GPhoto2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K systemd[4047]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1000.slice/user@1000.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+Dec 02 15:52:18 bryan-B550M-K systemd[4047]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1000.slice/user@1000.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+Dec 02 15:52:18 bryan-B550M-K localsearch-3[3673087]: Owner of volume monitor org.gtk.vfs.MTPVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K gnome-shell[3672719]: Owner of volume monitor org.gtk.vfs.AfcVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K gnome-shell[3672719]: Owner of volume monitor org.gtk.vfs.GoaVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K gnome-shell[3672719]: Owner of volume monitor org.gtk.vfs.MTPVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K localsearch-3[3673087]: Owner of volume monitor org.gtk.vfs.UDisks2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K gsd-media-keys[3672847]: Unable to get default sink
+Dec 02 15:52:18 bryan-B550M-K gnome-shell[3672719]: Owner of volume monitor org.gtk.vfs.UDisks2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Dec 02 15:52:18 bryan-B550M-K gsd-media-keys[3672847]: Unable to get default source
+Dec 02 15:52:18 bryan-B550M-K systemd[1]: sys-devices-pci0000:00-0000:00:08.1-0000:0b:00.4-sound-card2-controlC2.device: Failed to enqueue SYSTEMD_WANTS job, ignoring: Transaction for sound.target/start is destructive (shutdown.target has 'start' job queued, but 'stop' is included in transaction).
+Dec 02 15:52:18 bryan-B550M-K systemd[1]: sys-devices-virtual-misc-rfkill.device: Failed to enqueue SYSTEMD_WANTS job, ignoring: Transaction for systemd-rfkill.socket/start is destructive (shutdown.target has 'start' job queued, but 'stop' is included in transaction).
+Dec 02 15:52:18 bryan-B550M-K systemd[1]: sys-devices-pci0000:00-0000:00:03.1-0000:07:00.0-0000:08:00.0-0000:09:00.1-sound-card0-controlC0.device: Failed to enqueue SYSTEMD_WANTS job, ignoring: Transaction for sound.target/start is destructive (poweroff.target has 'start' job queued, but 'stop' is included in transaction).
+Dec 02 15:52:18 bryan-B550M-K systemd[1]: sys-devices-pci0000:00-0000:00:01.2-0000:02:00.0-usb1-1\x2d3-1\x2d3:1.2-sound-card1-controlC1.device: Failed to enqueue SYSTEMD_WANTS job, ignoring: Transaction for sound.target/start is destructive (shutdown.target has 'start' job queued, but 'stop' is included in transaction).
+Dec 02 15:52:18 bryan-B550M-K localsearch-3[3673087]: Couldn't connect to proxy: Error calling StartServiceByName for org.freedesktop.UPower: Transaction for upower.service/start is destructive (sysinit.target has 'stop' job queued, but 'start' is included in transaction).
+Dec 02 15:52:18 bryan-B550M-K localsearch-3[3673087]: Unable to connect to UPower
+Dec 02 15:52:18 bryan-B550M-K rsyslogd[1507]: get tty for session '3' failed with [61]:No data available  [v8.2512.0]
+Dec 02 15:52:18 bryan-B550M-K gnome-shell[3672719]: Could not load a pixbuf from icon theme.
+                                                    This may indicate that pixbuf loaders or the mime database could not be found.
+Dec 02 15:52:18 bryan-B550M-K gnome-shell[3672719]: ../../../gobject/gsignal.c:2723: instance '0x6232e7f4f5a0' has no handler with id '9780'
+Dec 02 15:52:18 bryan-B550M-K gnome-shell[3672719]: Object St.Icon (0x6232e6c1afb0), has been already disposed — impossible to set any property on it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                                    == Stack trace for context 0x6232e31da240 ==
+                                                    #0   6232e32d1ec8 i   resource:///org/gnome/shell/ui/status/bluetooth.js:463 (601836aa650 @ 183)
+                                                    #1   6232e32d1e48 i   resource:///org/gnome/shell/ui/status/bluetooth.js:448 (601836aa600 @ 12)
+                                                    #2   6232e32d1db8 i   resource:///org/gnome/shell/ui/status/bluetooth.js:62 (601836845b0 @ 96)
+                                                    #3   6232e32d1d18 i   resource:///org/gnome/shell/ui/main.js:292 (a9f2cafb7e0 @ 119)
+Dec 02 15:52:18 bryan-B550M-K systemd[4047]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+Dec 02 15:52:19 bryan-B550M-K gnome-shell-calendar-server[3672794]: The calendar backend for 'Birthdays & Anniversaries' has crashed.
+Dec 02 15:52:19 bryan-B550M-K gnome-shell-calendar-server[3672794]: The calendar backend for 'Personal' has crashed.
+Dec 02 15:52:19 bryan-B550M-K wireplumber[3673093]: pw.core: 0x5e7c2761b9a0: leaked proxy 0x5e7c277cefa0 id:9
+Dec 02 15:52:19 bryan-B550M-K wireplumber[3673093]: pw.core: 0x5e7c2761b9a0: leaked proxy 0x5e7c2797bd80 id:10
+Dec 02 15:52:21 bryan-B550M-K systemd-udevd[548]: Failed to remove file descriptor "config-serialization" from the store, ignoring: Connection refused

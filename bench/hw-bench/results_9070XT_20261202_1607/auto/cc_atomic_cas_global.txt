@@ -1,0 +1,16 @@
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing global atomic latency (cmpxchg)
+Using 1 threads with local size 1
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+200000 iterations, 23 ms => 57.500000 ns
+400000 iterations, 43 ms => 53.750000 ns
+800000 iterations, 85 ms => 53.125000 ns
+18823530 iterations, 2000 ms => 53.125000 ns
+global atomic latency: 53.125000

@@ -1,0 +1,9 @@
+[1/14] Generating release version information
+[2/9] Building CXX object src/gromacs/ewald/tests/CMakeFiles/ewald-test.dir/__/__/__/testutils/unittest_main.cpp.o
+[3/9] Building CXX object src/gromacs/ewald/tests/CMakeFiles/ewald-test.dir/pme.cpp.o
+[4/9] Building CXX object src/gromacs/ewald/tests/CMakeFiles/ewald-test.dir/pmebsplinetest.cpp.o
+[5/9] Building CXX object src/gromacs/ewald/tests/CMakeFiles/ewald-test.dir/pmegathertest.cpp.o
+[6/9] Building CXX object src/gromacs/ewald/tests/CMakeFiles/ewald-test.dir/pmesplinespreadtest.cpp.o
+[7/9] Building CXX object src/gromacs/ewald/tests/CMakeFiles/ewald-test.dir/pmesolvetest.cpp.o
+[8/9] Building HIP object src/gromacs/ewald/tests/CMakeFiles/ewald-test.dir/pmetestcommon.cpp.o
+[9/9] Linking HIP executable bin/ewald-test

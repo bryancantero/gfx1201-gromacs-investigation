@@ -1,0 +1,39 @@
+
+[1;36m[21:25:38] === 1) Validación del parche de punto fijo ===[0m
+   log: /home/bryan/Documents/AMD GPUs/gromacs-bench/noche_20261201_2125/1_validar.log
+
+[1;36m[21:32:34] === 2) Compilar OpenMM (HIP) en /home/bryan/openmm ===[0m
+   rc=0 (log: /home/bryan/Documents/AMD GPUs/gromacs-bench/noche_20261201_2125/2_openmm_build.log)
+   OPENMM_BUILD_CPU_LIB:BOOL=ON
+   OPENMM_BUILD_CUDA_LIB:BOOL=OFF
+   OPENMM_BUILD_HIP_LIB:BOOL=ON
+   OPENMM_BUILD_OPENCL_LIB:BOOL=ON
+
+[1;36m[21:35:41] === 3) OpenMM: testInstallation y benchmark.py ===[0m
+   
+   OpenMM Version: 8.7
+   Git Revision: Unknown
+   
+   There are 2 Platforms available:
+   
+   1 Reference - Successfully computed forces
+   2 CPU - Successfully computed forces
+   
+   Median difference in forces between platforms:
+   
+   Reference vs. CPU: 6.29914e-06
+   
+   All differences are within tolerance.
+   HIP_hwqdefault_pmestreamon:
+     benchmark.py: error: argument --platform: invalid choice: 'HIP' (choose from CPU, Reference)
+   HIP_hwqdefault_pmestreamoff:
+     benchmark.py: error: argument --platform: invalid choice: 'HIP' (choose from CPU, Reference)
+   HIP_hwq2_pmestreamon:
+     benchmark.py: error: argument --platform: invalid choice: 'HIP' (choose from CPU, Reference)
+   HIP_hwq2_pmestreamoff:
+     benchmark.py: error: argument --platform: invalid choice: 'HIP' (choose from CPU, Reference)
+   OpenCL no disponible en OpenMM (se salta).
+
+[1;36m[21:35:43] === 4) GROMACS: corrida completa con el build fixed (~15 h) ===[0m
+
+[1;36m[12:28:29] === Fin. Resumen en /home/bryan/Documents/AMD GPUs/gromacs-bench/noche_20261201_2125/resumen.txt ===[0m

@@ -1,0 +1,57 @@
+
+[1;36m[17:30:05] === 1) Segfault: agua 3k upd_cpu, build stock, 4 corridas x HWQ default/2 (~8 min) ===[0m
+   HWQ=default r1: rc=0  1355.637 ns/día
+   HWQ=default r2: rc=0  1306.368 ns/día
+   HWQ=default r3: rc=0  1299.896 ns/día
+   HWQ=default r4: rc=0  1319.705 ns/día
+   HWQ=2 r1: rc=0  1184.273 ns/día
+   HWQ=2 r2: rc=0  1164.418 ns/día
+   HWQ=2 r3: rc=0  1173.947 ns/día
+   HWQ=2 r4: rc=0  1161.285 ns/día
+
+[1;36m[17:36:28] === 2) Build fixed en más tamaños (debe ser igual al stock en gfx1101) (~25 min) ===[0m
+   fixed vs stock en la 7800 XT (mediana; stock del 30 nov / 4 dic):
+   benchBNC         upd_cpu  hwq=default stock    186.0  fixed    181.0  fixed/stock 0.973
+   benchMEM         upd_cpu  hwq=2       stock    186.0  fixed    181.2  fixed/stock 0.974
+   benchMEM         upd_cpu  hwq=default stock    185.7  fixed    184.9  fixed/stock 0.996
+   benchRIB         upd_cpu  hwq=default stock      8.5  fixed      8.5  fixed/stock 0.997
+   benchSNC         upd_cpu  hwq=default stock    758.6  fixed    767.7  fixed/stock 1.012
+   water_pme_0003   all_gpu  hwq=2       stock   1553.4  fixed   1499.9  fixed/stock 0.966
+   water_pme_0003   all_gpu  hwq=default stock   1640.3  fixed   1565.8  fixed/stock 0.955
+   water_pme_0003   upd_cpu  hwq=2       stock   1161.8  fixed   1121.3  fixed/stock 0.965
+   water_pme_0003   upd_cpu  hwq=default stock   1310.4  fixed   1252.2  fixed/stock 0.956
+   water_pme_0006   all_gpu  hwq=default stock   1328.6  fixed   1324.5  fixed/stock 0.997
+   water_pme_0012   all_gpu  hwq=default stock   1006.2  fixed    986.1  fixed/stock 0.980
+   water_pme_0024   all_gpu  hwq=default stock    743.6  fixed    734.3  fixed/stock 0.988
+   water_pme_0048   all_gpu  hwq=2       stock    493.0  fixed    490.7  fixed/stock 0.996
+   water_pme_0048   all_gpu  hwq=default stock    505.3  fixed    500.7  fixed/stock 0.991
+   water_pme_0048   upd_cpu  hwq=2       stock    345.5  fixed    341.9  fixed/stock 0.990
+   water_pme_0048   upd_cpu  hwq=default stock    356.1  fixed    353.4  fixed/stock 0.993
+   water_pme_0096   all_gpu  hwq=default stock    287.5  fixed    287.7  fixed/stock 1.001
+   water_pme_0192   all_gpu  hwq=default stock    148.5  fixed    148.2  fixed/stock 0.998
+   water_pme_0384   all_gpu  hwq=2       stock     69.4  fixed     69.1  fixed/stock 0.995
+   water_pme_0384   all_gpu  hwq=default stock     70.5  fixed     70.0  fixed/stock 0.994
+   water_pme_0384   upd_cpu  hwq=2       stock     50.5  fixed     50.2  fixed/stock 0.995
+   water_pme_0384   upd_cpu  hwq=default stock     51.5  fixed     51.3  fixed/stock 0.997
+   water_pme_0768   all_gpu  hwq=default stock     34.7  fixed     35.2  fixed/stock 1.014
+   water_pme_1536   all_gpu  hwq=2       stock     16.8  fixed     16.7  fixed/stock 0.994
+   water_pme_1536   all_gpu  hwq=default stock     16.9  fixed     16.7  fixed/stock 0.993
+   water_pme_1536   upd_cpu  hwq=2       stock      9.5  fixed      8.9  fixed/stock 0.940
+   water_pme_1536   upd_cpu  hwq=default stock      9.5  fixed      9.0  fixed/stock 0.942
+   water_rf_0003    all_gpu  hwq=default stock   2221.7  fixed   2212.0  fixed/stock 0.996
+   water_rf_0048    all_gpu  hwq=2       stock    576.3  fixed    556.4  fixed/stock 0.965
+   water_rf_0048    all_gpu  hwq=default stock    578.2  fixed    560.9  fixed/stock 0.970
+   water_rf_0048    upd_cpu  hwq=2       stock    436.4  fixed    426.5  fixed/stock 0.977
+   water_rf_0048    upd_cpu  hwq=default stock    435.4  fixed    427.7  fixed/stock 0.982
+   water_rf_0384    all_gpu  hwq=default stock     78.2  fixed     75.9  fixed/stock 0.971
+
+[1;36m[18:03:13] === 3) Repro del Incidente 1 con escritorio (~10 min). Si la sesión se cae: reinicia antes de seguir. ===[0m
+   eventos (/home/bryan/Documents/gromacs-bench/incidente1_escritorio_20261204_1803):
+     == intento 1 (18:03:13)
+        rc=0 | última línea: ===== FP32 mul latency =====
+     == intento 2 (18:06:09)
+        rc=0 | última línea: ===== FP32 mul latency =====
+     == intento 3 (18:09:05)
+        rc=0 | última línea: ===== FP32 mul latency =====
+
+[1;36m[18:12:08] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/pendientes_7800_20261204_1730/resumen.txt ===[0m

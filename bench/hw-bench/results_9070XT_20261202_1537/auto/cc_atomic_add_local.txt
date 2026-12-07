@@ -1,0 +1,12 @@
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local atomic add
+Using 1 threads with local size 1
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Failed to load kernel local_atomic_latency_test.cl.

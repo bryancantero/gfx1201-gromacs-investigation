@@ -1,0 +1,33 @@
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/runs/7800XT_hip-default_benchRIB_all_gpu_hwqdefault_nt8_r1
+Command line:
+  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/benchRIB.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded gpu -update gpu -nsteps -1 -maxh 0.025000 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+Reading file /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/benchRIB.tpr, VERSION 4.6.2-dev-20130529-36d170c (single precision)
+Note: file tpx version 83, software tpx version 138
+Overriding nsteps with value passed on the command line: -1 steps
+Changing nstlist from 25 to 80, rlist from 1 to 1.125
+
+
+Update groups can not be used for this system because an incompatible virtual site type is used
+
+-------------------------------------------------------
+Program:     gmx mdrun, version 2026.4-2026_HIP_ENABLEMENT-dev
+Source file: src/gromacs/taskassignment/decidegpuusage.cpp (line 879)
+Function:    bool gmx::decideWhetherToUseGpuForUpdate(bool, bool, PmeRunMode, bool, bool, TaskTarget, bool, const t_inputrec&, const gmx_mtop_t&, bool, bool, bool, bool, bool, const MDLogger&)
+
+Inconsistency in user input:
+Update task can not run on the GPU, because the following condition(s) were
+not satisfied:
+  Virtual sites are not supported.
+  Non-connecting constraints are not supported
+  The number of coupled constraints is higher than supported in the GPU LINCS
+code.
+  Triangle constraints are not supported.
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------

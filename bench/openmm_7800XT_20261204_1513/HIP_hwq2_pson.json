@@ -1,0 +1,104 @@
+{
+    "benchmarks": [
+        {
+            "test": "pme",
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "cutoff": 0.9,
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "HIP",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "AMD Radeon RX 7800 XT",
+                "UseBlockingSync": "true",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "TempDirectory": "/tmp",
+                "DisablePmeStream": "false",
+                "DeterministicForces": "false"
+            },
+            "steps": 107972,
+            "elapsed_time": 27.887693,
+            "ns_per_day": 1338.0498415555564
+        },
+        {
+            "test": "apoa1pme",
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "cutoff": 0.9,
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "HIP",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "AMD Radeon RX 7800 XT",
+                "UseBlockingSync": "true",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "TempDirectory": "/tmp",
+                "DisablePmeStream": "false",
+                "DeterministicForces": "false"
+            },
+            "steps": 36200,
+            "elapsed_time": 29.772391,
+            "ns_per_day": 420.2121354646994
+        },
+        {
+            "test": "amber20-cellulose",
+            "cutoff": 0.9,
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "HIP",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "AMD Radeon RX 7800 XT",
+                "UseBlockingSync": "true",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "TempDirectory": "/tmp",
+                "DisablePmeStream": "false",
+                "DeterministicForces": "false"
+            },
+            "steps": 8720,
+            "elapsed_time": 30.424997,
+            "ns_per_day": 99.05118478729838
+        },
+        {
+            "test": "amber20-stmv",
+            "cutoff": 0.9,
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "HIP",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "AMD Radeon RX 7800 XT",
+                "UseBlockingSync": "true",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "TempDirectory": "/tmp",
+                "DisablePmeStream": "false",
+                "DeterministicForces": "false"
+            },
+            "steps": 3085,
+            "elapsed_time": 30.537443,
+            "ns_per_day": 34.91372869693117
+        }
+    ],
+    "system": {
+        "hostname": "bryan-B550M-K",
+        "timestamp": "2026-12-04T20:19:15.418953+00:00",
+        "openmm_version": "8.7.0.dev-Unknown",
+        "cpuinfo": "AMD Ryzen 7 5700X 8-Core Processor",
+        "cpuarch": "",
+        "system": "Linux"
+    }
+}

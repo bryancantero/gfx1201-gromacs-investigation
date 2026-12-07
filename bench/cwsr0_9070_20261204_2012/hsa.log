@@ -1,0 +1,51 @@
+[1;36m[20:12:21][0m Compilando el kernel (OpenCL C -> code object gfx1201)
+[1;36m[20:12:21][0m Compilando hsa_sk
+[1;36m[20:12:21][0m B (una cola HSA, variantes de barrera/señal/caché)
+HSA directo | gfx1201 | colas máx por agente 128 | modo gap
+kernarg 32 B, group 0 B, private 0 B
+variante                            iters    dur_us  hueco_med  hueco_p10  hueco_p90  host_us/k
+barrera+señal_cada+SISTEMA           256      6.20       7.04       6.92       8.04      14.18
+barrera+señal_cada+SISTEMA          1024     11.28       7.16       7.00       7.32      18.89
+barrera+señal_cada+SISTEMA          1536     16.40      85.04      83.92      86.04     100.85
+barrera+señal_cada+SISTEMA          2048     21.52      85.24      83.88      86.04     106.05
+barrera+señal_cada+SISTEMA          4096     41.96     105.24     101.88     106.44     145.55
+barrera+señal_cada+SISTEMA          8192     82.80     105.32      95.60     106.56     185.18
+barrera+señal_cada+SISTEMA         16384    164.32     104.52      64.56     106.32     260.03
+barrera+señal_ultima+SISTEMA         256      3.56       3.28       3.20       3.36       7.25
+barrera+señal_ultima+SISTEMA        1024     11.20       4.12       3.56       4.28      15.69
+barrera+señal_ultima+SISTEMA        1536     16.24      93.80       4.12      95.16      90.25
+barrera+señal_ultima+SISTEMA        2048     21.28      95.76       4.16      96.92     104.18
+barrera+señal_ultima+SISTEMA        4096     41.40      95.60      68.52      96.72     128.31
+barrera+señal_ultima+SISTEMA        8192     81.16      95.52      94.12      96.64     173.16
+barrera+señal_ultima+SISTEMA       16384    160.88      95.28      69.32      96.76     250.69
+barrera+señal_cada+AGENTE            256      3.48       6.56       6.48       6.72      10.51
+barrera+señal_cada+AGENTE           1024     11.00       7.00       6.88       7.20      18.40
+barrera+señal_cada+AGENTE           1536     15.92      84.72      83.44      85.72      98.69
+barrera+señal_cada+AGENTE           2048     20.80      85.04      83.28      85.80     103.88
+barrera+señal_cada+AGENTE           4096     40.40     105.20      92.28     106.36     142.44
+barrera+señal_cada+AGENTE           8192     79.40     105.04      85.36     106.00     179.04
+barrera+señal_cada+AGENTE          16384    157.20     104.60      69.16     106.24     254.62
+barrera+señal_ultima+AGENTE          256      3.44       3.08       3.04       3.16       6.97
+barrera+señal_ultima+AGENTE         1024     10.92       3.44       3.36       3.56      14.79
+barrera+señal_ultima+AGENTE         1536     15.60      93.96       3.92      95.48      91.47
+barrera+señal_ultima+AGENTE         2048     20.48      95.52       3.92      96.24      97.85
+barrera+señal_ultima+AGENTE         4096     39.92      95.52      75.44      96.60     128.46
+barrera+señal_ultima+AGENTE         8192     78.56      95.52      86.00      96.40     167.73
+barrera+señal_ultima+AGENTE        16384    155.24      95.44      92.88      96.64     248.29
+sin_barrera+señal_ultima+SISTEMA     256      4.44      -1.00      -1.04      -0.92       3.92
+sin_barrera+señal_ultima+SISTEMA    1024     19.48     -15.76     -19.24     -14.84       4.81
+sin_barrera+señal_ultima+SISTEMA    1536     33.00     -28.48     -29.52     -27.40       5.08
+sin_barrera+señal_ultima+SISTEMA    2048     43.36     -38.88     -39.04     -38.72       5.05
+sin_barrera+señal_ultima+SISTEMA    4096     84.68     -80.20     -81.04     -79.28       5.17
+sin_barrera+señal_ultima+SISTEMA    8192    167.60    -163.12    -164.20    -162.00       5.41
+sin_barrera+señal_ultima+SISTEMA   16384    344.48    -340.08    -347.04    -335.28       5.91
+[1;36m[20:12:25][0m A (Q colas HSA)
+HSA directo | gfx1201 | colas máx por agente 128 | modo lat
+kernarg 32 B, group 0 B, private 0 B
+  Q  host_us/k  hueco_med  hueco_p90
+  1       5.05       3.80       3.92
+  2       2.24       0.12       3.32
+  3      15.62      22.16      22.60
+  4      11.78      -0.40      22.48
+  8       8.65       3.48      21.08
+[1;36m[20:12:26][0m Listo: /home/bryan/Documents/gromacs-bench/small-kernels/hsa_gfx1201_20261204_2012

@@ -1,0 +1,27 @@
+Files not included (size > 45 MB or regenerable); available on request:
+   179.2 MB  ./pendientes_9070_20261204_1835/1_seg_hwqdefault_r2/gpucore.7258.gpu
+    80.3 MB  ./openmm-bench/Amber20_Benchmark_Suite/PME/Topologies/Cellulose.prmtop
+   193.4 MB  ./openmm-bench/Amber20_Benchmark_Suite/PME/Topologies/STMV.prmtop
+    74.3 MB  ./openmm-bench/Amber20_Benchmark_Suite/PME/Coordinates/STMV.inpcrd
+    71.5 MB  ./openmm-bench/Amber20_Benchmark_Suite.tar.gz
+    70.3 MB  ./tprs/water_rf_3072.tpr
+    70.3 MB  ./tprs/water_pme_3072.tpr
+   292.5 MB  ./tprs/benchPEP-h.tpr
+   114.2 MB  ./tprs/benchRIB.tpr
+   202.1 MB  ./inputs/water-cut1.0_GMX50_bare/3072/conf.gro
+    50.5 MB  ./inputs/water-cut1.0_GMX50_bare/0768/conf.gro
+   101.1 MB  ./inputs/water-cut1.0_GMX50_bare/1536/conf.gro
+   114.2 MB  ./inputs/benchRIB/benchRIB.tpr
+   213.1 MB  ./inputs/benchPEP-h.download
+   132.0 MB  ./inputs/water_GMX50_bare.tar.gz
+    54.8 MB  ./inputs/benchRIB.download
+   292.5 MB  ./inputs/benchPEP-h/benchPEP-h.tpr
+    45.3 MB  ./isa_control_9070_20261204_2319/isa/nbi/nbnxm_hip_kernel_body_fv_noprune.cpp.s
+    47.0 MB  ./isa_control_9070_20261204_2319/isa/nbi/nbnxm_hip_kernel_body_fv_prune.cpp.s
+
+Also removed to keep the repo small (all public or regenerable):
+- tprs/*.tpr and inputs/**/conf.gro: GROMACS water benchmark set water_GMX50_bare
+  (ftp.gromacs.org/pub/benchmarks/water_GMX50_bare.tar.gz); .tpr files are rebuilt by run_gromacs_bench.sh with gmx grompp.
+- inputs/bench*.tpr: Kutzner et al. benchmark set (benchSNC/BNC/MEM/RIB/PEP-h), www.mpinat.mpg.de/grubmueller/bench
+- openmm-bench/Amber20_Benchmark_Suite: downloaded by OpenMM's benchmark.py
+- Text logs larger than 5 MB are compressed with xz (*.xz): read them with xzcat.

@@ -1,0 +1,26 @@
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing host <-> GPU link bandwidth
+Using 1 threads with local size 1
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Copy Size (KB), Host to GPU (GB/s), GPU to Host (GB/s)
+512,9.068851,7.352882
+1024,12.903123,11.219057
+2048,17.888945,15.665671
+4096,21.912098,19.580719
+8192,23.490730,20.759628
+16384,25.443310,22.881512
+32768,26.783627,24.309288
+65536,27.320274,24.915001
+131072,27.636705,27.585762
+262144,27.977779,27.769186
+524288,28.015085,27.882814
+1048576,28.119329,27.929701
+2097152,27.945232,27.917288
+Link bandwidth: 28.119329 GB/s

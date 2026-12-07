@@ -1,0 +1,22 @@
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-cas-all/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-cas-all
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/runs/9070XT_cas-all_water_pme_0006_sep_pme_hwq1_nt8_r2
+Command line:
+  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0006.tpr' -ntmpi 2 -ntomp 4 -pin on -nb gpu -pme gpu -npme 1 -bonded auto -update auto -nsteps -1 -maxh 0.012500 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+Reading file /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0006.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+
+-------------------------------------------------------
+Program:     gmx mdrun, version 2026.4-2026_HIP_ENABLEMENT-dev
+Source file: src/gromacs/mdlib/gmx_omp_nthreads.cpp (line 199)
+
+Fatal error:
+Environment variable OMP_NUM_THREADS (8) and the number of threads requested
+on the command line (4) have different values. Either omit one, or set them
+both to the same value.
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------

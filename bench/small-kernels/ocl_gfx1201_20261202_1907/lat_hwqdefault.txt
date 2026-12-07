@@ -1,0 +1,22 @@
+OpenCL gfx1201 | driver 3686.0 (HSA1.1,LC) | HWQ=default | modo lat | tag hwq_default
+  S  iters  host_us/k  hueco_med  hueco_p90
+  1      0       2.70       3.68       4.00
+OCLLAT,hwq_default,1,0,2.701,3.680,4.000
+  2      0      16.57       3.92       4.36
+OCLLAT,hwq_default,2,0,16.573,3.920,4.360
+  3      0      11.16       3.80       4.24
+OCLLAT,hwq_default,3,0,11.159,3.800,4.240
+  4      0       8.27      -0.64       4.00
+OCLLAT,hwq_default,4,0,8.266,-0.640,4.000
+  8      0      12.38       3.76       4.04
+OCLLAT,hwq_default,8,0,12.377,3.760,4.040
+  1   1024      14.32       5.72       6.12
+OCLLAT,hwq_default,1,1024,14.319,5.720,6.119
+  2   1024      23.48       6.00       6.28
+OCLLAT,hwq_default,2,1024,23.482,6.000,6.280
+  3   1024      15.76       4.52       6.28
+OCLLAT,hwq_default,3,1024,15.760,4.520,6.280
+  4   1024      11.91     -11.80       6.40
+OCLLAT,hwq_default,4,1024,11.914,-11.800,6.400
+  8   1024      17.68       6.00       6.48
+OCLLAT,hwq_default,8,1024,17.675,6.000,6.480

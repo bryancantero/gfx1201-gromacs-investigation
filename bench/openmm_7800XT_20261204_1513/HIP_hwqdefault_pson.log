@@ -1,0 +1,14 @@
+/home/bryan/Documents/gromacs-bench/openmm-bench/benchmark.py:23: DeprecationWarning: 'count' is passed as positional argument
+  return re.sub( ".*model name.*: ", "", line,1)
+hostname: bryan-B550M-K
+timestamp: 2026-12-04T20:13:23.432383+00:00
+openmm_version: 8.7.0.dev-Unknown
+cpuinfo: AMD Ryzen 7 5700X 8-Core Processor
+cpuarch: 
+system: Linux
+
+Test              Precision   Constraints   H mass (amu)   dt (fs)   Ensemble   Platform   ns/day
+pme               single      HBonds        1.5            4         NVT        HIP        1347.31
+apoa1pme          single      HBonds        1.5            4         NVT        HIP        421.204
+amber20-cellulose single      HBonds        1.5            4         NVT        HIP        99.73
+amber20-stmv      single      HBonds        1.5            4         NVT        HIP        34.9042

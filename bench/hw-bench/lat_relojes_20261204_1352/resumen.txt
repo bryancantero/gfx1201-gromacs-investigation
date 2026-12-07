@@ -1,0 +1,6 @@
+auto          L2    93.1 ns | IC   201.4 ns | VRAM   753.8 ns | sclk 2739 mclk 96 fclk 1000 MHz
+solo_mclk     L2    93.0 ns | IC   155.1 ns | VRAM   243.2 ns | sclk 2739 mclk 1218 fclk 1950 MHz
+solo_fclk     L2    92.9 ns | IC   148.0 ns | VRAM   704.5 ns | sclk 2739 mclk 96 fclk 2301 MHz
+mclk_fclk     L2    92.9 ns | IC   147.4 ns | VRAM   236.3 ns | sclk 2739 mclk 1218 fclk 2301 MHz
+compute       L2    93.1 ns | IC   184.5 ns | VRAM   240.0 ns | sclk 2739 mclk 96 fclk 1000 MHz
+profile_peak  L2   119.4 ns | IC   176.4 ns | VRAM   264.2 ns | sclk 2170 mclk 1218 fclk 2301 MHz

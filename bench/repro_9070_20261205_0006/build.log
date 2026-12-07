@@ -1,0 +1,8 @@
+/home/bryan/Documents/gromacs-bench/atomic-race/war_repro.hip:119:52: error: no matching function for call to 'atomOf'
+  119 |       for (int it = 0; it < ITERS; it++) perLaunch[atomOf(g, it, natoms)]++;
+      |                                                    ^~~~~~
+/home/bryan/Documents/gromacs-bench/atomic-race/war_repro.hip:34:32: note: candidate function not viable: call to __device__ function from __host__ function
+   34 | __device__ __forceinline__ int atomOf(int g, int it, int natoms) { return (g / 4 + it * 13) % natoms; }
+      |                                ^
+1 error generated when compiling for gfx1201.
+failed to execute:/opt/rocm/core-10.2/lib/llvm/bin/clang++  --offload-arch=gfx1201 --driver-mode=g++ --hip-link  -O3 -x hip /home/bryan/Documents/gromacs-bench/atomic-race/war_repro.hip -o "/home/bryan/Documents/gromacs-bench/atomic-race/war_repro"

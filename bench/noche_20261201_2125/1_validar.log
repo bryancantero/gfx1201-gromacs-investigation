@@ -1,0 +1,35 @@
+=== 1) Tests unitarios de PME (ewald-test) ===
+--- build cas: compilando ewald-test (solo la primera vez tarda)
+   rc=0  [  PASSED  ] 504 tests. 
+--- build fixed: compilando ewald-test (solo la primera vez tarda)
+   rc=1  [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_1_atom_fused spline and spread_Order, where GetParam() = box_rect_order_4_grid_16_12_14_system_1_atom (1 ms) [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_1_atom_fused spline and spread_OrderSquared, where GetParam() = box_rect_order_4_grid_16_12_14_system_1_atom (1 ms) [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_2_atoms_fused spline and spread_Order, where GetParam() = box_rect_order_4_grid_16_12_14_system_2_atoms (1 ms) 
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_1_atom_fused spline and spread_Order, where GetParam() = box_rect_order_4_grid_16_12_14_system_1_atom (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_1_atom_fused spline and spread_OrderSquared, where GetParam() = box_rect_order_4_grid_16_12_14_system_1_atom (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_2_atoms_fused spline and spread_Order, where GetParam() = box_rect_order_4_grid_16_12_14_system_2_atoms (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_2_atoms_fused spline and spread_OrderSquared, where GetParam() = box_rect_order_4_grid_16_12_14_system_2_atoms (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_13_atoms_fused spline and spread_Order, where GetParam() = box_rect_order_4_grid_16_12_14_system_13_atoms (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_16_12_14_system_13_atoms_fused spline and spread_OrderSquared, where GetParam() = box_rect_order_4_grid_16_12_14_system_13_atoms (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_19_17_11_system_1_atom_fused spline and spread_Order, where GetParam() = box_rect_order_4_grid_19_17_11_system_1_atom (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_19_17_11_system_1_atom_fused spline and spread_OrderSquared, where GetParam() = box_rect_order_4_grid_19_17_11_system_1_atom (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_19_17_11_system_2_atoms_fused spline and spread_Order, where GetParam() = box_rect_order_4_grid_19_17_11_system_2_atoms (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_19_17_11_system_2_atoms_fused spline and spread_OrderSquared, where GetParam() = box_rect_order_4_grid_19_17_11_system_2_atoms (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_19_17_11_system_13_atoms_fused spline and spread_Order, where GetParam() = box_rect_order_4_grid_19_17_11_system_13_atoms (2 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_rect_order_4_grid_19_17_11_system_13_atoms_fused spline and spread_OrderSquared, where GetParam() = box_rect_order_4_grid_19_17_11_system_13_atoms (2 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_tric_order_4_grid_16_12_14_system_1_atom_fused spline and spread_Order, where GetParam() = box_tric_order_4_grid_16_12_14_system_1_atom (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_tric_order_4_grid_16_12_14_system_1_atom_fused spline and spread_OrderSquared, where GetParam() = box_tric_order_4_grid_16_12_14_system_1_atom (1 ms)
+     [  FAILED  ] Pme_SplineAndSpreadTest.WorksOn_GPU0_box_tric_order_4_grid_16_12_14_system_2_atoms_fused spline and spread_Order, where GetParam() = box_tric_order_4_grid_16_12_14_system_2_atoms (1 ms)
+(Si fixed falla los mismos tests que cas, no es culpa del parche.)
+
+=== 2) Deriva de energía: agua 48k, 500 000 pasos (1 ns), all_gpu, HWQ=2 ===
+   cas    Conserved energy drift: -3.91e-05 kJ/mol/ps per atom | 340.003 ns/día
+     Potential                   -740570         --          0          0  (kJ/mol)
+     Conserved En.               -628007         --          0          0  (kJ/mol)
+     Temperature                 299.352         --          0          0  (K)
+     Pressure                     13.488         --          0          0  (bar)
+   fixed  Conserved energy drift: -3.98e-05 kJ/mol/ps per atom | 543.369 ns/día
+     Potential                   -741094         --          0          0  (kJ/mol)
+     Conserved En.               -628040         --          0          0  (kJ/mol)
+     Temperature                 299.897         --          0          0  (K)
+     Pressure                   -82.9683         --          0          0  (bar)
+(Las dos derivas deberían ser del mismo orden; Potential/Temperature promedio parecidos dentro del error.)
+Todo guardado en /home/bryan/Documents/AMD GPUs/gromacs-bench/fixedpoint-patch/validacion_20261201_2125

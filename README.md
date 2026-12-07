@@ -1,0 +1,59 @@
+# RX 9070 XT (gfx1201) vs RX 7800 XT (gfx1101): GROMACS on ROCm
+
+Out of the box, GROMACS (HIP) runs PME systems 2–3× slower on an RX 9070 XT (RDNA 4) than on an
+RX 7800 XT (RDNA 3) in the same PC, and the stock build crashes intermittently on the 9070 XT.
+This repo has the scripts, raw results, patches and reproducers behind the reports linked below.
+**Full write-up with all tables: [REPORT.md](REPORT.md).**
+
+## Findings in short
+
+| # | Finding | Where it sits | Workaround |
+|---|---|---|---|
+| 1 | `atomicAdd(float)` on global memory always compiles to `global_atomic_add_f32` on gfx1201 and is ~11× slower than on gfx1101; PME spread is 54 % of the step | hardware / compiler | int32 fixed-point PME spread (gfx12 only): 1.5–1.95× over CAS, up to 1.34× faster than the 7800 XT |
+| A | +11–15 µs per kernel with 3 or more hardware queues (gfx1201 only; HIP, OpenCL and raw HSA alike) | CP / MES firmware | `GPU_MAX_HW_QUEUES=2` |
+| B | ~73–95 µs gap after kernels longer than ~16 µs on a queue with barrier packets (gfx1101: ~55 µs, only after ~87 µs kernels) | CP / MES firmware | none |
+| Crash | Wrong forces from the 3 i-force `atomicAdd` in `reduceForceIAtomics` (nbnxm) when kernels overlap → SETTLE failures, segfaults, PME memory faults. 7/8–8/8 runs vs 0/1512 on gfx1101 | gfx1201 atomics under concurrency | `s_wait_storecnt 0x0` after those 3 atomics: 0/16 |
+
+OpenMM 8.7, which already accumulates PME in fixed point and uses few streams, runs 1.26–1.49× faster
+on the 9070 XT than on the 7800 XT.
+
+## Reports
+
+- GROMACS issue (crash): _link_
+- GROMACS merge request (fixed-point PME spread): _link_
+- ROCm/TheRock (crash): _link_
+- ROCm/TheRock (findings A and B): _link_
+- ROCm/TheRock #9483 (float atomics) and #9297 (queues)
+- GROMACS forum thread: https://gromacs.bioexcel.eu/t/problems-installing-gromacs-2025-2-on-amd-9070xt-gpu-with-hip/12165
+
+## Setup
+
+Ryzen 7 5700X, B550 (PCIe 4.0 x16), Ubuntu 26.04, Linux 7.0.0-44 (in-tree amdgpu), ROCm 10.2
+(HIP 7.17.26434, AMD clang 24.0.0git). GROMACS `4947-hip-feature-enablement` at `924b96a7`,
+`-DGMX_HIP_TARGET_ARCH=gfx1101,gfx1201`, 8 OpenMP threads, `-pin on`, median of 2–3 runs.
+Full environment table in [REPORT.md](REPORT.md#environment).
+
+## Layout of `bench/`
+
+File and folder names are in Spanish; result folders are named `<test>_<gpu>_<YYYYMMDD_HHMM>`.
+
+| Path | What it is |
+|---|---|
+| `run_gromacs_bench.sh`, `summarize.py` | Benchmark matrix (systems × modes × HWQ × builds) and summary |
+| `results/` | `gromacs_runs.csv` (every run), `summary_gromacs.{md,csv}`, per-build metadata |
+| `cas-patch/`, `fixedpoint-patch/` | CAS and int32 fixed-point patches, build and validation scripts |
+| `atomic-bench/` | PME-spread atomics microbenchmark (native / CAS / int32 / int64) |
+| `atomic-race/` | Synthetic kernels that try to reproduce the crash (they do **not**) |
+| `launch-bench/`, `small-kernels/` | Launch-overhead tests: `sk`, `sk2` (HIP), `ocl_sk` (OpenCL), `hsa_sk.c` (raw HSA, hand-written AQL packets) for findings A and B |
+| `correlacion.sh`, `correlacion_analisis.py`, `prof/`, `rocprof_pme.sh` | rocprofv3 traces: GPU idle time vs dispatch |
+| `hw-bench/` | clpeak, BabelStream, mixbench, clamchowder; thermals and clocks |
+| `crash_*`, `parcial_*`, `siguientes_*`, `nb_detalle_*`, `isa_control_*`, `wait_*`, `repro_*`, `endk_*`, `cwsr0_*` | Crash localisation, in that order (`*.sh` at the top level runs each one) |
+| `control_7800_*`, `pendientes_7800_*` | The same tests on the RX 7800 XT as control |
+| `fw_nuevo_*`, `fw_gfx12.sh` | Repeat with newer upstream MES firmware (0x97) |
+| `openmm-bench/`, `openmm_7800XT_*` | OpenMM 8.7 benchmarks |
+| `EXCLUDED.txt` | Files left out because of size (GPU core dump, large inputs); available on request |
+
+## License
+
+Scripts, benchmarks and data: MIT (see [LICENSE](LICENSE)). The patches modify GROMACS source and are
+under the GROMACS license (LGPL-2.1).

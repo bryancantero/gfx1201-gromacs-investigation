@@ -1,0 +1,104 @@
+{
+    "benchmarks": [
+        {
+            "test": "pme",
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "cutoff": 0.9,
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "HIP",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "AMD Radeon RX 9070 XT",
+                "UseBlockingSync": "true",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "TempDirectory": "/tmp",
+                "DisablePmeStream": "false",
+                "DeterministicForces": "false"
+            },
+            "steps": 139335,
+            "elapsed_time": 28.335231,
+            "ns_per_day": 1699.445330091009
+        },
+        {
+            "test": "apoa1pme",
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "cutoff": 0.9,
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "HIP",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "AMD Radeon RX 9070 XT",
+                "UseBlockingSync": "true",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "TempDirectory": "/tmp",
+                "DisablePmeStream": "false",
+                "DeterministicForces": "false"
+            },
+            "steps": 54525,
+            "elapsed_time": 30.502926,
+            "ns_per_day": 617.7715541125465
+        },
+        {
+            "test": "amber20-cellulose",
+            "cutoff": 0.9,
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "HIP",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "AMD Radeon RX 9070 XT",
+                "UseBlockingSync": "true",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "TempDirectory": "/tmp",
+                "DisablePmeStream": "false",
+                "DeterministicForces": "false"
+            },
+            "steps": 13187,
+            "elapsed_time": 30.765373,
+            "ns_per_day": 148.13495679054495
+        },
+        {
+            "test": "amber20-stmv",
+            "cutoff": 0.9,
+            "constraints": "HBonds",
+            "hydrogen_mass": "1.5",
+            "ensemble": "NVT",
+            "precision": "single",
+            "timestep_in_fs": 4.0,
+            "platform": "HIP",
+            "platform_properties": {
+                "DeviceIndex": "0",
+                "DeviceName": "AMD Radeon RX 9070 XT",
+                "UseBlockingSync": "true",
+                "Precision": "single",
+                "UseCpuPme": "false",
+                "TempDirectory": "/tmp",
+                "DisablePmeStream": "false",
+                "DeterministicForces": "false"
+            },
+            "steps": 4585,
+            "elapsed_time": 31.105809,
+            "ns_per_day": 50.94148170201906
+        }
+    ],
+    "system": {
+        "hostname": "bryan-B550M-K",
+        "timestamp": "2026-12-02T17:54:15.981531+00:00",
+        "openmm_version": "8.7.0.dev-Unknown",
+        "cpuinfo": "AMD Ryzen 7 5700X 8-Core Processor",
+        "cpuarch": "",
+        "system": "Linux"
+    }
+}

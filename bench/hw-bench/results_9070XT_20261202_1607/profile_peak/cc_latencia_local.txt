@@ -1,0 +1,20 @@
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local mem latency
+Using 1 threads with local size 1
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+50000 iterations, 1 ms -> 20.000000 ns
+100000 iterations, 2 ms -> 20.000000 ns
+200000 iterations, 4 ms -> 20.000000 ns
+400000 iterations, 8 ms -> 20.000000 ns
+800000 iterations, 16 ms -> 20.000000 ns
+1600000 iterations, 32 ms -> 20.000000 ns
+3200000 iterations, 64 ms -> 20.000000 ns
+100000000 iterations, 2002 ms -> 20.020000 ns
+Local mem latency: 20.020000

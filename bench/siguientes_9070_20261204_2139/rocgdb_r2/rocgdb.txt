@@ -1,0 +1,199 @@
+warning: AMDGPU precise memory access reporting could not be enabled.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip
+Working dir:  /home/bryan/Documents/gromacs-bench/siguientes_9070_20261204_2139/rocgdb_r2
+Command line:
+  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update cpu -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+
+[New Thread 0x7fffe63ff6c0 (LWP 18141)]
+[New Thread 0x7fffdffff6c0 (LWP 18142)]
+[New Thread 0x7fffe58ff6c0 (LWP 18143)]
+[Thread 0x7fffe58ff6c0 (LWP 18143) exited]
+Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: -1 steps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+[New Thread 0x7ffdcedfe740 (LWP 18144)]
+[New Thread 0x7ffdce5fc7c0 (LWP 18145)]
+[New Thread 0x7ffdcddfa840 (LWP 18146)]
+[New Thread 0x7ffdcd5f88c0 (LWP 18147)]
+[New Thread 0x7ffdccdf6940 (LWP 18148)]
+[New Thread 0x7ffdbfffe9c0 (LWP 18149)]
+[New Thread 0x7ffdbf7fca40 (LWP 18150)]
+starting mdrun 'Water'
+-1 steps, infinite ps.
+
+Thread 5 "gmx" received signal SIGSEGV, Segmentation fault.
+[Switching to thread 5 (Thread 0x7ffdcedfe740 (LWP 18144))]
+0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+  Num  Description       Connection           Executable        
+* 1    process 18138     1 (native)           /home/bryan/gromacs-hip/bin/gmx 
+  Id State Target Id                 Architecture Device Name           Cores Threads Location 
+  1  A     AMDGPU Agent (GPUID 5917) gfx1201      AMD Radeon RX 9070 XT 128   2048    0000:09:00.0 
+  Id   Target Id                               Frame 
+  1    Thread 0x7ffff2029540 (LWP 18138) "gmx" 0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+  2    Thread 0x7fffe63ff6c0 (LWP 18141) "gmx" __GI___ioctl (fd=3, request=3222817548) at ../sysdeps/unix/sysv/linux/ioctl.c:36
+  3    Thread 0x7fffdffff6c0 (LWP 18142) "gmx" __GI___ioctl (fd=3, request=3222817548) at ../sysdeps/unix/sysv/linux/ioctl.c:36
+* 5    Thread 0x7ffdcedfe740 (LWP 18144) "gmx" 0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+  6    Thread 0x7ffdce5fc7c0 (LWP 18145) "gmx" 0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+  7    Thread 0x7ffdcddfa840 (LWP 18146) "gmx" 0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+  8    Thread 0x7ffdcd5f88c0 (LWP 18147) "gmx" 0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+  9    Thread 0x7ffdccdf6940 (LWP 18148) "gmx" 0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+  10   Thread 0x7ffdbfffe9c0 (LWP 18149) "gmx" 0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+  11   Thread 0x7ffdbf7fca40 (LWP 18150) "gmx" 0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#6  0x00007ffff1dcaa5f in __kmp_launch_worker(void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#7  0x00007ffff1ea3dba in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:454
+#8  0x00007ffff1f3758c in __GI___clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:78
+rax            0xffffffff80000001  -2147483647
+rbx            0x1                 1
+rcx            0x80000000          2147483648
+rdx            0x0                 0
+rsi            0x2f                47
+rdi            0xffffffff80000001  -2147483647
+rbp            0x7ffdcedf5c70      0x7ffdcedf5c70
+rsp            0x7ffdcedf5640      0x7ffdcedf5640
+r8             0x0                 0
+r9             0x0                 0
+r10            0x5                 5
+r11            0x1                 1
+r12            0x1                 1
+r13            0x555555839fa0      93824995270560
+r14            0x555555c913d0      93824999822288
+r15            0x80000001          2147483649
+rip            0x7ffff7225bfd      0x7ffff7225bfd <void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0]+8477>
+eflags         0x10a87             [ CF PF SF IF OF RF ]
+cs             0x33                51
+ss             0x2b                43
+ds             0x0                 0
+es             0x0                 0
+fs             0x0                 0
+gs             0x0                 0
+fs_base        0x7ffdcedfe740      140728074233664
+gs_base        0x0                 0
+   0x7ffff7225bcd <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8429>:	cltd
+   0x7ffff7225bce <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8430>:	rol    $0xc1,%ah
+   0x7ffff7225bd1 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8433>:	js     0x7ffff7225c02 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8482>
+   0x7ffff7225bd3 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8435>:	loopne 0x7ffff7225be4 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8452>
+   0x7ffff7225bd5 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8437>:	xchg   %al,0x4900001b(%rsi)
+   0x7ffff7225bdb <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8443>:	lea    -0x7(%rax),%edx
+   0x7ffff7225bde <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8446>:	cmp    %edx,%edi
+   0x7ffff7225be0 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8448>:	jle    0x7ffff7225aa4 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8132>
+   0x7ffff7225be6 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8454>:	cs nopw 0x0(%rax,%rax,1)
+   0x7ffff7225bf0 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8464>:	cmp    %eax,%esi
+   0x7ffff7225bf2 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8466>:	jle    0x7ffff7225ea8 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+9160>
+   0x7ffff7225bf8 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8472>:	cltq
+   0x7ffff7225bfa <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8474>:	mov    %rax,%rdi
+=> 0x7ffff7225bfd <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8477>:	vmovss (%r14,%rax,8),%xmm15
+   0x7ffff7225c03 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8483>:	mov    %eax,%ecx
+   0x7ffff7225c05 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8485>:	not    %rdi
+   0x7ffff7225c08 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8488>:	add    %esi,%edi
+   0x7ffff7225c0a <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8490>:	and    $0x7,%edi
+   0x7ffff7225c0d <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8493>:	vcomiss %xmm15,%xmm12
+   0x7ffff7225c12 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8498>:	jae    0x7ffff7225c28 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8520>
+   0x7ffff7225c14 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8500>:	vsubss %xmm12,%xmm15,%xmm7
+   0x7ffff7225c19 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8505>:	vfmadd132ss %xmm7,%xmm0,%xmm7
+   0x7ffff7225c1e <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8510>:	vcomiss %xmm7,%xmm4
+   0x7ffff7225c22 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+8514>:	jbe    0x7ffff72277d0 <_ZN3gmxL24nbnxn_make_pairlist_partINS_16NbnxnPairlistGpuILNS_12PairlistTypeE3EEEEEvRKNS_7GridSetERKNS_4GridES9_PNS_14PairsearchWorkEPKNS_16nbnxn_atomdata_tERKNS_11ListOfListsIiEEbfS2_bibfiiPT_PNS_12AtomPairlistE.isra.0+15600>
+No lanes.
+No dispatches are currently active.
+
+Thread 11 (Thread 0x7ffdbf7fca40 (LWP 18150) "gmx"):
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+
+Thread 10 (Thread 0x7ffdbfffe9c0 (LWP 18149) "gmx"):
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+
+Thread 9 (Thread 0x7ffdccdf6940 (LWP 18148) "gmx"):
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+
+Thread 8 (Thread 0x7ffdcd5f88c0 (LWP 18147) "gmx"):
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+
+Thread 7 (Thread 0x7ffdcddfa840 (LWP 18146) "gmx"):
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+
+Thread 6 (Thread 0x7ffdce5fc7c0 (LWP 18145) "gmx"):
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+
+Thread 5 (Thread 0x7ffdcedfe740 (LWP 18144) "gmx"):
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd03c6 in __kmp_GOMP_microtask_wrapper(int*, int*, void (*)(void*), void*) () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff1deb4e9 in __kmp_invoke_microtask () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#4  0x00007ffff1d65f5f in __kmp_invoke_task_func () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#5  0x00007ffff1d64bec in __kmp_launch_thread () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+
+Thread 3 (Thread 0x7fffdffff6c0 (LWP 18142) "gmx"):
+#0  __GI___ioctl (fd=3, request=3222817548) at ../sysdeps/unix/sysv/linux/ioctl.c:36
+#1  0x00007fffe69e7d7d in hsakmt_ioctl () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+#2  0x00007fffe69dd203 in hsaKmtWaitOnMultipleEvents_ExtCtx () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+#3  0x00007fffe6951c47 in rocr::core::Signal::WaitAnyExceptions(unsigned int, hsa_signal_s const*, hsa_signal_condition_t const*, long const*, long*) () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+#4  0x00007fffe6920bf9 in rocr::core::Runtime::AsyncEventsLoop(void*) () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+#5  0x00007fffe699103a in rocr::os::ThreadTrampoline(void*) () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+
+Thread 2 (Thread 0x7fffe63ff6c0 (LWP 18141) "gmx"):
+#0  __GI___ioctl (fd=3, request=3222817548) at ../sysdeps/unix/sysv/linux/ioctl.c:36
+#1  0x00007fffe69e7d7d in hsakmt_ioctl () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+#2  0x00007fffe69dd203 in hsaKmtWaitOnMultipleEvents_ExtCtx () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+#3  0x00007fffe6921bcd in rocr::core::Runtime::AsyncEventsLoop(void*) () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+#4  0x00007fffe699103a in rocr::os::ThreadTrampoline(void*) () from /opt/rocm/core-10.2/lib/libhsa-runtime64.so.1
+#5  0x00007ffff1ea3dba in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:454
+
+Thread 1 (Thread 0x7ffff2029540 (LWP 18138) "gmx"):
+#0  0x00007ffff7225bfd in void gmx::nbnxn_make_pairlist_part<gmx::NbnxnPairlistGpu<(gmx::PairlistType)3> >(gmx::GridSet const&, gmx::Grid const&, gmx::Grid const&, gmx::PairsearchWork*, gmx::nbnxn_atomdata_t const*, gmx::ListOfLists<int> const&, bool, float, gmx::PairlistType, bool, int, bool, float, int, int, gmx::NbnxnPairlistGpu<(gmx::PairlistType)3>*, gmx::AtomPairlist*) [clone .isra.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#1  0x00007ffff725107c in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) [clone ._omp_fn.0] () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#2  0x00007ffff1dd55a9 in __kmp_api_GOMP_parallel_40_alias () from /opt/rocm/core-10.2/lib/llvm/lib/x86_64-unknown-linux-gnu/libgomp.so.1
+#3  0x00007ffff7242045 in gmx::PairlistSet::constructPairlists(gmx::InteractionLocality, gmx::GridSet const&, gmx::ArrayRef<gmx::PairsearchWork>, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, int, t_nrnb*, gmx::SearchCycleCounting*) () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#4  0x00007ffff72475de in gmx::PairlistSets::construct(gmx::InteractionLocality, gmx::PairSearch*, gmx::nbnxn_atomdata_t*, gmx::ListOfLists<int> const&, bool, long, t_nrnb*) () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+#5  0x00007ffff724769a in gmx::nonbonded_verlet_t::constructPairlist(gmx::InteractionLocality, gmx::ListOfLists<int> const&, bool, long, t_nrnb*) const () from /home/bryan/gromacs-hip/lib/libgromacs.so.11
+[Inferior 1 (process 18138) killed]

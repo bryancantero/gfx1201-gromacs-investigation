@@ -1,0 +1,117 @@
+### Fecha: 2026-12-01T21:35:45-05:00
+### GPU: AMD Radeon RX 9070 XT (gfx1201)  hwmon=/sys/class/drm/card1/device/hwmon/hwmon6
+### Sistema
+Ubuntu 26.04.1 LTS
+7.0.0-44-generic
+### CPU
+CPU(s):                                  16
+Model name:                              AMD Ryzen 7 5700X 8-Core Processor
+Thread(s) per core:                      2
+CPU(s) scaling MHz:                      71%
+CPU max MHz:                             4665.8350
+CPU min MHz:                             562.1490
+### Governor: performance
+### Perfil de energía: performance
+### GPU sysfs
+--- power_dpm_force_performance_level
+auto
+--- pp_dpm_sclk
+S: 10Mhz *
+1: 500Mhz 
+2: 2520Mhz 
+--- pp_dpm_mclk
+0: 96Mhz *
+1: 456Mhz 
+2: 772Mhz 
+3: 875Mhz 
+4: 1124Mhz 
+5: 1258Mhz 
+--- mem_info_vram_total
+17095983104
+--- current_link_speed
+32.0 GT/s PCIe
+--- current_link_width
+16
+--- power1_cap (W): 330
+### Paquetes ROCm
+amdrocm-amdsmi10.2	10.2.0-2
+amdrocm-base10.2	10.2.0-2
+amdrocm-blas10.2-gfx1101	10.2.0-2
+amdrocm-blas10.2-gfx1201	10.2.0-2
+amdrocm-blas-dev10.2	10.2.0-2
+amdrocm-blas-host10.2	10.2.0-2
+amdrocm-ccl-dev10.2	10.2.0-2
+amdrocm-ck10.2	10.2.0-2
+amdrocm-core10.2-gfx1101	10.2.0-2
+amdrocm-core10.2-gfx1201	10.2.0-2
+amdrocm-core-dev10.2-gfx1101	10.2.0-2
+amdrocm-core-dev10.2-gfx1201	10.2.0-2
+amdrocm-core-sdk10.2-gfx1101	10.2.0-2
+amdrocm-core-sdk10.2-gfx1201	10.2.0-2
+amdrocm-debugger10.2	10.2.0-2
+amdrocm-decode10.2	10.2.0-2
+amdrocm-decode-dev10.2	10.2.0-2
+amdrocm-developer-tools10.2	10.2.0-2
+amdrocm-dnn10.2-gfx1101	10.2.0-2
+amdrocm-dnn10.2-gfx1201	10.2.0-2
+amdrocm-dnn-dev10.2	10.2.0-2
+amdrocm-dnn-host10.2	10.2.0-2
+amdrocm-emulation10.2	10.2.0-2
+amdrocm-fft10.2-gfx1101	10.2.0-2
+amdrocm-fft10.2-gfx1201	10.2.0-2
+amdrocm-fft-dev10.2	10.2.0-2
+amdrocm-fft-host10.2	10.2.0-2
+amdrocm-hipblas-common-dev10.2	10.2.0-2
+amdrocm-hipfile10.2	10.2.0-2
+amdrocm-hipfile-dev10.2	10.2.0-2
+amdrocm-hipify10.2	10.2.0-2
+amdrocm-hiptensor10.2-gfx1101	10.2.0-2
+amdrocm-hiptensor10.2-gfx1201	10.2.0-2
+amdrocm-hiptensor-dev10.2	10.2.0-2
+amdrocm-hiptensor-host10.2	10.2.0-2
+amdrocm-hpc10.2-gfx1101	10.2.0-2
+amdrocm-hpc10.2-gfx1201	10.2.0-2
+amdrocm-hpc-sdk10.2-gfx1101	10.2.0-2
+amdrocm-hpc-sdk10.2-gfx1201	10.2.0-2
+amdrocm-jpeg10.2	10.2.0-2
+### gmx --version
+             :-) GROMACS - gmx, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-fixed
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench
+Command line:
+  gmx --version
+
+GROMACS version:     2026.4-2026_HIP_ENABLEMENT-dev
+Precision:           mixed
+Memory model:        64 bit
+MPI library:         thread_mpi
+MPI version:         built in
+OpenMP support:      enabled (GMX_OPENMP_MAX_THREADS = 128)
+GPU support:         HIP
+NBNxM GPU setup:     Available GPU clustering options
+super-cluster 2x2x2 / cluster 8 (cluster-pair splitting off)
+super-cluster 2x2x2 / cluster 8 (cluster-pair splitting on)
+SIMD instructions:   AVX2_256
+CPU FFT library:     fftw-3.3.10-sse2-avx
+GPU FFT library:     VkFFT internal (1.3.1) with HIP backend
+Multi-GPU FFT:       none
+RDTSCP:              enabled
+TNG support:         enabled
+Hwloc support:       disabled
+Tracing support:     disabled
+Colvars support:     enabled (version 2025-10-13)
+CP2K support:        disabled
+Torch support:       disabled
+Plumed support:      enabled
+C compiler:          /usr/bin/cc GNU 15.2.0
+C compiler flags:    -Wno-array-bounds -fexcess-precision=fast -funroll-all-loops -mavx2 -mfma -Wall -Wno-unused -Wunused-value -Wunused-parameter -Wextra -Wno-sign-compare -Wpointer-arith -Wpedantic -Wundef -Werror=stringop-truncation -Wshadow -Wno-missing-field-initializers -O3 -DNDEBUG
+C++ compiler:        /usr/bin/c++ GNU 15.2.0
+C++ compiler flags:  -Wno-array-bounds -fexcess-precision=fast -funroll-all-loops -mavx2 -mfma -Wall -Wextra -Wpointer-arith -Wmissing-declarations -Wpedantic -Wundef -Wstringop-truncation -Wshadow -Wno-missing-field-initializers -Wno-unused-parameter -Wno-unused-variable -Wno-newline-eof -Wno-old-style-cast -Wno-zero-as-null-pointer-constant -Wno-unused-but-set-variable -Wno-sign-compare -Wno-unused-result -Wno-unused-value -Wno-stringop-truncation -Wno-cast-function-type-strict SHELL:-fopenmp -O3 -DNDEBUG
+BLAS library:        Internal
+LAPACK library:      Internal
+HIP compiler:        /opt/rocm/bin/hipcc 7.17.26434-0000000
+HIP compiler flags:  --offload-arch=gfx1101;--offload-arch=gfx1201;-fPIC;-fno-gpu-rdc;-ffast-math;-munsafe-fp-atomics;-fdenormal-fp-math=ieee;-fcuda-flush-denormals-to-zero;-fno-slp-vectorize;-Wno-unused-command-line-argument;-Wno-pass-failed;-DNDEBUG -O3 -DNDEBUG
+HIP driver/runtime:  7.17.26434
+

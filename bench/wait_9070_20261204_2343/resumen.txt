@@ -1,0 +1,44 @@
+
+[1;36m[23:43:23] === 1) Build nbiwait (atómica nativa + s_wait_storecnt después de las 3 sumas de fuerza i) ===[0m
+   Cambio aplicado:
+      491:        atomicAdd(&(result[aidx].z), input[2]);
+      492-#if defined(__gfx1200__) || defined(__gfx1201__)
+      493-        // gfx12: esperar a que las 3 atomicas terminen antes de reutilizar sus registros de datos
+      494-        asm volatile("s_wait_storecnt 0x0" ::: "memory");
+      495-#endif
+   OK: /home/bryan/gromacs-hip-nbiwait
+
+[1;36m[23:47:39] === 2) Comprobar en el ensamblador que la espera quedó tras las 3 atómicas ===[0m
+   atómicas z (offset:8): 1904 · seguidas de s_wait_storecnt 0x0: 0
+      	v_add_f32_e32 v20, v20, v23
+      	s_clause 0x2
+      	global_atomic_add_f32 v[34:35], v2, off scope:SCOPE_DEV
+      	global_atomic_add_f32 v[34:35], v19, off offset:4 scope:SCOPE_DEV
+      	global_atomic_add_f32 v[34:35], v20, off offset:8 scope:SCOPE_DEV
+      	;;#ASMSTART
+      	s_wait_storecnt 0x0
+      	;;#ASMEND
+
+[1;36m[23:48:23] === 3a) nbiwait con -pme cpu (stock 8/8 · cas-nbi 0/8) ===[0m
+   w_pmecpu r1: rc=0 574.360 ns/día 
+   w_pmecpu r2: rc=0 576.927 ns/día 
+   w_pmecpu r3: rc=0 577.641 ns/día 
+   w_pmecpu r4: rc=0 575.954 ns/día 
+   w_pmecpu r5: rc=0 577.530 ns/día 
+   w_pmecpu r6: rc=0 602.900 ns/día 
+   w_pmecpu r7: rc=0 576.773 ns/día 
+   w_pmecpu r8: rc=0 576.447 ns/día 
+   >>> w_pmecpu: fallas 0 de 8
+
+[1;36m[23:54:38] === 3b) nbiwait con PME en GPU (stock 1-7/8 · cas-nb 0/8) ===[0m
+   w_pmegpu r1: rc=0 327.255 ns/día 
+   w_pmegpu r2: rc=0 334.778 ns/día 
+   w_pmegpu r3: rc=0 384.930 ns/día 
+   w_pmegpu r4: rc=0 235.876 ns/día 
+   w_pmegpu r5: rc=0 350.491 ns/día 
+   w_pmegpu r6: rc=0 313.797 ns/día 
+   w_pmegpu r7: rc=0 333.927 ns/día 
+   w_pmegpu r8: rc=0 299.966 ns/día 
+   >>> w_pmegpu: fallas 0 de 8
+
+[1;36m[00:00:53] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/wait_9070_20261204_2343/resumen.txt ===[0m

@@ -1,0 +1,46 @@
+W1202 17:18:17.477400   61613 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.004334 sec
+W1202 17:18:17.478770   61613 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0012.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log' ::     0.000000 sec
+          :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
+
+Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
+Data prefix:  /home/bryan/gromacs-hip-fixed
+Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0012_hwq2
+Command line:
+  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0012.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log
+
+W1202 17:18:17.480356   61613 tool.cpp:3776] HIP (runtime) version 7.17.0 initialized (instance=0)
+W1202 17:18:17.488983   61613 tool.cpp:3776] HSA version 1.21.0 initialized (instance=0)
+W1202 17:18:17.503495   61613 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 99930586953440; priority and CU mask from the descriptor are not preserved
+Reading file /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0012.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Overriding nsteps with value passed on the command line: 3000 steps, 6 ps
+Changing nstlist from 10 to 100, rlist from 1 to 1.173
+
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+W1202 17:18:17.531905   61613 queue_controller.cpp:221] [queue-intercept] replacing hsa_amd_queue_create queue with a system-memory InterceptQueue for agent 99930586953440; priority and CU mask from the descriptor are not preserved
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Water'
+3000 steps,      6.0 ps.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:        8.008        1.005      797.2
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:      516.245        0.046        0.335           35.850 
+
+GROMACS reminds you: "How will I know it's working right?" (MGMT)
+
+W1202 17:18:18.757851   61613 simple_timer.cpp:55] [rocprofv3] 'gmx mdrun -s /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0012.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps 3000 -noconfout -cpt -1 -g md.log' ::     1.279081 sec
+E1202 17:18:18.767796   61613 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0012_hwq2/trace/run_kernel_trace.csv
+E1202 17:18:18.940509   61613 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0012_hwq2/trace/run_hip_api_trace.csv
+E1202 17:18:19.271183   61613 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0012_hwq2/trace/run_memory_copy_trace.csv
+E1202 17:18:19.287565   61613 output_stream.cpp:110] Opened result file: /home/bryan/Documents/AMD GPUs/gromacs-bench/correlacion_gfx1201_20261202_1718/traza_water_pme_0012_hwq2/trace/run_agent_info.csv
+W1202 17:18:19.292236   61613 simple_timer.cpp:55] [rocprofv3] output generation ::     0.531824 sec
+W1202 17:18:19.292602   61613 simple_timer.cpp:55] [rocprofv3] tool finalization ::     0.532301 sec
+W1202 17:18:19.292937   61620 tool.cpp:4682] [PPID=61611][PID=61613][TID=61620][signal_finalization_worker] rocprofv3 finalizing after signal 0...

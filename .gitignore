@@ -1,0 +1,8 @@
+*.bak
+*.s
+gpucore.*
+*.trr
+*.xtc
+*.cpt
+*.o
+__pycache__/
