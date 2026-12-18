@@ -13,6 +13,7 @@ This repo has the scripts, raw results, patches and reproducers behind the repor
 | A | +11–15 µs per kernel with 3 or more hardware queues (gfx1201 only; HIP, OpenCL and raw HSA alike) | CP / MES firmware | `GPU_MAX_HW_QUEUES=2` |
 | B | ~73–95 µs gap after kernels longer than ~16 µs on a queue with barrier packets (gfx1101: ~55 µs, only after ~87 µs kernels) | CP / MES firmware | none |
 | Crash | Wrong forces from the 3 i-force `atomicAdd` in `reduceForceIAtomics` (nbnxm) when kernels overlap → SETTLE failures, segfaults, PME memory faults. 7/8–8/8 runs vs 0/1512 on gfx1101 | gfx1201 atomics under concurrency | `s_wait_storecnt 0x0` after those 3 atomics: 0/16 |
+| T | GPU hotspot reaches 108–112 °C under compute loads at stock settings (97 °C in FurMark); the fan follows the edge sensor. See [THERMAL.md](THERMAL.md) | card cooling / fan control | hotspot-based fan curve + 250 W cap: 88 °C |
 
 OpenMM 8.7, which already accumulates PME in fixed point and uses few streams, runs 1.26–1.49× faster
 on the 9070 XT than on the 7800 XT.
