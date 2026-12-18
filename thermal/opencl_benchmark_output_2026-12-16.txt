@@ -1,0 +1,1725 @@
+===== pasada 1 de 15 - 12:46:12.26 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 409.600006 GB/s, elapsed time 5 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 819.200012 GB/s, elapsed time 5 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 744.727295 GB/s, elapsed time 11 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 885.621643 GB/s, elapsed time 37 ms
+Testing local mem bw
+1024 threads, 256 local size, 320000000 iterations ==> 873.813354 GB/s, elapsed time 1500 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 2048.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1807.889648 GB/s, elapsed time 1450 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3631.048584 GB/s, elapsed time 1480 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7141.464355 GB/s, elapsed time 1505 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10167.188477 GB/s, elapsed time 1547 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 12 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11419.469727 GB/s, elapsed time 1561 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12395.307617 GB/s, elapsed time 1565 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+131072 threads, 256 local size, 39000000 iterations ==> 12867.987305 GB/s, elapsed time 1589 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+262144 threads, 256 local size, 20000000 iterations ==> 13156.537109 GB/s, elapsed time 1594 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 76 ms
+Testing local mem bw
+524288 threads, 256 local size, 9500000 iterations ==> 13281.962891 GB/s, elapsed time 1500 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13357.656250 GB/s, elapsed time 157 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13319.949219 GB/s, elapsed time 1417 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13400.332031 GB/s, elapsed time 313 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13336.419922 GB/s, elapsed time 1258 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13127.711914 GB/s, elapsed time 639 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13432.518555 GB/s, elapsed time 1249 ms
+Bandwidth: 13432.518555 GB/s
+===== pasada 2 de 15 - 12:46:35.22 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 455.111115 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 819.200012 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 885.621643 GB/s, elapsed time 37 ms
+Testing local mem bw
+1024 threads, 256 local size, 320000000 iterations ==> 873.231201 GB/s, elapsed time 1501 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1805.399414 GB/s, elapsed time 1452 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 2730.666748 GB/s, elapsed time 3 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3621.261475 GB/s, elapsed time 1484 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 5461.333496 GB/s, elapsed time 3 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7122.534180 GB/s, elapsed time 1509 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 9362.286133 GB/s, elapsed time 7 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10286.879883 GB/s, elapsed time 1529 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11368.490234 GB/s, elapsed time 1568 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12246.625977 GB/s, elapsed time 1584 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+131072 threads, 256 local size, 39000000 iterations ==> 12851.811523 GB/s, elapsed time 1591 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13149.345703 GB/s, elapsed time 1555 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13443.282227 GB/s, elapsed time 78 ms
+Testing local mem bw
+524288 threads, 256 local size, 9500000 iterations ==> 13299.695312 GB/s, elapsed time 1498 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13443.282227 GB/s, elapsed time 156 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13386.076172 GB/s, elapsed time 1410 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13357.656250 GB/s, elapsed time 314 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13421.772461 GB/s, elapsed time 1250 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13357.656250 GB/s, elapsed time 628 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13389.637695 GB/s, elapsed time 1253 ms
+Bandwidth: 13421.772461 GB/s
+===== pasada 3 de 15 - 12:46:56.58 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 682.666687 GB/s, elapsed time 3 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 819.200012 GB/s, elapsed time 5 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 819.200012 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 876.510315 GB/s, elapsed time 1458 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 2048.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1820.444458 GB/s, elapsed time 36 ms
+Testing local mem bw
+2048 threads, 256 local size, 328000000 iterations ==> 1814.298462 GB/s, elapsed time 1481 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3449.263184 GB/s, elapsed time 19 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3606.679199 GB/s, elapsed time 1490 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7103.704102 GB/s, elapsed time 1513 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10088.928711 GB/s, elapsed time 1559 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11339.562500 GB/s, elapsed time 1572 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12332.266602 GB/s, elapsed time 1573 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+131072 threads, 256 local size, 39000000 iterations ==> 12779.519531 GB/s, elapsed time 1600 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13032.015625 GB/s, elapsed time 1569 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 76 ms
+Testing local mem bw
+524288 threads, 256 local size, 9500000 iterations ==> 13124.468750 GB/s, elapsed time 1518 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13706.875977 GB/s, elapsed time 153 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13310.555664 GB/s, elapsed time 1418 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13617.870117 GB/s, elapsed time 308 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13096.967773 GB/s, elapsed time 1281 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 12710.011719 GB/s, elapsed time 660 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 12925.436523 GB/s, elapsed time 1298 ms
+Bandwidth: 13310.555664 GB/s
+===== pasada 4 de 15 - 12:47:18.08 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 455.111115 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 819.200012 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 871.132935 GB/s, elapsed time 1467 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1724.631592 GB/s, elapsed time 38 ms
+Testing local mem bw
+2048 threads, 256 local size, 312000000 iterations ==> 1797.400879 GB/s, elapsed time 1422 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3613.955566 GB/s, elapsed time 1487 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7108.402344 GB/s, elapsed time 1512 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10076.002930 GB/s, elapsed time 1561 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11332.353516 GB/s, elapsed time 1573 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12300.986328 GB/s, elapsed time 1577 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+131072 threads, 256 local size, 39000000 iterations ==> 12843.738281 GB/s, elapsed time 1592 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13098.803711 GB/s, elapsed time 1561 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13617.870117 GB/s, elapsed time 77 ms
+Testing local mem bw
+524288 threads, 256 local size, 9500000 iterations ==> 13255.452148 GB/s, elapsed time 1503 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13357.656250 GB/s, elapsed time 157 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13338.776367 GB/s, elapsed time 1415 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13400.332031 GB/s, elapsed time 313 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13357.656250 GB/s, elapsed time 1256 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13464.860352 GB/s, elapsed time 623 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13595.798828 GB/s, elapsed time 1234 ms
+Bandwidth: 13595.798828 GB/s
+===== pasada 5 de 15 - 12:47:39.40 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 512.000000 GB/s, elapsed time 8 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 910.222229 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 870.539490 GB/s, elapsed time 1468 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1797.969849 GB/s, elapsed time 1458 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3616.387695 GB/s, elapsed time 1486 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 5461.333496 GB/s, elapsed time 3 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7084.973145 GB/s, elapsed time 37 ms
+Testing local mem bw
+8192 threads, 256 local size, 320000000 iterations ==> 7123.478027 GB/s, elapsed time 1472 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10246.670898 GB/s, elapsed time 1535 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11507.935547 GB/s, elapsed time 1549 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12411.167969 GB/s, elapsed time 1563 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 13001.562500 GB/s, elapsed time 1613 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+262144 threads, 256 local size, 20000000 iterations ==> 13306.801758 GB/s, elapsed time 1576 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 14169.946289 GB/s, elapsed time 74 ms
+Testing local mem bw
+524288 threads, 256 local size, 10000000 iterations ==> 13408.900391 GB/s, elapsed time 1564 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13706.875977 GB/s, elapsed time 153 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13491.328125 GB/s, elapsed time 1399 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13357.656250 GB/s, elapsed time 314 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13540.932617 GB/s, elapsed time 1239 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13443.282227 GB/s, elapsed time 624 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13540.932617 GB/s, elapsed time 1239 ms
+Bandwidth: 13540.932617 GB/s
+===== pasada 6 de 15 - 12:48:00.71 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 455.111115 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 819.200012 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 871.132935 GB/s, elapsed time 1467 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1796.737549 GB/s, elapsed time 1459 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 2730.666748 GB/s, elapsed time 3 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 3276.800049 GB/s, elapsed time 5 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3609.101318 GB/s, elapsed time 1489 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7084.973145 GB/s, elapsed time 1517 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 9362.286133 GB/s, elapsed time 7 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10233.337891 GB/s, elapsed time 1537 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11507.935547 GB/s, elapsed time 1549 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12443.011719 GB/s, elapsed time 1559 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 13033.884766 GB/s, elapsed time 1609 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+262144 threads, 256 local size, 20000000 iterations ==> 13306.801758 GB/s, elapsed time 1576 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 76 ms
+Testing local mem bw
+524288 threads, 256 local size, 9500000 iterations ==> 13416.124023 GB/s, elapsed time 1485 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13617.870117 GB/s, elapsed time 154 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13452.864258 GB/s, elapsed time 1403 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13617.870117 GB/s, elapsed time 308 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13519.110352 GB/s, elapsed time 1241 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13508.225586 GB/s, elapsed time 621 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13540.932617 GB/s, elapsed time 1239 ms
+Bandwidth: 13540.932617 GB/s
+===== pasada 7 de 15 - 12:48:21.98 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 512.000000 GB/s, elapsed time 8 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 910.222229 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 870.539490 GB/s, elapsed time 1468 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 2048.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1724.631592 GB/s, elapsed time 19 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1795.506836 GB/s, elapsed time 1460 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 2730.666748 GB/s, elapsed time 3 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3609.101318 GB/s, elapsed time 1489 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 6898.526367 GB/s, elapsed time 38 ms
+Testing local mem bw
+8192 threads, 256 local size, 312000000 iterations ==> 7129.439453 GB/s, elapsed time 1434 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10220.039062 GB/s, elapsed time 1539 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11507.935547 GB/s, elapsed time 1549 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12458.995117 GB/s, elapsed time 1557 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 12993.506836 GB/s, elapsed time 1614 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13443.282227 GB/s, elapsed time 39 ms
+Testing local mem bw
+262144 threads, 256 local size, 19000000 iterations ==> 13290.823242 GB/s, elapsed time 1499 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13981.013672 GB/s, elapsed time 75 ms
+Testing local mem bw
+524288 threads, 256 local size, 10000000 iterations ==> 13417.479492 GB/s, elapsed time 1563 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13706.875977 GB/s, elapsed time 153 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13462.458984 GB/s, elapsed time 1402 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13530.012695 GB/s, elapsed time 310 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13540.932617 GB/s, elapsed time 1239 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13421.772461 GB/s, elapsed time 625 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13551.871094 GB/s, elapsed time 1238 ms
+Bandwidth: 13551.871094 GB/s
+===== pasada 8 de 15 - 12:48:43.17 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 455.111115 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 819.200012 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 872.918030 GB/s, elapsed time 1464 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1801.677002 GB/s, elapsed time 1455 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 2730.666748 GB/s, elapsed time 3 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3621.261475 GB/s, elapsed time 1484 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 5461.333496 GB/s, elapsed time 3 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7113.106445 GB/s, elapsed time 1511 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10226.683594 GB/s, elapsed time 1538 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11500.510742 GB/s, elapsed time 1550 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 12787.511719 GB/s, elapsed time 41 ms
+Testing local mem bw
+65536 threads, 256 local size, 72000000 iterations ==> 12425.522461 GB/s, elapsed time 1519 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 12993.506836 GB/s, elapsed time 1614 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13268.807617 GB/s, elapsed time 1541 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13981.013672 GB/s, elapsed time 75 ms
+Testing local mem bw
+524288 threads, 256 local size, 10000000 iterations ==> 13400.332031 GB/s, elapsed time 1565 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13530.012695 GB/s, elapsed time 155 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13481.691406 GB/s, elapsed time 1400 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13573.799805 GB/s, elapsed time 309 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13486.507812 GB/s, elapsed time 1244 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13530.012695 GB/s, elapsed time 620 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13540.932617 GB/s, elapsed time 1239 ms
+Bandwidth: 13540.932617 GB/s
+===== pasada 9 de 15 - 12:49:04.46 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 512.000000 GB/s, elapsed time 8 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 819.200012 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 868.764099 GB/s, elapsed time 1471 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1789.378784 GB/s, elapsed time 1465 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3611.526855 GB/s, elapsed time 1488 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 5461.333496 GB/s, elapsed time 3 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7084.973145 GB/s, elapsed time 37 ms
+Testing local mem bw
+8192 threads, 256 local size, 320000000 iterations ==> 7108.989746 GB/s, elapsed time 1475 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 9362.286133 GB/s, elapsed time 7 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 9362.286133 GB/s, elapsed time 14 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10233.337891 GB/s, elapsed time 1537 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11500.510742 GB/s, elapsed time 1550 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12443.011719 GB/s, elapsed time 1559 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 13017.703125 GB/s, elapsed time 1611 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13303.338867 GB/s, elapsed time 1537 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13981.013672 GB/s, elapsed time 75 ms
+Testing local mem bw
+524288 threads, 256 local size, 10000000 iterations ==> 13391.775391 GB/s, elapsed time 1566 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13706.875977 GB/s, elapsed time 153 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13462.458984 GB/s, elapsed time 1402 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13400.332031 GB/s, elapsed time 313 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13497.358398 GB/s, elapsed time 1243 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13464.860352 GB/s, elapsed time 623 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13530.012695 GB/s, elapsed time 1240 ms
+Bandwidth: 13530.012695 GB/s
+===== pasada 10 de 15 - 12:49:25.75 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 455.111115 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 819.200012 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 870.539490 GB/s, elapsed time 1468 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 2048.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1797.969849 GB/s, elapsed time 1458 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3611.526855 GB/s, elapsed time 1488 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 5461.333496 GB/s, elapsed time 3 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7127.257324 GB/s, elapsed time 1508 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10226.683594 GB/s, elapsed time 1538 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 12192.744141 GB/s, elapsed time 43 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11500.510742 GB/s, elapsed time 1550 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12443.011719 GB/s, elapsed time 1559 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 12969.400391 GB/s, elapsed time 1617 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13268.807617 GB/s, elapsed time 1541 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13617.870117 GB/s, elapsed time 77 ms
+Testing local mem bw
+524288 threads, 256 local size, 9500000 iterations ==> 13398.079102 GB/s, elapsed time 1487 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13617.870117 GB/s, elapsed time 154 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13472.068359 GB/s, elapsed time 1401 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13573.799805 GB/s, elapsed time 309 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13530.012695 GB/s, elapsed time 1240 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13400.332031 GB/s, elapsed time 626 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13573.799805 GB/s, elapsed time 1236 ms
+Bandwidth: 13573.799805 GB/s
+===== pasada 11 de 15 - 12:49:46.98 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 455.111115 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 910.222229 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 868.173889 GB/s, elapsed time 1472 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 1638.400024 GB/s, elapsed time 5 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1793.050659 GB/s, elapsed time 1462 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3623.703369 GB/s, elapsed time 1483 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 5461.333496 GB/s, elapsed time 3 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 6553.600098 GB/s, elapsed time 5 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7084.973145 GB/s, elapsed time 37 ms
+Testing local mem bw
+8192 threads, 256 local size, 320000000 iterations ==> 7113.812988 GB/s, elapsed time 1474 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 9362.286133 GB/s, elapsed time 7 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10213.402344 GB/s, elapsed time 1540 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11507.935547 GB/s, elapsed time 1549 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12419.114258 GB/s, elapsed time 1562 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 13033.884766 GB/s, elapsed time 1609 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+262144 threads, 256 local size, 20000000 iterations ==> 13298.364258 GB/s, elapsed time 1577 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 14169.946289 GB/s, elapsed time 74 ms
+Testing local mem bw
+524288 threads, 256 local size, 10000000 iterations ==> 13426.069336 GB/s, elapsed time 1562 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13530.012695 GB/s, elapsed time 155 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13472.068359 GB/s, elapsed time 1401 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13486.507812 GB/s, elapsed time 311 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13530.012695 GB/s, elapsed time 1240 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13508.225586 GB/s, elapsed time 621 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13551.871094 GB/s, elapsed time 1238 ms
+Bandwidth: 13551.871094 GB/s
+===== pasada 12 de 15 - 12:50:08.29 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 455.111115 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 910.222229 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 869.946899 GB/s, elapsed time 1469 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1789.378784 GB/s, elapsed time 1465 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 2730.666748 GB/s, elapsed time 3 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3601.844482 GB/s, elapsed time 1492 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7103.704102 GB/s, elapsed time 1513 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10082.461914 GB/s, elapsed time 26 ms
+Testing local mem bw
+16384 threads, 256 local size, 228000000 iterations ==> 10213.402344 GB/s, elapsed time 1463 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11493.095703 GB/s, elapsed time 1551 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12427.070312 GB/s, elapsed time 1561 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 13017.703125 GB/s, elapsed time 1611 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13243.026367 GB/s, elapsed time 1544 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 14169.946289 GB/s, elapsed time 74 ms
+Testing local mem bw
+524288 threads, 256 local size, 10000000 iterations ==> 13408.900391 GB/s, elapsed time 1564 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13706.875977 GB/s, elapsed time 153 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13462.458984 GB/s, elapsed time 1402 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13573.799805 GB/s, elapsed time 309 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13508.225586 GB/s, elapsed time 1242 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13530.012695 GB/s, elapsed time 620 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13540.932617 GB/s, elapsed time 1239 ms
+Bandwidth: 13540.932617 GB/s
+===== pasada 13 de 15 - 12:50:29.55 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 512.000000 GB/s, elapsed time 8 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 910.222229 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 869.946899 GB/s, elapsed time 1469 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1793.050659 GB/s, elapsed time 1462 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 3276.800049 GB/s, elapsed time 5 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3542.486572 GB/s, elapsed time 37 ms
+Testing local mem bw
+4096 threads, 256 local size, 320000000 iterations ==> 3610.798828 GB/s, elapsed time 1452 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 5461.333496 GB/s, elapsed time 3 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 6553.600098 GB/s, elapsed time 5 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7122.534180 GB/s, elapsed time 1509 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10226.683594 GB/s, elapsed time 1538 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11478.294922 GB/s, elapsed time 1553 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12395.307617 GB/s, elapsed time 1565 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 12993.506836 GB/s, elapsed time 1614 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 12933.100586 GB/s, elapsed time 1581 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13981.013672 GB/s, elapsed time 75 ms
+Testing local mem bw
+524288 threads, 256 local size, 10000000 iterations ==> 13417.479492 GB/s, elapsed time 1563 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13617.870117 GB/s, elapsed time 154 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13491.328125 GB/s, elapsed time 1399 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13486.507812 GB/s, elapsed time 311 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13530.012695 GB/s, elapsed time 1240 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13421.772461 GB/s, elapsed time 625 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13551.871094 GB/s, elapsed time 1238 ms
+Bandwidth: 13551.871094 GB/s
+===== pasada 14 de 15 - 12:50:50.88 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 409.600006 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 819.200012 GB/s, elapsed time 10 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 868.764099 GB/s, elapsed time 1471 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 1365.333374 GB/s, elapsed time 3 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1771.243286 GB/s, elapsed time 37 ms
+Testing local mem bw
+2048 threads, 256 local size, 320000000 iterations ==> 1790.601074 GB/s, elapsed time 1464 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 2730.666748 GB/s, elapsed time 3 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 3276.800049 GB/s, elapsed time 5 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3613.955566 GB/s, elapsed time 1487 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7281.777832 GB/s, elapsed time 36 ms
+Testing local mem bw
+8192 threads, 256 local size, 328000000 iterations ==> 7089.646484 GB/s, elapsed time 1516 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10206.774414 GB/s, elapsed time 1541 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11500.510742 GB/s, elapsed time 1550 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 19 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12419.114258 GB/s, elapsed time 1562 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 14169.946289 GB/s, elapsed time 37 ms
+Testing local mem bw
+131072 threads, 256 local size, 40000000 iterations ==> 13009.627930 GB/s, elapsed time 1612 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13277.423828 GB/s, elapsed time 1540 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13981.013672 GB/s, elapsed time 75 ms
+Testing local mem bw
+524288 threads, 256 local size, 10000000 iterations ==> 13231.243164 GB/s, elapsed time 1585 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13617.870117 GB/s, elapsed time 154 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13125.429688 GB/s, elapsed time 1438 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13315.250977 GB/s, elapsed time 315 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13336.419922 GB/s, elapsed time 1258 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13294.149414 GB/s, elapsed time 631 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13357.656250 GB/s, elapsed time 1256 ms
+Bandwidth: 13357.656250 GB/s
+===== pasada 15 de 15 - 12:51:12.32 ===== 
+Using OpenCL platform index 0
+Using OpenCL device index 0
+Testing local memory bandwidth
+Using 262144 threads with local size 256
+clGetPlatformIDs returned 0. 1 platforms
+Platform 0: AMD Accelerated Parallel Processing
+clGetDeviceIDs returned 1 devices
+Device 0: gfx1201
+clCreateContext returned 0
+Max workgroup size for device: 256
+clCreateCommandQueue returned 0
+Testing local mem bw
+1024 threads, 256 local size, 500000 iterations ==> 292.571442 GB/s, elapsed time 7 ms
+Testing local mem bw
+1024 threads, 256 local size, 1000000 iterations ==> 512.000000 GB/s, elapsed time 8 ms
+Testing local mem bw
+1024 threads, 256 local size, 2000000 iterations ==> 910.222229 GB/s, elapsed time 9 ms
+Testing local mem bw
+1024 threads, 256 local size, 4000000 iterations ==> 862.315796 GB/s, elapsed time 19 ms
+Testing local mem bw
+1024 threads, 256 local size, 8000000 iterations ==> 862.315796 GB/s, elapsed time 38 ms
+Testing local mem bw
+1024 threads, 256 local size, 312000000 iterations ==> 872.918030 GB/s, elapsed time 1464 ms
+Testing local mem bw
+2048 threads, 256 local size, 500000 iterations ==> 2048.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+2048 threads, 256 local size, 1000000 iterations ==> 2048.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+2048 threads, 256 local size, 2000000 iterations ==> 1820.444458 GB/s, elapsed time 9 ms
+Testing local mem bw
+2048 threads, 256 local size, 4000000 iterations ==> 1820.444458 GB/s, elapsed time 18 ms
+Testing local mem bw
+2048 threads, 256 local size, 8000000 iterations ==> 1820.444458 GB/s, elapsed time 36 ms
+Testing local mem bw
+2048 threads, 256 local size, 328000000 iterations ==> 1813.074219 GB/s, elapsed time 1482 ms
+Testing local mem bw
+4096 threads, 256 local size, 500000 iterations ==> 4096.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+4096 threads, 256 local size, 1000000 iterations ==> 4096.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+4096 threads, 256 local size, 2000000 iterations ==> 3640.888916 GB/s, elapsed time 9 ms
+Testing local mem bw
+4096 threads, 256 local size, 4000000 iterations ==> 3640.888916 GB/s, elapsed time 18 ms
+Testing local mem bw
+4096 threads, 256 local size, 8000000 iterations ==> 3640.888916 GB/s, elapsed time 36 ms
+Testing local mem bw
+4096 threads, 256 local size, 328000000 iterations ==> 3616.387695 GB/s, elapsed time 1486 ms
+Testing local mem bw
+8192 threads, 256 local size, 500000 iterations ==> 8192.000000 GB/s, elapsed time 2 ms
+Testing local mem bw
+8192 threads, 256 local size, 1000000 iterations ==> 8192.000000 GB/s, elapsed time 4 ms
+Testing local mem bw
+8192 threads, 256 local size, 2000000 iterations ==> 7281.777832 GB/s, elapsed time 9 ms
+Testing local mem bw
+8192 threads, 256 local size, 4000000 iterations ==> 7281.777832 GB/s, elapsed time 18 ms
+Testing local mem bw
+8192 threads, 256 local size, 8000000 iterations ==> 7084.973145 GB/s, elapsed time 37 ms
+Testing local mem bw
+8192 threads, 256 local size, 320000000 iterations ==> 7118.642090 GB/s, elapsed time 1473 ms
+Testing local mem bw
+16384 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 3 ms
+Testing local mem bw
+16384 threads, 256 local size, 1000000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+16384 threads, 256 local size, 2000000 iterations ==> 10082.461914 GB/s, elapsed time 13 ms
+Testing local mem bw
+16384 threads, 256 local size, 4000000 iterations ==> 10485.759766 GB/s, elapsed time 25 ms
+Testing local mem bw
+16384 threads, 256 local size, 240000000 iterations ==> 10050.249023 GB/s, elapsed time 1565 ms
+Testing local mem bw
+32768 threads, 256 local size, 500000 iterations ==> 10922.666992 GB/s, elapsed time 6 ms
+Testing local mem bw
+32768 threads, 256 local size, 1000000 iterations ==> 11915.636719 GB/s, elapsed time 11 ms
+Testing local mem bw
+32768 threads, 256 local size, 2000000 iterations ==> 11915.636719 GB/s, elapsed time 22 ms
+Testing local mem bw
+32768 threads, 256 local size, 4000000 iterations ==> 11915.636719 GB/s, elapsed time 44 ms
+Testing local mem bw
+32768 threads, 256 local size, 136000000 iterations ==> 11289.291992 GB/s, elapsed time 1579 ms
+Testing local mem bw
+65536 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 10 ms
+Testing local mem bw
+65536 threads, 256 local size, 1000000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+65536 threads, 256 local size, 2000000 iterations ==> 13107.200195 GB/s, elapsed time 40 ms
+Testing local mem bw
+65536 threads, 256 local size, 74000000 iterations ==> 12285.406250 GB/s, elapsed time 1579 ms
+Testing local mem bw
+131072 threads, 256 local size, 500000 iterations ==> 13107.200195 GB/s, elapsed time 20 ms
+Testing local mem bw
+131072 threads, 256 local size, 1000000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+131072 threads, 256 local size, 39000000 iterations ==> 12731.775391 GB/s, elapsed time 1606 ms
+Testing local mem bw
+262144 threads, 256 local size, 500000 iterations ==> 13797.052734 GB/s, elapsed time 38 ms
+Testing local mem bw
+262144 threads, 256 local size, 19500000 iterations ==> 13015.424805 GB/s, elapsed time 1571 ms
+Testing local mem bw
+524288 threads, 256 local size, 500000 iterations ==> 13273.114258 GB/s, elapsed time 79 ms
+Testing local mem bw
+524288 threads, 256 local size, 9000000 iterations ==> 13125.429688 GB/s, elapsed time 1438 ms
+Testing local mem bw
+1048576 threads, 256 local size, 500000 iterations ==> 13357.656250 GB/s, elapsed time 157 ms
+Testing local mem bw
+1048576 threads, 256 local size, 4500000 iterations ==> 13245.170898 GB/s, elapsed time 1425 ms
+Testing local mem bw
+2097152 threads, 256 local size, 500000 iterations ==> 13231.243164 GB/s, elapsed time 317 ms
+Testing local mem bw
+2097152 threads, 256 local size, 2000000 iterations ==> 13231.243164 GB/s, elapsed time 1268 ms
+Testing local mem bw
+4194304 threads, 256 local size, 500000 iterations ==> 13273.114258 GB/s, elapsed time 632 ms
+Testing local mem bw
+4194304 threads, 256 local size, 1000000 iterations ==> 13241.685547 GB/s, elapsed time 1267 ms
+Bandwidth: 13245.170898 GB/s
