@@ -5,6 +5,7 @@ title: "RX 9070 XT (gfx1201) vs RX 7800 XT (gfx1101): GROMACS on ROCm"
 authors:
   - family-names: Cantero
     given-names: Bryan
+    orcid: "https://orcid.org/0009-0007-1744-562X"
 date-released: 2026-12-30
 url: "https://github.com/bryancantero/gfx1201-gromacs-investigation"
 license:
@@ -16,6 +17,7 @@ references:
     authors:
       - family-names: Cantero
         given-names: Bryan
+        orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
     url: "https://bryancantero.github.io/#atomicas"
@@ -24,6 +26,7 @@ references:
     authors:
       - family-names: Cantero
         given-names: Bryan
+        orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
     url: "https://bryancantero.github.io/#pme"
