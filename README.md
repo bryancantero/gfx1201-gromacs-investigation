@@ -70,5 +70,13 @@ File and folder names are in Spanish; result folders are named `<test>_<gpu>_<YY
 
 ## License
 
-Scripts, benchmarks and data: MIT (see [LICENSE](LICENSE)). The patches modify GROMACS source and are
-under the GROMACS license (LGPL-2.1).
+- Scripts, benchmarks, reports and data: MIT (see [LICENSE](LICENSE)).
+- `bench/cas-patch/` and `bench/fixedpoint-patch/` modify GROMACS source and are under the GROMACS license,
+  LGPL-2.1 (see [LICENSES/LGPL-2.1.txt](LICENSES/LGPL-2.1.txt)).
+- Third-party inputs keep their own licenses and are not covered by the MIT license above: `benchmark.py` and the
+  `.pdb` files in `bench/openmm-bench/` come from OpenMM, and the systems in `bench/inputs/` come from the GROMACS
+  water benchmark.
+
+## Citing
+
+See [CITATION.cff](CITATION.cff), or use "Cite this repository" on GitHub.
