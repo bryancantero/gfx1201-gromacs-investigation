@@ -22,9 +22,9 @@
   },
   "invocation": {
     "argv": [
-      "/home/bryan/Downloads/hw-bench-src/clpeak/build/clpeak",
+      "~/Downloads/hw-bench-src/clpeak/build/clpeak",
       "-o",
-      "/home/bryan/Documents/gromacs-bench/hw-bench/results_7800XT_20261204_1359/profile_peak/clpeak.json"
+      "~/gromacs-bench/hw-bench/results_7800XT_20261204_1359/profile_peak/clpeak.json"
     ],
     "target_time_us": 500000,
     "target_time_us_cpu": 2000000,

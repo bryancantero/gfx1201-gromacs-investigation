@@ -7,7 +7,7 @@
 ### cwsr
 1
 ### cmdline
-BOOT_IMAGE=/boot/vmlinuz-7.0.0-44-generic root=UUID=2e727d49-3581-444e-b047-b816c585fa9c ro quiet splash amdgpu.ppfeaturemask=0xfff7ffff crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+BOOT_IMAGE=/boot/vmlinuz-7.0.0-44-generic root=(omitido) ro quiet splash amdgpu.ppfeaturemask=0xfff7ffff crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
 ### dónde está cwsr
 ### holds
 libdrm-amdgpu1
@@ -43,12 +43,12 @@ Firmware info:
 ### potencia
 330000000
 ### amdgpu desde 2 dic 22:00 (todos los arranques)
-Dec 02 22:07:07 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
-Dec 02 22:07:08 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
-Dec 02 22:19:24 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
-Dec 02 22:19:25 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
-Dec 04 10:40:03 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
-Dec 04 10:40:04 bryan-B550M-K kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 02 22:07:07 bench-host kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 02 22:07:08 bench-host kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 02 22:19:24 bench-host kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 02 22:19:25 bench-host kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 04 10:40:03 bench-host kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
+Dec 04 10:40:04 bench-host kernel: amdgpu 0000:09:00.0: [drm] REG_WAIT timeout 1us * 150000 tries - optc401_disable_crtc line:235
 ### arranques
  -7 761f7bd7a7924e4e946a4d6914ef289e Wed 2026-12-02 18:43:03 -05 Wed 2026-12-02 19:59:36 -05
  -6 a7e006c82e67468ab56ad1770467ff39 Wed 2026-12-02 19:59:52 -05 Wed 2026-12-02 20:01:11 -05

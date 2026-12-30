@@ -1,12 +1,12 @@
           :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip-fixed
-Working dir:  /home/bryan/Documents/gromacs-bench/correlacion_gfx1101_20261204_1503/energia_water_pme_0048_mem_fija
+Executable:   ~/gromacs-hip-fixed/bin/gmx
+Data prefix:  ~/gromacs-hip-fixed
+Working dir:  ~/gromacs-bench/correlacion_gfx1101_20261204_1503/energia_water_pme_0048_mem_fija
 Command line:
-  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0048.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log
+  gmx mdrun -s ~/gromacs-bench/tprs/water_pme_0048.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -notunepme -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log
 
-Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0048.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Reading file ~/gromacs-bench/tprs/water_pme_0048.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
 Overriding nsteps with value passed on the command line: -1 steps
 Changing nstlist from 10 to 100, rlist from 1 to 1.173
 

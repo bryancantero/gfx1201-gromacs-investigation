@@ -29,4 +29,4 @@
    B CON espera r2                          bad_steps=0        bad_cells=0          diff_min=0
    (diff_min < 0 = faltaban sumas cuando el consumidor leyó)
 
-[1;36m[00:20:08] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/endk_9070_20261205_0019/resumen.txt ===[0m
+[1;36m[00:20:08] === Listo. Resumen en ~/gromacs-bench/endk_9070_20261205_0019/resumen.txt ===[0m

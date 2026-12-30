@@ -1,12 +1,12 @@
           :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip
-Working dir:  /home/bryan/Documents/gromacs-bench/nb_detalle_9070_20261204_2251/energias/r2
+Executable:   ~/gromacs-hip/bin/gmx
+Data prefix:  ~/gromacs-hip
+Working dir:  ~/gromacs-bench/nb_detalle_9070_20261204_2251/energias/r2
 Command line:
-  gmx mdrun -s /home/bryan/Documents/gromacs-bench/nb_detalle_9070_20261204_2251/energias/e.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme cpu -bonded auto -update cpu -nsteps 50000 -noconfout -cpt -1 -g md.log -e ener.edr
+  gmx mdrun -s ~/gromacs-bench/nb_detalle_9070_20261204_2251/energias/e.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme cpu -bonded auto -update cpu -nsteps 50000 -noconfout -cpt -1 -g md.log -e ener.edr
 
-Reading file /home/bryan/Documents/gromacs-bench/nb_detalle_9070_20261204_2251/energias/e.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Reading file ~/gromacs-bench/nb_detalle_9070_20261204_2251/energias/e.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
 Overriding nsteps with value passed on the command line: 50000 steps, 100 ps
 Changing nstlist from 10 to 100, rlist from 1 to 1.173
 

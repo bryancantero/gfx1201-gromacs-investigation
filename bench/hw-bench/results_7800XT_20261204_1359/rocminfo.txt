@@ -86,7 +86,7 @@ Agent 1
 Agent 2                  
 *******                  
   Name:                    gfx1101                            
-  Uuid:                    GPU-bcd4d5fbff6d1078               
+  Uuid:                    GPU-XX               
   Marketing Name:          AMD Radeon RX 7800 XT              
   Vendor Name:             AMD                                
   Feature:                 KERNEL_DISPATCH                    

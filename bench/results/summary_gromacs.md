@@ -5,127 +5,127 @@ Corridas OK: 2924 | fallidas: 50
 
 ## 1. Mejor configuración por sistema (mediana ns/día)
 
-| GPU | build | sistema | átomos | modo | HWQ | hilos | ns/día | CV % | W | ns/día por 100 W | Tj máx °C |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7800XT | fixed | water_pme_0003 | 3000 | all_gpu | default | 8 | 1565.8 | 0.6 | 110 | 1423.4 | 72 |
-| 7800XT | fixed | water_pme_0006 | 6000 | all_gpu | default | 8 | 1324.5 | 2.3 | 134 | 984.8 | 79 |
-| 7800XT | fixed | water_pme_0012 | 12000 | all_gpu | default | 8 | 986.1 | 0.8 | 146 | 675.4 | 82 |
-| 7800XT | fixed | water_pme_0024 | 24000 | all_gpu | default | 8 | 734.3 | 0.1 | 168 | 437.1 | 86 |
-| 7800XT | fixed | water_pme_0048 | 48000 | all_gpu | default | 8 | 500.7 | 0.2 | 211 | 237.3 | 96 |
-| 7800XT | fixed | water_pme_0096 | 96000 | all_gpu | default | 8 | 287.7 | 0.2 | 218 | 132.3 | 93 |
-| 7800XT | fixed | water_pme_0192 | 192000 | all_gpu | default | 8 | 148.2 | 0.2 | 208 | 71.2 | 92 |
-| 7800XT | fixed | water_pme_0384 | 384000 | all_gpu | default | 8 | 70.0 | 0.2 | 197 | 35.6 | 90 |
-| 7800XT | fixed | water_pme_0768 | 768000 | all_gpu | default | 8 | 35.2 | 0.0 | 212 | 16.6 | 96 |
-| 7800XT | fixed | water_pme_1536 | 1536000 | all_gpu | default | 8 | 16.7 | 0.1 | 192 | 8.7 | 92 |
-| 7800XT | fixed | water_rf_0003 | 3000 | all_gpu | default | 8 | 2212.0 | 0.1 | 100 | 2212.0 | 69 |
-| 7800XT | fixed | water_rf_0048 | 48000 | all_gpu | default | 8 | 560.9 | 1.3 | 158 | 355.0 | 92 |
-| 7800XT | fixed | water_rf_0384 | 384000 | all_gpu | default | 8 | 75.9 | 0.2 | 116 | 65.4 | 75 |
-| 7800XT | fixed | benchSNC | 3363 | upd_cpu | default | 8 | 767.7 | 3.6 | 88 | 872.4 | 71 |
-| 7800XT | fixed | benchBNC | 43952 | upd_cpu | default | 8 | 181.0 | 1.1 | 104 | 173.2 | 73 |
-| 7800XT | fixed | benchMEM | 81743 | upd_cpu | default | 8 | 184.9 | 0.9 | 128 | 144.5 | 78 |
-| 7800XT | fixed | benchRIB | 2037824 | upd_cpu | default | 8 | 8.5 | 0.3 | 82 | 10.4 | 69 |
-| 7800XT | hip-default | water_pme_0001.5 | 1533 | all_gpu | 8 | 8 | 1665.0 | 0.3 | 90 | 1860.3 | 69 |
-| 7800XT | hip-default | water_pme_0003 | 3000 | all_gpu | 8 | 8 | 1649.6 | 0.1 | 113 | 1459.9 | 72 |
-| 7800XT | hip-default | water_pme_0006 | 6000 | all_gpu | default | 8 | 1328.6 | 0.3 | 128 | 1037.9 | 74 |
-| 7800XT | hip-default | water_pme_0012 | 12000 | all_gpu | default | 8 | 1006.2 | 0.1 | 144 | 698.7 | 81 |
-| 7800XT | hip-default | water_pme_0024 | 24000 | all_gpu | 4 | 8 | 744.3 | 0.3 | 170 | 437.8 | 88 |
-| 7800XT | hip-default | water_pme_0048 | 48000 | all_gpu | default | 8 | 505.3 | 0.2 | 211 | 239.5 | 98 |
-| 7800XT | hip-default | water_pme_0096 | 96000 | all_gpu | 8 | 8 | 287.6 | 0.3 | 212 | 136.0 | 93 |
-| 7800XT | hip-default | water_pme_0192 | 192000 | all_gpu | 4 | 8 | 149.7 | 0.2 | 208 | 71.8 | 93 |
-| 7800XT | hip-default | water_pme_0384 | 384000 | all_gpu | 8 | 8 | 71.0 | 0.2 | 204 | 34.8 | 91 |
-| 7800XT | hip-default | water_pme_0768 | 768000 | all_gpu | 8 | 16 | 34.8 | 0.0 | 201 | 17.3 | 91 |
-| 7800XT | hip-default | water_pme_1536 | 1536000 | all_gpu | 8 | 16 | 17.0 | 0.2 | 197 | 8.6 | 93 |
-| 7800XT | hip-default | water_pme_3072 | 3072000 | all_gpu | 8 | 16 | 8.0 | 0.0 | 192 | 4.2 | 92 |
-| 7800XT | hip-default | water_rf_0003 | 3000 | all_gpu | default | 8 | 2221.7 | 0.8 | 102 | 2178.1 | 71 |
-| 7800XT | hip-default | water_rf_0048 | 48000 | all_gpu | default | 8 | 578.2 | 0.4 | 162 | 355.8 | 88 |
-| 7800XT | hip-default | water_rf_0384 | 384000 | all_gpu | 8 | 16 | 82.4 | 0.8 | 150 | 55.1 | 83 |
-| 7800XT | hip-default | water_rf_1536 | 1536000 | all_gpu | 8 | 16 | 20.1 | 0.2 | 142 | 14.2 | 85 |
-| 7800XT | hip-default | benchSNC | 3363 | upd_cpu | 8 | 8 | 796.0 | 2.2 | 87 | 914.9 | 70 |
-| 7800XT | hip-default | benchBNC | 43952 | upd_cpu | 8 | 8 | 205.2 | 0.7 | 167 | 122.9 | 83 |
-| 7800XT | hip-default | benchMEM | 81743 | upd_cpu | 8 | 8 | 200.3 | 0.2 | 176 | 113.5 | 84 |
-| 7800XT | hip-default | benchRIB | 2037824 | upd_cpu | 8 | 8 | 8.9 | 0.4 | 110 | 8.1 | 76 |
-| 7800XT | hip-default | benchPEP-h | 12495503 | all_gpu | 1 | 16 | 1.5 | 0.3 | 194 | 0.8 | 92 |
-| 7800XT | no-unsafe | water_pme_0001.5 | 1533 | all_gpu | default | 8 | 1608.2 | 1.4 | 100 | 1600.2 | 65 |
-| 7800XT | no-unsafe | water_pme_0003 | 3000 | all_gpu | default | 8 | 1442.5 | 0.9 | 126 | 1140.3 | 78 |
-| 7800XT | no-unsafe | water_pme_0006 | 6000 | all_gpu | 2 | 8 | 1211.0 | 2.9 | 148 | 821.0 | 82 |
-| 7800XT | no-unsafe | water_pme_0012 | 12000 | all_gpu | default | 8 | 875.2 | 0.1 | 155 | 564.6 | 84 |
-| 7800XT | no-unsafe | water_pme_0024 | 24000 | all_gpu | default | 8 | 628.5 | 0.2 | 174 | 362.3 | 87 |
-| 7800XT | no-unsafe | water_pme_0048 | 48000 | all_gpu | default | 8 | 418.2 | 0.3 | 211 | 198.2 | 92 |
-| 7800XT | no-unsafe | water_pme_0096 | 96000 | all_gpu | default | 8 | 235.6 | 0.0 | 211 | 111.7 | 91 |
-| 7800XT | no-unsafe | water_pme_0192 | 192000 | all_gpu | default | 8 | 120.9 | 0.7 | 210 | 57.6 | 91 |
-| 7800XT | no-unsafe | water_pme_0384 | 384000 | all_gpu | default | 8 | 56.5 | 0.1 | 200 | 28.3 | 89 |
-| 7800XT | no-unsafe | water_pme_0768 | 768000 | all_gpu | default | 8 | 27.8 | 0.0 | 194 | 14.4 | 89 |
-| 7800XT | no-unsafe | water_pme_1536 | 1536000 | all_gpu | default | 8 | 13.5 | 0.2 | 197 | 6.8 | 89 |
-| 7800XT | no-unsafe | water_rf_0003 | 3000 | all_gpu | default | 8 | 1758.4 | 0.6 | 112 | 1570.0 | 71 |
-| 7800XT | no-unsafe | water_rf_0048 | 48000 | all_gpu | default | 8 | 508.0 | 1.3 | 160 | 318.5 | 84 |
-| 7800XT | no-unsafe | water_rf_0384 | 384000 | all_gpu | default | 8 | 71.3 | 0.7 | 124 | 57.3 | 76 |
-| 7800XT | no-unsafe | benchSNC | 3363 | upd_cpu | 2 | 8 | 744.9 | 0.3 | 102 | 733.8 | 74 |
-| 7800XT | no-unsafe | benchBNC | 43952 | bonded_cpu | 2 | 8 | 181.0 | 0.3 | 140 | 128.9 | 77 |
-| 7800XT | no-unsafe | benchMEM | 81743 | bonded_cpu | default | 8 | 178.6 | 1.2 | 174 | 102.3 | 83 |
-| 7800XT | no-unsafe | benchRIB | 2037824 | upd_cpu | default | 8 | 7.6 | 0.2 | 86 | 8.8 | 64 |
-| 9070XT | cas | water_pme_0001.5 | 1533 | all_gpu | 2 | 8 | 770.2 | 1.8 | 124 | 621.2 | 66 |
-| 9070XT | cas | water_pme_0003 | 3000 | nb_only | 1 | 8 | 659.9 | 0.0 | 129 | 511.6 | 68 |
-| 9070XT | cas | water_pme_0006 | 6000 | nb_only | 2 | 8 | 794.2 | 0.3 | 160 | 494.8 | 74 |
-| 9070XT | cas | water_pme_0012 | 12000 | all_gpu | 2 | 8 | 709.4 | 0.1 | 224 | 316.7 | 83 |
-| 9070XT | cas | water_pme_0024 | 24000 | all_gpu | 2 | 8 | 517.8 | 0.3 | 252 | 205.1 | 87 |
-| 9070XT | cas | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 315.3 | 0.2 | 272 | 115.9 | 90 |
-| 9070XT | cas | water_pme_0096 | 96000 | all_gpu | 2 | 8 | 173.2 | 0.1 | 280 | 61.8 | 92 |
-| 9070XT | cas | water_pme_0192 | 192000 | all_gpu | 2 | 8 | 97.8 | 0.0 | 270 | 36.2 | 93 |
-| 9070XT | cas | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 47.7 | 0.1 | 242 | 19.7 | 87 |
-| 9070XT | cas | water_pme_0768 | 768000 | all_gpu | 2 | 8 | 23.5 | 0.0 | 286 | 8.2 | 94 |
-| 9070XT | cas | water_pme_1536 | 1536000 | sep_pme | 1 | 8 | 12.4 | 0.4 | 270 | 4.6 | 100 |
-| 9070XT | cas | water_pme_3072 | 3072000 | all_gpu | 2 | 8 | 5.7 | 0.1 | 279 | 2.1 | 100 |
-| 9070XT | cas | water_rf_0003 | 3000 | all_gpu | 2 | 8 | 660.8 | 0.4 | 142 | 463.7 | 69 |
-| 9070XT | cas | water_rf_0048 | 48000 | all_gpu | 8 | 8 | 548.2 | 0.2 | 262 | 209.2 | 91 |
-| 9070XT | cas | water_rf_0384 | 384000 | all_gpu | 8 | 8 | 85.7 | 0.1 | 168 | 51.0 | 81 |
-| 9070XT | cas | water_rf_1536 | 1536000 | all_gpu | 8 | 8 | 21.6 | 0.2 | 222 | 9.7 | 101 |
-| 9070XT | cas | benchSNC | 3363 | upd_cpu | 2 | 8 | 435.7 | 0.6 | 146 | 299.5 | 70 |
-| 9070XT | cas | benchBNC | 43952 | bonded_cpu | 2 | 8 | 176.6 | 0.2 | 176 | 100.1 | 77 |
-| 9070XT | cas | benchMEM | 81743 | bonded_cpu | 1 | 8 | 158.5 | 0.5 | 198 | 80.2 | 80 |
-| 9070XT | cas | benchRIB | 2037824 | bonded_cpu | 1 | 8 | 8.0 | 0.2 | 96 | 8.3 | 64 |
-| 9070XT | cas | benchPEP-h | 12495503 | all_gpu | 8 | 8 | 1.3 | 0.0 | 262 | 0.5 | 105 |
-| 9070XT | cas-all | water_pme_0006 | 6000 | all_gpu | 2 | 8 | 780.9 | 0.1 | 188 | 414.3 | 77 |
-| 9070XT | cas-all | water_pme_0012 | 12000 | all_gpu | 2 | 8 | 710.2 | 0.1 | 224 | 317.1 | 83 |
-| 9070XT | cas-all | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 314.7 | 0.3 | 271 | 116.1 | 91 |
-| 9070XT | cas-all | water_pme_0192 | 192000 | all_gpu | 2 | 8 | 98.3 | 0.1 | 294 | 33.4 | 94 |
-| 9070XT | cas-all | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 47.2 | 0.1 | 242 | 19.5 | 87 |
-| 9070XT | cas-all | water_pme_1536 | 1536000 | all_gpu | 2 | 8 | 11.8 | 0.0 | 282 | 4.2 | 99 |
-| 9070XT | fixed | water_pme_0001.5 | 1533 | all_gpu | 2 | 8 | 618.1 | 30.7 | 119 | 519.4 | 66 |
-| 9070XT | fixed | water_pme_0003 | 3000 | nb_only | 1 | 8 | 665.3 | 0.1 | 137 | 485.6 | 69 |
-| 9070XT | fixed | water_pme_0006 | 6000 | all_gpu | 2 | 8 | 885.7 | 0.2 | 187 | 473.6 | 77 |
-| 9070XT | fixed | water_pme_0012 | 12000 | all_gpu | 2 | 8 | 891.2 | 0.2 | 230 | 386.7 | 85 |
-| 9070XT | fixed | water_pme_0024 | 24000 | all_gpu | 2 | 8 | 775.4 | 0.3 | 289 | 268.3 | 95 |
-| 9070XT | fixed | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 543.7 | 0.1 | 326 | 166.8 | 101 |
-| 9070XT | fixed | water_pme_0096 | 96000 | all_gpu | 2 | 8 | 338.4 | 0.1 | 326 | 103.8 | 103 |
-| 9070XT | fixed | water_pme_0192 | 192000 | all_gpu | 2 | 8 | 184.1 | 0.3 | 318 | 57.8 | 102 |
-| 9070XT | fixed | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 90.4 | 1.9 | 308 | 29.4 | 101 |
-| 9070XT | fixed | water_pme_0768 | 768000 | all_gpu | 2 | 8 | 45.2 | 1.8 | 302 | 15.0 | 103 |
-| 9070XT | fixed | water_pme_1536 | 1536000 | all_gpu | 2 | 8 | 22.3 | 0.7 | 297 | 7.5 | 102 |
-| 9070XT | fixed | water_pme_3072 | 3072000 | all_gpu | 2 | 8 | 10.6 | 0.7 | 288 | 3.7 | 99 |
-| 9070XT | fixed | water_rf_0003 | 3000 | all_gpu | 2 | 8 | 604.7 | 13.3 | 134 | 449.6 | 70 |
-| 9070XT | fixed | water_rf_0048 | 48000 | all_gpu | 8 | 8 | 544.0 | 0.3 | 260 | 209.2 | 92 |
-| 9070XT | fixed | water_rf_0384 | 384000 | all_gpu | 8 | 8 | 81.3 | 6.4 | 173 | 47.0 | 88 |
-| 9070XT | fixed | water_rf_1536 | 1536000 | all_gpu | 2 | 8 | 21.1 | 2.6 | 226 | 9.3 | 101 |
-| 9070XT | fixed | benchSNC | 3363 | bonded_cpu | 2 | 8 | 433.0 | 0.1 | 132 | 329.3 | 70 |
-| 9070XT | fixed | benchBNC | 43952 | bonded_cpu | 2 | 8 | 190.4 | 0.5 | 114 | 166.3 | 70 |
-| 9070XT | fixed | benchMEM | 81743 | bonded_cpu | 1 | 8 | 192.7 | 0.6 | 161 | 119.7 | 77 |
-| 9070XT | fixed | benchRIB | 2037824 | upd_cpu | 2 | 8 | 8.7 | 0.0 | 97 | 9.0 | 63 |
-| 9070XT | fixed | benchPEP-h | 12495503 | all_gpu | 1 | 8 | 2.0 | 0.2 | 286 | 0.7 | 104 |
-| 9070XT | fixed-fw97 | water_pme_0001.5 | 1533 | all_gpu | 2 | 8 | 484.3 | 0.2 | 106 | 456.9 | 65 |
-| 9070XT | fixed-fw97 | water_pme_0003 | 3000 | all_gpu | 2 | 8 | 660.7 | 0.0 | 143 | 462.0 | 62 |
-| 9070XT | fixed-fw97 | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 528.1 | 0.0 | 249 | 212.1 | 78 |
-| 9070XT | fixed-fw97 | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 87.7 | 0.0 | 238 | 36.9 | 79 |
-| 9070XT | fixed-fw97 | benchSNC | 3363 | upd_cpu | 2 | 8 | 371.3 | 0.8 | 122 | 303.1 | 65 |
-| 9070XT | fixed-fw97 | benchBNC | 43952 | upd_cpu | 2 | 8 | 185.0 | 0.5 | 138 | 133.5 | 64 |
-| 9070XT | fixed-fw97 | benchMEM | 81743 | upd_cpu | 2 | 8 | 167.4 | 0.4 | 166 | 100.8 | 65 |
-| 9070XT | fixed-fw97 | benchRIB | 2037824 | upd_cpu | 2 | 8 | 8.0 | 0.1 | 74 | 10.9 | 60 |
-| 9070XT | hip-default | water_pme_0003 | 3000 | all_gpu | 2 | 8 | 685.2 | 3.9 | 145 | 472.5 | 63 |
-| 9070XT | hip-default | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 150.2 | 0.1 | 184 | 81.6 | 67 |
-| 9070XT | hip-default | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 21.5 | 0.1 | 181 | 11.9 | 68 |
-| 9070XT | hip-default | benchSNC | 3363 | upd_cpu | 2 | 8 | 385.0 | 0.2 | 123 | 313.0 | 64 |
-| 9070XT | hip-default | benchBNC | 43952 | upd_cpu | 2 | 8 | 101.2 | 0.2 | 165 | 61.4 | 65 |
-| 9070XT | hip-default | benchMEM | 81743 | upd_cpu | 2 | 8 | 77.2 | 0.1 | 162 | 47.7 | 65 |
-| 9070XT | hip-default | benchRIB | 2037824 | upd_cpu | 2 | 8 | 5.0 | 0.0 | 105 | 4.8 | 63 |
+| GPU | build | sistema | átomos | modo | HWQ | hilos | ns/día | CV % | W | ns/día por 100 W |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 7800XT | fixed | water_pme_0003 | 3000 | all_gpu | default | 8 | 1565.8 | 0.6 | 110 | 1423.4 |
+| 7800XT | fixed | water_pme_0006 | 6000 | all_gpu | default | 8 | 1324.5 | 2.3 | 134 | 984.8 |
+| 7800XT | fixed | water_pme_0012 | 12000 | all_gpu | default | 8 | 986.1 | 0.8 | 146 | 675.4 |
+| 7800XT | fixed | water_pme_0024 | 24000 | all_gpu | default | 8 | 734.3 | 0.1 | 168 | 437.1 |
+| 7800XT | fixed | water_pme_0048 | 48000 | all_gpu | default | 8 | 500.7 | 0.2 | 211 | 237.3 |
+| 7800XT | fixed | water_pme_0096 | 96000 | all_gpu | default | 8 | 287.7 | 0.2 | 218 | 132.3 |
+| 7800XT | fixed | water_pme_0192 | 192000 | all_gpu | default | 8 | 148.2 | 0.2 | 208 | 71.2 |
+| 7800XT | fixed | water_pme_0384 | 384000 | all_gpu | default | 8 | 70.0 | 0.2 | 197 | 35.6 |
+| 7800XT | fixed | water_pme_0768 | 768000 | all_gpu | default | 8 | 35.2 | 0.0 | 212 | 16.6 |
+| 7800XT | fixed | water_pme_1536 | 1536000 | all_gpu | default | 8 | 16.7 | 0.1 | 192 | 8.7 |
+| 7800XT | fixed | water_rf_0003 | 3000 | all_gpu | default | 8 | 2212.0 | 0.1 | 100 | 2212.0 |
+| 7800XT | fixed | water_rf_0048 | 48000 | all_gpu | default | 8 | 560.9 | 1.3 | 158 | 355.0 |
+| 7800XT | fixed | water_rf_0384 | 384000 | all_gpu | default | 8 | 75.9 | 0.2 | 116 | 65.4 |
+| 7800XT | fixed | benchSNC | 3363 | upd_cpu | default | 8 | 767.7 | 3.6 | 88 | 872.4 |
+| 7800XT | fixed | benchBNC | 43952 | upd_cpu | default | 8 | 181.0 | 1.1 | 104 | 173.2 |
+| 7800XT | fixed | benchMEM | 81743 | upd_cpu | default | 8 | 184.9 | 0.9 | 128 | 144.5 |
+| 7800XT | fixed | benchRIB | 2037824 | upd_cpu | default | 8 | 8.5 | 0.3 | 82 | 10.4 |
+| 7800XT | hip-default | water_pme_0001.5 | 1533 | all_gpu | 8 | 8 | 1665.0 | 0.3 | 90 | 1860.3 |
+| 7800XT | hip-default | water_pme_0003 | 3000 | all_gpu | 8 | 8 | 1649.6 | 0.1 | 113 | 1459.9 |
+| 7800XT | hip-default | water_pme_0006 | 6000 | all_gpu | default | 8 | 1328.6 | 0.3 | 128 | 1037.9 |
+| 7800XT | hip-default | water_pme_0012 | 12000 | all_gpu | default | 8 | 1006.2 | 0.1 | 144 | 698.7 |
+| 7800XT | hip-default | water_pme_0024 | 24000 | all_gpu | 4 | 8 | 744.3 | 0.3 | 170 | 437.8 |
+| 7800XT | hip-default | water_pme_0048 | 48000 | all_gpu | default | 8 | 505.3 | 0.2 | 211 | 239.5 |
+| 7800XT | hip-default | water_pme_0096 | 96000 | all_gpu | 8 | 8 | 287.6 | 0.3 | 212 | 136.0 |
+| 7800XT | hip-default | water_pme_0192 | 192000 | all_gpu | 4 | 8 | 149.7 | 0.2 | 208 | 71.8 |
+| 7800XT | hip-default | water_pme_0384 | 384000 | all_gpu | 8 | 8 | 71.0 | 0.2 | 204 | 34.8 |
+| 7800XT | hip-default | water_pme_0768 | 768000 | all_gpu | 8 | 16 | 34.8 | 0.0 | 201 | 17.3 |
+| 7800XT | hip-default | water_pme_1536 | 1536000 | all_gpu | 8 | 16 | 17.0 | 0.2 | 197 | 8.6 |
+| 7800XT | hip-default | water_pme_3072 | 3072000 | all_gpu | 8 | 16 | 8.0 | 0.0 | 192 | 4.2 |
+| 7800XT | hip-default | water_rf_0003 | 3000 | all_gpu | default | 8 | 2221.7 | 0.8 | 102 | 2178.1 |
+| 7800XT | hip-default | water_rf_0048 | 48000 | all_gpu | default | 8 | 578.2 | 0.4 | 162 | 355.8 |
+| 7800XT | hip-default | water_rf_0384 | 384000 | all_gpu | 8 | 16 | 82.4 | 0.8 | 150 | 55.1 |
+| 7800XT | hip-default | water_rf_1536 | 1536000 | all_gpu | 8 | 16 | 20.1 | 0.2 | 142 | 14.2 |
+| 7800XT | hip-default | benchSNC | 3363 | upd_cpu | 8 | 8 | 796.0 | 2.2 | 87 | 914.9 |
+| 7800XT | hip-default | benchBNC | 43952 | upd_cpu | 8 | 8 | 205.2 | 0.7 | 167 | 122.9 |
+| 7800XT | hip-default | benchMEM | 81743 | upd_cpu | 8 | 8 | 200.3 | 0.2 | 176 | 113.5 |
+| 7800XT | hip-default | benchRIB | 2037824 | upd_cpu | 8 | 8 | 8.9 | 0.4 | 110 | 8.1 |
+| 7800XT | hip-default | benchPEP-h | 12495503 | all_gpu | 1 | 16 | 1.5 | 0.3 | 194 | 0.8 |
+| 7800XT | no-unsafe | water_pme_0001.5 | 1533 | all_gpu | default | 8 | 1608.2 | 1.4 | 100 | 1600.2 |
+| 7800XT | no-unsafe | water_pme_0003 | 3000 | all_gpu | default | 8 | 1442.5 | 0.9 | 126 | 1140.3 |
+| 7800XT | no-unsafe | water_pme_0006 | 6000 | all_gpu | 2 | 8 | 1211.0 | 2.9 | 148 | 821.0 |
+| 7800XT | no-unsafe | water_pme_0012 | 12000 | all_gpu | default | 8 | 875.2 | 0.1 | 155 | 564.6 |
+| 7800XT | no-unsafe | water_pme_0024 | 24000 | all_gpu | default | 8 | 628.5 | 0.2 | 174 | 362.3 |
+| 7800XT | no-unsafe | water_pme_0048 | 48000 | all_gpu | default | 8 | 418.2 | 0.3 | 211 | 198.2 |
+| 7800XT | no-unsafe | water_pme_0096 | 96000 | all_gpu | default | 8 | 235.6 | 0.0 | 211 | 111.7 |
+| 7800XT | no-unsafe | water_pme_0192 | 192000 | all_gpu | default | 8 | 120.9 | 0.7 | 210 | 57.6 |
+| 7800XT | no-unsafe | water_pme_0384 | 384000 | all_gpu | default | 8 | 56.5 | 0.1 | 200 | 28.3 |
+| 7800XT | no-unsafe | water_pme_0768 | 768000 | all_gpu | default | 8 | 27.8 | 0.0 | 194 | 14.4 |
+| 7800XT | no-unsafe | water_pme_1536 | 1536000 | all_gpu | default | 8 | 13.5 | 0.2 | 197 | 6.8 |
+| 7800XT | no-unsafe | water_rf_0003 | 3000 | all_gpu | default | 8 | 1758.4 | 0.6 | 112 | 1570.0 |
+| 7800XT | no-unsafe | water_rf_0048 | 48000 | all_gpu | default | 8 | 508.0 | 1.3 | 160 | 318.5 |
+| 7800XT | no-unsafe | water_rf_0384 | 384000 | all_gpu | default | 8 | 71.3 | 0.7 | 124 | 57.3 |
+| 7800XT | no-unsafe | benchSNC | 3363 | upd_cpu | 2 | 8 | 744.9 | 0.3 | 102 | 733.8 |
+| 7800XT | no-unsafe | benchBNC | 43952 | bonded_cpu | 2 | 8 | 181.0 | 0.3 | 140 | 128.9 |
+| 7800XT | no-unsafe | benchMEM | 81743 | bonded_cpu | default | 8 | 178.6 | 1.2 | 174 | 102.3 |
+| 7800XT | no-unsafe | benchRIB | 2037824 | upd_cpu | default | 8 | 7.6 | 0.2 | 86 | 8.8 |
+| 9070XT | cas | water_pme_0001.5 | 1533 | all_gpu | 2 | 8 | 770.2 | 1.8 | 124 | 621.2 |
+| 9070XT | cas | water_pme_0003 | 3000 | nb_only | 1 | 8 | 659.9 | 0.0 | 129 | 511.6 |
+| 9070XT | cas | water_pme_0006 | 6000 | nb_only | 2 | 8 | 794.2 | 0.3 | 160 | 494.8 |
+| 9070XT | cas | water_pme_0012 | 12000 | all_gpu | 2 | 8 | 709.4 | 0.1 | 224 | 316.7 |
+| 9070XT | cas | water_pme_0024 | 24000 | all_gpu | 2 | 8 | 517.8 | 0.3 | 252 | 205.1 |
+| 9070XT | cas | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 315.3 | 0.2 | 272 | 115.9 |
+| 9070XT | cas | water_pme_0096 | 96000 | all_gpu | 2 | 8 | 173.2 | 0.1 | 280 | 61.8 |
+| 9070XT | cas | water_pme_0192 | 192000 | all_gpu | 2 | 8 | 97.8 | 0.0 | 270 | 36.2 |
+| 9070XT | cas | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 47.7 | 0.1 | 242 | 19.7 |
+| 9070XT | cas | water_pme_0768 | 768000 | all_gpu | 2 | 8 | 23.5 | 0.0 | 286 | 8.2 |
+| 9070XT | cas | water_pme_1536 | 1536000 | sep_pme | 1 | 8 | 12.4 | 0.4 | 270 | 4.6 |
+| 9070XT | cas | water_pme_3072 | 3072000 | all_gpu | 2 | 8 | 5.7 | 0.1 | 279 | 2.1 |
+| 9070XT | cas | water_rf_0003 | 3000 | all_gpu | 2 | 8 | 660.8 | 0.4 | 142 | 463.7 |
+| 9070XT | cas | water_rf_0048 | 48000 | all_gpu | 8 | 8 | 548.2 | 0.2 | 262 | 209.2 |
+| 9070XT | cas | water_rf_0384 | 384000 | all_gpu | 8 | 8 | 85.7 | 0.1 | 168 | 51.0 |
+| 9070XT | cas | water_rf_1536 | 1536000 | all_gpu | 8 | 8 | 21.6 | 0.2 | 222 | 9.7 |
+| 9070XT | cas | benchSNC | 3363 | upd_cpu | 2 | 8 | 435.7 | 0.6 | 146 | 299.5 |
+| 9070XT | cas | benchBNC | 43952 | bonded_cpu | 2 | 8 | 176.6 | 0.2 | 176 | 100.1 |
+| 9070XT | cas | benchMEM | 81743 | bonded_cpu | 1 | 8 | 158.5 | 0.5 | 198 | 80.2 |
+| 9070XT | cas | benchRIB | 2037824 | bonded_cpu | 1 | 8 | 8.0 | 0.2 | 96 | 8.3 |
+| 9070XT | cas | benchPEP-h | 12495503 | all_gpu | 8 | 8 | 1.3 | 0.0 | 262 | 0.5 |
+| 9070XT | cas-all | water_pme_0006 | 6000 | all_gpu | 2 | 8 | 780.9 | 0.1 | 188 | 414.3 |
+| 9070XT | cas-all | water_pme_0012 | 12000 | all_gpu | 2 | 8 | 710.2 | 0.1 | 224 | 317.1 |
+| 9070XT | cas-all | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 314.7 | 0.3 | 271 | 116.1 |
+| 9070XT | cas-all | water_pme_0192 | 192000 | all_gpu | 2 | 8 | 98.3 | 0.1 | 294 | 33.4 |
+| 9070XT | cas-all | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 47.2 | 0.1 | 242 | 19.5 |
+| 9070XT | cas-all | water_pme_1536 | 1536000 | all_gpu | 2 | 8 | 11.8 | 0.0 | 282 | 4.2 |
+| 9070XT | fixed | water_pme_0001.5 | 1533 | all_gpu | 2 | 8 | 618.1 | 30.7 | 119 | 519.4 |
+| 9070XT | fixed | water_pme_0003 | 3000 | nb_only | 1 | 8 | 665.3 | 0.1 | 137 | 485.6 |
+| 9070XT | fixed | water_pme_0006 | 6000 | all_gpu | 2 | 8 | 885.7 | 0.2 | 187 | 473.6 |
+| 9070XT | fixed | water_pme_0012 | 12000 | all_gpu | 2 | 8 | 891.2 | 0.2 | 230 | 386.7 |
+| 9070XT | fixed | water_pme_0024 | 24000 | all_gpu | 2 | 8 | 775.4 | 0.3 | 289 | 268.3 |
+| 9070XT | fixed | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 543.7 | 0.1 | 326 | 166.8 |
+| 9070XT | fixed | water_pme_0096 | 96000 | all_gpu | 2 | 8 | 338.4 | 0.1 | 326 | 103.8 |
+| 9070XT | fixed | water_pme_0192 | 192000 | all_gpu | 2 | 8 | 184.1 | 0.3 | 318 | 57.8 |
+| 9070XT | fixed | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 90.4 | 1.9 | 308 | 29.4 |
+| 9070XT | fixed | water_pme_0768 | 768000 | all_gpu | 2 | 8 | 45.2 | 1.8 | 302 | 15.0 |
+| 9070XT | fixed | water_pme_1536 | 1536000 | all_gpu | 2 | 8 | 22.3 | 0.7 | 297 | 7.5 |
+| 9070XT | fixed | water_pme_3072 | 3072000 | all_gpu | 2 | 8 | 10.6 | 0.7 | 288 | 3.7 |
+| 9070XT | fixed | water_rf_0003 | 3000 | all_gpu | 2 | 8 | 604.7 | 13.3 | 134 | 449.6 |
+| 9070XT | fixed | water_rf_0048 | 48000 | all_gpu | 8 | 8 | 544.0 | 0.3 | 260 | 209.2 |
+| 9070XT | fixed | water_rf_0384 | 384000 | all_gpu | 8 | 8 | 81.3 | 6.4 | 173 | 47.0 |
+| 9070XT | fixed | water_rf_1536 | 1536000 | all_gpu | 2 | 8 | 21.1 | 2.6 | 226 | 9.3 |
+| 9070XT | fixed | benchSNC | 3363 | bonded_cpu | 2 | 8 | 433.0 | 0.1 | 132 | 329.3 |
+| 9070XT | fixed | benchBNC | 43952 | bonded_cpu | 2 | 8 | 190.4 | 0.5 | 114 | 166.3 |
+| 9070XT | fixed | benchMEM | 81743 | bonded_cpu | 1 | 8 | 192.7 | 0.6 | 161 | 119.7 |
+| 9070XT | fixed | benchRIB | 2037824 | upd_cpu | 2 | 8 | 8.7 | 0.0 | 97 | 9.0 |
+| 9070XT | fixed | benchPEP-h | 12495503 | all_gpu | 1 | 8 | 2.0 | 0.2 | 286 | 0.7 |
+| 9070XT | fixed-fw97 | water_pme_0001.5 | 1533 | all_gpu | 2 | 8 | 484.3 | 0.2 | 106 | 456.9 |
+| 9070XT | fixed-fw97 | water_pme_0003 | 3000 | all_gpu | 2 | 8 | 660.7 | 0.0 | 143 | 462.0 |
+| 9070XT | fixed-fw97 | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 528.1 | 0.0 | 249 | 212.1 |
+| 9070XT | fixed-fw97 | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 87.7 | 0.0 | 238 | 36.9 |
+| 9070XT | fixed-fw97 | benchSNC | 3363 | upd_cpu | 2 | 8 | 371.3 | 0.8 | 122 | 303.1 |
+| 9070XT | fixed-fw97 | benchBNC | 43952 | upd_cpu | 2 | 8 | 185.0 | 0.5 | 138 | 133.5 |
+| 9070XT | fixed-fw97 | benchMEM | 81743 | upd_cpu | 2 | 8 | 167.4 | 0.4 | 166 | 100.8 |
+| 9070XT | fixed-fw97 | benchRIB | 2037824 | upd_cpu | 2 | 8 | 8.0 | 0.1 | 74 | 10.9 |
+| 9070XT | hip-default | water_pme_0003 | 3000 | all_gpu | 2 | 8 | 685.2 | 3.9 | 145 | 472.5 |
+| 9070XT | hip-default | water_pme_0048 | 48000 | all_gpu | 2 | 8 | 150.2 | 0.1 | 184 | 81.6 |
+| 9070XT | hip-default | water_pme_0384 | 384000 | all_gpu | 2 | 8 | 21.5 | 0.1 | 181 | 11.9 |
+| 9070XT | hip-default | benchSNC | 3363 | upd_cpu | 2 | 8 | 385.0 | 0.2 | 123 | 313.0 |
+| 9070XT | hip-default | benchBNC | 43952 | upd_cpu | 2 | 8 | 101.2 | 0.2 | 165 | 61.4 |
+| 9070XT | hip-default | benchMEM | 81743 | upd_cpu | 2 | 8 | 77.2 | 0.1 | 162 | 47.7 |
+| 9070XT | hip-default | benchRIB | 2037824 | upd_cpu | 2 | 8 | 5.0 | 0.0 | 105 | 4.8 |
 
 ## 2. Efecto de GPU_MAX_HW_QUEUES (% vs por defecto)
 

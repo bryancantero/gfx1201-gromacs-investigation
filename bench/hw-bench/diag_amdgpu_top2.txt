@@ -12,12 +12,6 @@ GPU Metrics: V1_3(
             format_revision: 1,
             content_revision: 3,
         },
-        temperature_edge: 33,
-        temperature_hotspot: 34,
-        temperature_mem: 55,
-        temperature_vrgfx: 33,
-        temperature_vrsoc: 34,
-        temperature_vrmem: 33,
         average_gfx_activity: 1,
         average_umc_activity: 0,
         average_mm_activity: 0,
@@ -39,13 +33,11 @@ GPU Metrics: V1_3(
         current_vclk1: 25,
         current_dclk1: 25,
         throttle_status: 0,
-        current_fan_speed: 0,
         pcie_link_width: 16,
         pcie_link_speed: 160,
         padding: 65535,
         gfx_activity_acc: 4294967295,
         mem_activity_acc: 4294967295,
-        temperature_hbm: [
             65535,
             65535,
             65535,
@@ -111,15 +103,10 @@ VRAM              : usage   729 MiB, total 16304 MiB (usable 16230 MiB)
 CPU-Visible VRAM  : usage   729 MiB, total 16304 MiB (usable 16230 MiB)
 GTT               : usage    62 MiB, total 15491 MiB (usable 15477 MiB)
 
-Edge Temp.      :  32 C (Current), 110 C (Critical), 115 C (Emergency)
-Junction Temp.  :  34 C (Current), 110 C (Critical), 115 C (Emergency)
-Memory Temp.    :  54 C (Current), 108 C (Critical), 113 C (Emergency)
 
 Power (Average)     :  13 W
 Power Cap.          : 330 W (231-340 W)
 Power Cap. (Default): 330 W
-Fan RPM (Max)       : 3200 RPM
-Fan RPM (Current)   : 0 RPM
 PCIe Link Speed (DPM, Min-Max): Gen1x16 - Gen4x16
 PCIe Link Speed (GPU, Max)    : Gen5x16
 PCIe Link Speed (System, Max) : Gen4x16

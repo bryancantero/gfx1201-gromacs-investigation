@@ -1,7 +1,7 @@
 [1;36m[19:07:32][0m GPU: AMD Radeon RX 9070 XT (gfx1201) | build: fixed-fw97 | perfil: standard
 [1;36m[19:07:32][0m Sistemas: 3 | modos: all_gpu | HWQ: default 2 | hilos: 8 | rep: 2
 [1;36m[19:07:32][0m Corridas pendientes: 12  |  tiempo estimado: 0 h 12 min
-[1;36m[19:07:32][0m Metadatos guardados en /home/bryan/Documents/gromacs-bench/results/meta_9070XT_fixed-fw97.txt
+[1;36m[19:07:32][0m Metadatos guardados en ~/gromacs-bench/results/meta_9070XT_fixed-fw97.txt
 [1;36m[19:07:32][0m Calentamiento (20 s, no se guarda)
 [1;36m[19:07:53][0m Corridas reales a ejecutar: 12
 [1;36m[19:07:53][0m [1/12]
@@ -28,5 +28,5 @@
    water_pme_0384   all_gpu    hwq=default nt=8  r2 -> 76.598 ns/día
 [1;36m[19:17:08][0m [12/12] | ETA 0 h 0 min
    water_pme_0384   all_gpu    hwq=2       nt=8  r2 -> 87.755 ns/día
-[1;36m[19:18:00][0m Matriz terminada. Resultados en /home/bryan/Documents/gromacs-bench/results/gromacs_runs.csv
-OK: 1368 configuraciones -> /home/bryan/Documents/gromacs-bench/results/summary_gromacs.md y summary_gromacs.csv
+[1;36m[19:18:00][0m Matriz terminada. Resultados en ~/gromacs-bench/results/gromacs_runs.csv
+OK: 1368 configuraciones -> ~/gromacs-bench/results/summary_gromacs.md y summary_gromacs.csv

@@ -10,5 +10,5 @@ mclk_fclk     L2    92.9 ns | IC   147.4 ns | VRAM   236.3 ns | sclk 2739 mclk 1
 compute       L2    93.1 ns | IC   184.5 ns | VRAM   240.0 ns | sclk 2739 mclk 96 fclk 1000 MHz
 [1;36m[13:58:16][0m profile_peak
 profile_peak  L2   119.4 ns | IC   176.4 ns | VRAM   264.2 ns | sclk 2170 mclk 1218 fclk 2301 MHz
-[1;36m[13:59:23][0m Listo: /home/bryan/Documents/gromacs-bench/hw-bench/lat_relojes_20261204_1352
+[1;36m[13:59:23][0m Listo: ~/gromacs-bench/hw-bench/lat_relojes_20261204_1352
 [1;36m[13:59:23][0m energía restaurada (auto)

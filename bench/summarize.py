@@ -47,14 +47,12 @@ for k, rs in groups.items():
     med = st.median(v)
     cv = (st.stdev(v) / st.mean(v) * 100) if len(v) > 1 else 0.0
     pw = [f(r["avg_power_w"]) for r in rs if f(r["avg_power_w"])]
-    tj = [f(r["max_junction_c"]) for r in rs if f(r["max_junction_c"]) is not None]
     sc = [f(r["avg_sclk_mhz"]) for r in rs if f(r["avg_sclk_mhz"])]
     p = st.median(pw) if pw else None
     summ.append(dict(gpu=k[0], build=k[1], system=k[2], natoms=natoms.get(k[2], ""),
                      mode=k[3], hwq=k[4], ntomp=k[5], n=len(v), median=med,
                      min=min(v), max=max(v), cv_pct=cv, power_w=p,
                      ns_day_per_100W=(med / p * 100) if p else None,
-                     max_junction_c=max(tj) if tj else None,
                      sclk_mhz=st.median(sc) if sc else None,
                      notunepme=sum(1 for r in rs if "notunepme" in r.get("note", ""))))
 
@@ -73,8 +71,8 @@ md = ["# Resumen GROMACS\n",
 
 # 1) Mejor configuración por sistema
 md.append("\n## 1. Mejor configuración por sistema (mediana ns/día)\n")
-md.append("| GPU | build | sistema | átomos | modo | HWQ | hilos | ns/día | CV % | W | ns/día por 100 W | Tj máx °C |")
-md.append("|---|---|---|---|---|---|---|---|---|---|---|---|")
+md.append("| GPU | build | sistema | átomos | modo | HWQ | hilos | ns/día | CV % | W | ns/día por 100 W |")
+md.append("|---|---|---|---|---|---|---|---|---|---|---|")
 best = {}
 for d in summ:
     k = (d["gpu"], d["build"], d["system"])
@@ -83,7 +81,7 @@ for d in summ:
 for k in sorted(best, key=lambda k: (k[0], k[1], sys_key(k[2]))):
     d = best[k]
     md.append(f"| {d['gpu']} | {d['build']} | {d['system']} | {d['natoms']} | {d['mode']} | {d['hwq']} | {d['ntomp']} | "
-              f"{d['median']:.1f} | {d['cv_pct']:.1f} | {fmt(d['power_w'],0)} | {fmt(d['ns_day_per_100W'])} | {fmt(d['max_junction_c'],0)} |")
+              f"{d['median']:.1f} | {d['cv_pct']:.1f} | {fmt(d['power_w'],0)} | {fmt(d['ns_day_per_100W'])} |")
 
 # 2) Efecto de GPU_MAX_HW_QUEUES respecto al valor por defecto
 md.append("\n## 2. Efecto de GPU_MAX_HW_QUEUES (% vs por defecto)\n")

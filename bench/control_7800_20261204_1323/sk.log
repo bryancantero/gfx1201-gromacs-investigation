@@ -1,4 +1,4 @@
-[1;36m[13:36:07][0m GPU 7800XT (gfx1101) | /sys/class/drm/card1/device | resultados en /home/bryan/Documents/gromacs-bench/small-kernels/sk_7800XT_20261204_1336
+[1;36m[13:36:07][0m GPU 7800XT (gfx1101) | /sys/class/drm/card1/device | resultados en ~/gromacs-bench/small-kernels/sk_7800XT_20261204_1336
 [1;36m[13:36:07][0m Compilando sk
 [1;36m[13:36:12][0m lat  auto_default
 [1;36m[13:38:03][0m lat  auto_hwq1
@@ -111,5 +111,5 @@
 | compute_default | 512 | 21815 | 2421 | 96 | 1000 | 208 | 104.9 |
 | compute_default | 1024 | 22806 | 2368 | 96 | 1000 | 202 | 112.8 |
 | compute_default | 4096 | 23542 | 2327 | 96 | 1000 | 199 | 118.2 |
-[1;36m[13:52:33][0m Listo: /home/bryan/Documents/gromacs-bench/small-kernels/sk_7800XT_20261204_1336
+[1;36m[13:52:33][0m Listo: ~/gromacs-bench/small-kernels/sk_7800XT_20261204_1336
 [1;36m[13:52:33][0m Estado de energía restaurado (auto, perfil 0)

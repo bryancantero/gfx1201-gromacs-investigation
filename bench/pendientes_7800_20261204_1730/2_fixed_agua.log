@@ -35,4 +35,4 @@
    water_rf_0003    all_gpu    hwq=default nt=8  r2 -> 2210.757 ns/día
 [1;36m[17:50:07][0m [16/16] | ETA 0 h 0 min
    water_rf_0384    all_gpu    hwq=default nt=8  r2 -> 75.796 ns/día
-[1;36m[17:50:57][0m Matriz terminada. Resultados en /home/bryan/Documents/gromacs-bench/results/gromacs_runs.csv
+[1;36m[17:50:57][0m Matriz terminada. Resultados en ~/gromacs-bench/results/gromacs_runs.csv

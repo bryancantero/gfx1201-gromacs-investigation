@@ -79,4 +79,4 @@
    af_cas r8: rc=0 335.049 ns/día 
    >>> af_cas: fallas 0 de 8
 
-[1;36m[21:32:11] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/antes_formatear_9070_20261204_2103/resumen.txt ===[0m
+[1;36m[21:32:11] === Listo. Resumen en ~/gromacs-bench/antes_formatear_9070_20261204_2103/resumen.txt ===[0m

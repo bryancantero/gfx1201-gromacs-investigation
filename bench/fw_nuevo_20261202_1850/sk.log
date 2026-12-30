@@ -1,4 +1,4 @@
-[1;36m[18:50:59][0m GPU 9070XT (gfx1201) | /sys/class/drm/card1/device | resultados en /home/bryan/Documents/gromacs-bench/small-kernels/sk_9070XT_20261202_1850
+[1;36m[18:50:59][0m GPU 9070XT (gfx1201) | /sys/class/drm/card1/device | resultados en ~/gromacs-bench/small-kernels/sk_9070XT_20261202_1850
 [1;36m[18:50:59][0m Compilando sk
 [1;36m[18:51:04][0m lat  auto_default
 [1;36m[18:52:38][0m lat  auto_hwq2
@@ -46,5 +46,5 @@
 | auto_default | 512 | 30256 | 2714 | 96 | 1338 | 252 | 120.3 |
 | auto_default | 1024 | 31882 | 2644 | 96 | 1632 | 251 | 127.0 |
 | auto_default | 4096 | 32993 | 2601 | 96 | 1412 | 249 | 132.5 |
-[1;36m[18:54:45][0m Listo: /home/bryan/Documents/gromacs-bench/small-kernels/sk_9070XT_20261202_1850
+[1;36m[18:54:45][0m Listo: ~/gromacs-bench/small-kernels/sk_9070XT_20261202_1850
 [1;36m[18:54:46][0m Estado de energía restaurado (auto, perfil 0)

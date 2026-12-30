@@ -86,7 +86,7 @@ Agent 1
 Agent 2                  
 *******                  
   Name:                    gfx1201                            
-  Uuid:                    GPU-3a2ddb4c055d62b9               
+  Uuid:                    GPU-XX               
   Marketing Name:          AMD Radeon RX 9070 XT              
   Vendor Name:             AMD                                
   Feature:                 KERNEL_DISPATCH                    

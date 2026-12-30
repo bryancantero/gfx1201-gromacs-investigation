@@ -5,11 +5,12 @@
 #   bash fw_gfx12.sh revertir   -> restaura el respaldo y regenera el initramfs
 # Después de instalar o revertir: reiniciar y verificar con  amdgpu_top -d | grep -A14 "Firmware info"
 # Si tras instalar no hay imagen: en GRUB elegir "Advanced options" -> modo recovery -> root,
-#   y correr:  bash /home/bryan/Documents/gromacs-bench/fw_gfx12.sh revertir
+#   y correr:  FW_HOME=/home/<usuario> bash /home/<usuario>/Documents/gromacs-bench/fw_gfx12.sh revertir
 set -uo pipefail
 FW=/lib/firmware/amdgpu
-SRC=/home/bryan/Downloads/linux-firmware-upstream
-BAK=/home/bryan/fw-backup-gc_12_0_1   # ruta fija: sirve también como root en modo recovery
+FW_HOME=${FW_HOME:-$HOME}              # en modo recovery (root) hay que indicarlo a mano
+SRC=$FW_HOME/Downloads/linux-firmware-upstream
+BAK=$FW_HOME/fw-backup-gc_12_0_1
 log() { printf '\033[1;36m[%s]\033[0m %s\n' "$(date +%H:%M:%S)" "$*"; }
 
 # versión de microcódigo: cabecera común de amdgpu, campo ucode_version (offset 16, 32 bits LE)

@@ -1,10 +1,10 @@
           :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip
-Working dir:  /home/bryan/Downloads
+Executable:   ~/gromacs-hip/bin/gmx
+Data prefix:  ~/gromacs-hip
+Working dir:  ~/Downloads
 Command line:
-  gmx grompp -f /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/tprs/md_100.mdp -c /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro -p /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/topol.top -o /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/tprs/e_100.tpr -po /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/tprs/mdout_100.mdp -maxwarn 2
+  gmx grompp -f ~/gromacs-bench/isa_control_9070_20261204_2319/tprs/md_100.mdp -c ~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro -p ~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/topol.top -o ~/gromacs-bench/isa_control_9070_20261204_2319/tprs/e_100.tpr -po ~/gromacs-bench/isa_control_9070_20261204_2319/tprs/mdout_100.mdp -maxwarn 2
 
 Ignoring obsolete mdp entry 'title'
 Ignoring obsolete mdp entry 'cpp'
@@ -33,7 +33,7 @@ Excluding 2 bonded neighbours molecule type 'SOL'
 
 turning all bonds into constraints...
 
-Taking velocities from '/home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro'
+Taking velocities from '~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro'
 Analysing residue names:
 There are:  1000      Water residues
 

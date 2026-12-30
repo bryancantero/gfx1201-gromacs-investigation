@@ -1,2 +1,2 @@
-t_s,sclk_mhz,mclk_mhz,power_w,busy_pct,edge_c
-0.0,201,96,15,11,34
+t_s,sclk_mhz,mclk_mhz,power_w,busy_pct
+0.0,201,96,15,11

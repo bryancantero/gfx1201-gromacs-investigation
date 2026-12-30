@@ -6,7 +6,7 @@
       493-        // gfx12: esperar a que las 3 atomicas terminen antes de reutilizar sus registros de datos
       494-        asm volatile("s_wait_storecnt 0x0" ::: "memory");
       495-#endif
-   OK: /home/bryan/gromacs-hip-nbiwait
+   OK: ~/gromacs-hip-nbiwait
 
 [1;36m[23:47:39] === 2) Comprobar en el ensamblador que la espera quedó tras las 3 atómicas ===[0m
    atómicas z (offset:8): 1904 · seguidas de s_wait_storecnt 0x0: 0
@@ -41,4 +41,4 @@
    w_pmegpu r8: rc=0 299.966 ns/día 
    >>> w_pmegpu: fallas 0 de 8
 
-[1;36m[00:00:53] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/wait_9070_20261204_2343/resumen.txt ===[0m
+[1;36m[00:00:53] === Listo. Resumen en ~/gromacs-bench/wait_9070_20261204_2343/resumen.txt ===[0m

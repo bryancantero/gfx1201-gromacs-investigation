@@ -15,4 +15,4 @@
    water_pme_0048   upd_cpu    hwq=2       nt=8  r2 -> 369.860 ns/día
 [1;36m[18:48:39][0m [6/6] | ETA 0 h 0 min
    water_pme_0384   upd_cpu    hwq=2       nt=8  r2 -> 62.033 ns/día
-[1;36m[18:49:30][0m Matriz terminada. Resultados en /home/bryan/Documents/gromacs-bench/results/gromacs_runs.csv
+[1;36m[18:49:30][0m Matriz terminada. Resultados en ~/gromacs-bench/results/gromacs_runs.csv

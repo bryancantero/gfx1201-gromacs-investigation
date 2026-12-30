@@ -52,4 +52,4 @@
    8 esperas antes y después (control) r3      bad_cells=0      lanes_inactivos_est=0.0        (640 ms)
    (lanes_inactivos_est > 0 = lanes apagados que igual sumaron: la atómica usó la máscara ya ampliada)
 
-[1;36m[00:15:47] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/repro_9070_20261205_0015/resumen.txt ===[0m
+[1;36m[00:15:47] === Listo. Resumen en ~/gromacs-bench/repro_9070_20261205_0015/resumen.txt ===[0m

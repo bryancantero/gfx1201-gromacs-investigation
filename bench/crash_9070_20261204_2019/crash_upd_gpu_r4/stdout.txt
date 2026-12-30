@@ -1,12 +1,12 @@
           :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip
-Working dir:  /home/bryan/Documents/gromacs-bench/crash_9070_20261204_2019/crash_upd_gpu_r4
+Executable:   ~/gromacs-hip/bin/gmx
+Data prefix:  ~/gromacs-hip
+Working dir:  ~/gromacs-bench/crash_9070_20261204_2019/crash_upd_gpu_r4
 Command line:
-  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+  gmx mdrun -s ~/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update gpu -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
 
-Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Reading file ~/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
 Overriding nsteps with value passed on the command line: -1 steps
 Changing nstlist from 10 to 100, rlist from 1 to 1.173
 
@@ -30,7 +30,7 @@ Warning: Queue error - HSA_STATUS_ERROR_MEMORY_FAULT
 SWq=0x74ebd7506000, HWq=0x74ebc0200000, id=3, priority=3, Dispatch Header = 0xd02 (type=2, barrier=1, acquire=2, release=1), setup=3, grid=[1504, 4, 8], workgroup=[4, 4, 8], private_seg_size=0, group_seg_size=960, kernel_obj=0x74ebcc2c6140, kernarg_address=0x74e9b7c11e00, completion_signal=0x0, rptr=432636, wptr=432718
 ****************************************************************************
 
-:0:rocdevice.cpp            :4010: 0728170995 us:  [host: bryan-B550M-K, GPU index: 0, faulting addr: 0x74ea46c22000, kernel: void pmeGatherKernel<4, true, true, 1, true, (ThreadsPerAtom)1, 32>(PmeGpuKernelParams)]
+:0:rocdevice.cpp            :4010: 0728170995 us:  [host: bench-host, GPU index: 0, faulting addr: 0x74ea46c22000, kernel: void pmeGatherKernel<4, true, true, 1, true, (ThreadsPerAtom)1, 32>(PmeGpuKernelParams)]
 Internal error in destructor of UpdateConstrainGpu: Freeing of the device buffer failed. HIP error #700 (hipErrorIllegalAddress): an illegal memory access was encountered.
 Internal error in destructor of SettleGpu: hipStreamSynchronize failed HIP error #700 (hipErrorIllegalAddress): an illegal memory access was encountered.
 Internal error in destructor of LincsGpu: hipStreamSynchronize failed HIP error #700 (hipErrorIllegalAddress): an illegal memory access was encountered.

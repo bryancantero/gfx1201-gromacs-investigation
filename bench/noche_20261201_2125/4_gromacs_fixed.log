@@ -1,7 +1,7 @@
 [1;36m[21:35:45][0m GPU: AMD Radeon RX 9070 XT (gfx1201) | build: fixed | perfil: full
 [1;36m[21:35:45][0m Sistemas: 21 | modos: all_gpu upd_cpu bonded_cpu nb_only | HWQ: default 1 2 4 8 | hilos: 8 | rep: 2
 [1;36m[21:35:45][0m Corridas pendientes: 640  |  tiempo estimado: 13 h 31 min
-[1;36m[21:35:45][0m Metadatos guardados en /home/bryan/Documents/AMD GPUs/gromacs-bench/results/meta_9070XT_fixed.txt
+[1;36m[21:35:45][0m Metadatos guardados en ~/gromacs-bench/results/meta_9070XT_fixed.txt
 [1;36m[21:35:45][0m Calentamiento (20 s, no se guarda)
 [1;36m[21:36:06][0m Corridas reales a ejecutar: 640
 [1;36m[21:36:06][0m [1/640]
@@ -549,7 +549,7 @@
    benchRIB         nb_only    hwq=default nt=8  r1 -> 1.311 ns/día
 [1;36m[02:22:12][0m [272/640] | ETA 9 h 22 min
    (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
-/home/bryan/Documents/AMD GPUs/gromacs-bench/run_gromacs_bench.sh: line 284: 2490520 Segmentation fault         (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
+~/gromacs-bench/run_gromacs_bench.sh: line 284: 2490520 Segmentation fault         (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
    benchRIB         nb_only    hwq=1       nt=8  r1 -> FALLÓ 
 [1;36m[02:24:44][0m [273/640] | ETA 9 h 22 min
    (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
@@ -645,7 +645,7 @@
 [1;36m[04:13:32][0m [312/640] | ETA 8 h 25 min
    benchPEP-h       bonded_cpu hwq=1       nt=8  r1 -> 0.897 ns/día
 [1;36m[04:17:17][0m [313/640] | ETA 8 h 22 min
-/home/bryan/Documents/AMD GPUs/gromacs-bench/run_gromacs_bench.sh: line 284: 2686075 Aborted                    (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
+~/gromacs-bench/run_gromacs_bench.sh: line 284: 2686075 Aborted                    (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
    benchPEP-h       bonded_cpu hwq=2       nt=8  r1 -> FALLÓ 
 [1;36m[04:28:37][0m [314/640] | ETA 8 h 27 min
    benchPEP-h       bonded_cpu hwq=4       nt=8  r1 -> 0.883 ns/día
@@ -1293,7 +1293,7 @@
 [1;36m[11:36:51][0m [630/640] | ETA 1 h 30 min
    benchPEP-h       upd_cpu    hwq=8       nt=8  r2 -> 0.949 ns/día
 [1;36m[11:40:26][0m [631/640] | ETA 1 h 26 min
-/home/bryan/Documents/AMD GPUs/gromacs-bench/run_gromacs_bench.sh: line 284: 3430321 Aborted                    (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
+~/gromacs-bench/run_gromacs_bench.sh: line 284: 3430321 Aborted                    (core dumped) ( cd "$wd" && "${envc[@]}" OMP_NUM_THREADS="$ntomp" gmx mdrun -s "$TPRS/$sys.tpr" -ntmpi "$ntmpi" -ntomp "$ntomp" -pin on $flags $extra -nsteps -1 -maxh "$maxh" -resethway -noconfout -cpt -1 -g md.log -e ener.edr ) > "$wd/stdout.txt" 2>&1
    benchPEP-h       bonded_cpu hwq=default nt=8  r2 -> FALLÓ 
 [1;36m[11:46:59][0m [632/640] | ETA 1 h 23 min
    benchPEP-h       bonded_cpu hwq=1       nt=8  r2 -> 0.915 ns/día
@@ -1313,4 +1313,4 @@
    benchPEP-h       nb_only    hwq=4       nt=8  r2 -> 0.226 ns/día
 [1;36m[12:23:06][0m [640/640] | ETA 0 h 53 min
    benchPEP-h       nb_only    hwq=8       nt=8  r2 -> 0.227 ns/día
-[1;36m[12:28:29][0m Matriz terminada. Resultados en /home/bryan/Documents/AMD GPUs/gromacs-bench/results/gromacs_runs.csv
+[1;36m[12:28:29][0m Matriz terminada. Resultados en ~/gromacs-bench/results/gromacs_runs.csv

@@ -1,4 +1,4 @@
-Cuda error in file '/home/bryan/Downloads/hw-bench-src/mixbench/mixbench-hip/mix_kernels_hip.cpp' in line 111 : device kernel image is invalid.
+Cuda error in file '~/Downloads/hw-bench-src/mixbench/mixbench-hip/mix_kernels_hip.cpp' in line 111 : device kernel image is invalid.
 mixbench-hip (e08a88b)
 ------------------------ Device specifications ------------------------
 Device:              AMD Radeon RX 7800 XT

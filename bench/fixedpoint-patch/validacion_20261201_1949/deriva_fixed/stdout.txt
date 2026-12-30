@@ -1,12 +1,12 @@
           :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip-fixed/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip-fixed
-Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/fixedpoint-patch/validacion_20261201_1949/deriva_fixed
+Executable:   ~/gromacs-hip-fixed/bin/gmx
+Data prefix:  ~/gromacs-hip-fixed
+Working dir:  ~/gromacs-bench/fixedpoint-patch/validacion_20261201_1949/deriva_fixed
 Command line:
-  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0048.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -update gpu -nsteps 500000 -notunepme -noconfout -cpt -1 -g md.log -e ener.edr
+  gmx mdrun -s '~/gromacs-bench/tprs/water_pme_0048.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -update gpu -nsteps 500000 -notunepme -noconfout -cpt -1 -g md.log -e ener.edr
 
-Reading file /home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0048.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Reading file ~/gromacs-bench/tprs/water_pme_0048.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
 Overriding nsteps with value passed on the command line: 500000 steps, 1e+03 ps
 Changing nstlist from 10 to 100, rlist from 1 to 1.173
 

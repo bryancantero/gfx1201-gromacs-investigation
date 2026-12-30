@@ -148,7 +148,7 @@ fi
 
 # ------------------------------------------------------------------ corrida normal
 OUT="$B/pendientes_9070_$(date +%Y%m%d_%H%M)"; mkdir -p "$OUT"
-log "0) Estado y protección térmica"
+log "0) Estado, ventilador y potencia"
 bash "$B/hw-bench/ventilador.sh" 2>&1 | tee "$OUT/ventilador.txt" | head -2
 { uname -r; echo "cwsr_enable=$(cat /sys/module/amdgpu/parameters/cwsr_enable)"; amdgpu_top -d 2>/dev/null | grep -E "MES |GFX_MEC"; } | tee -a "$OUT/resumen.txt"
 

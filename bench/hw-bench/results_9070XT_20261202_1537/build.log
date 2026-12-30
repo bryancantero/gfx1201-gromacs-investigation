@@ -39,7 +39,7 @@ No CMAKE_BUILD_TYPE specified, defaulting to 'Release'
 -- Executable  : hip-stream
 -- Configuring done (0.0s)
 -- Generating done (0.0s)
--- Build files have been written to: /home/bryan/Downloads/hw-bench-src/BabelStream/build
+-- Build files have been written to: ~/Downloads/hw-bench-src/BabelStream/build
 [ 33%] Building CXX object CMakeFiles/hip-stream.dir/src/hip/HIPStream.cpp.o
 [ 66%] Building CXX object CMakeFiles/hip-stream.dir/src/main.cpp.o
 [100%] Linking CXX executable hip-stream
@@ -57,12 +57,12 @@ No CMAKE_BUILD_TYPE specified, defaulting to 'Release'
 -- Found Threads: TRUE
 -- Configuring done (1.5s)
 -- Generating done (0.0s)
--- Build files have been written to: /home/bryan/Downloads/hw-bench-src/mixbench/mixbench-hip/build
+-- Build files have been written to: ~/Downloads/hw-bench-src/mixbench/mixbench-hip/build
 [ 66%] Building HIP object CMakeFiles/mixbench-hip.dir/mix_kernels_hip.cpp.o
 [ 66%] Building CXX object CMakeFiles/mixbench-hip.dir/main-hip.cpp.o
 [100%] Linking HIP executable mixbench-hip
 [100%] Built target mixbench-hip
-make: Entering directory '/home/bryan/Downloads/hw-bench-src/Microbenchmarks/GpuMemLatency'
+make: Entering directory '~/Downloads/hw-bench-src/Microbenchmarks/GpuMemLatency'
 gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types   -c -o bw_test.o bw_test.c
 In file included from /usr/include/CL/cl.h:20,
                  from opencltest.h:17,
@@ -210,4 +210,4 @@ In file included from opencltest.h:10:
       |             ^~~~~~~~~~~~
 gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types -c ../Common/timing.c -o timing.o
 gcc -O3 -I ../Common -Wno-error=incompatible-pointer-types -Wno-incompatible-pointer-types opencltest.o latency_test.o bw_test.o common.o atomic_test.o instruction_rate.o timing.o -o GpuMemLatency_amd64 -lm -lOpenCL
-make: Leaving directory '/home/bryan/Downloads/hw-bench-src/Microbenchmarks/GpuMemLatency'
+make: Leaving directory '~/Downloads/hw-bench-src/Microbenchmarks/GpuMemLatency'

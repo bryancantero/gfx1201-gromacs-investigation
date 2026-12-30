@@ -17,4 +17,4 @@
 [1;36m[17:58:58][0m [6/6] | ETA 0 h 2 min
    (ajuste de PME sin terminar: repitiendo con -notunepme, 135 s)
    benchRIB         upd_cpu    hwq=default nt=8  r2 -> 8.492 ns/día
-[1;36m[18:03:13][0m Matriz terminada. Resultados en /home/bryan/Documents/gromacs-bench/results/gromacs_runs.csv
+[1;36m[18:03:13][0m Matriz terminada. Resultados en ~/gromacs-bench/results/gromacs_runs.csv

@@ -20,7 +20,7 @@ cwsr_enable=1
         SWq=0x711233ae0000, HWq=0x71121c800000, id=3, priority=3, Dispatch Header = 0xd02 (type=2, barrier=1, acquire=2, release=1), setup=3, grid=[752, 4, 16], workgroup=[4, 4, 16], private_seg_size=0, group_seg_size=960, kernel_obj=0x71122892c7c0, kernarg_address=0x71121c27cc00, completion_signal=0x0, rptr=9075, wptr=9085
         ****************************************************************************
         
-        :0:rocdevice.cpp            :4010: 0185916290 us:  [host: bryan-B550M-K, GPU index: 0, faulting addr: 0x71120dc11000, kernel: void pmeSplineAndSpreadKernel<4, true, true, true, true, 1, true, (ThreadsPerAtom)1, 32>(PmeGpuKernelParams)]
+        :0:rocdevice.cpp            :4010: 0185916290 us:  [host: bench-host, GPU index: 0, faulting addr: 0x71120dc11000, kernel: void pmeSplineAndSpreadKernel<4, true, true, true, true, 1, true, (ThreadsPerAtom)1, 32>(PmeGpuKernelParams)]
         Memory access fault by GPU node-1 (Agent handle: 0x5f2804dca580) on address 0x71120dc11000. Reason: Page not present or supervisor privilege.
         GPU coredump: kernel core_pattern is a pipe handler; falling back to local file (GPU ELF is incompatible with CPU coredump handlers).  Set HSA_COREDUMP_PATTERN to override.
    HWQ=default r3: rc=139  SIN RESULTADO ns/día
@@ -81,4 +81,4 @@ cwsr_enable=1
    amber20-cellulose 135.921 ns/día
    amber20-stmv 47.9296 ns/día
 
-[1;36m[19:06:26] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/pendientes_9070_20261204_1835/resumen.txt ===[0m
+[1;36m[19:06:26] === Listo. Resumen en ~/gromacs-bench/pendientes_9070_20261204_1835/resumen.txt ===[0m
