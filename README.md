@@ -12,13 +12,17 @@ This repo has the scripts, raw results, patches and reproducers behind the repor
 > still failed with that wait. With a wait after **every** i-force atomic, 0/55 failed, and with a CAS loop 0/70.
 > The failure also does not need a second compute queue: any work running at the same time as the kernel (a copy or
 > another kernel) can trigger it, even with `GPU_MAX_HW_QUEUES=1`. Data: [ROCm/TheRock#10537](https://github.com/ROCm/TheRock/issues/10537).
+>
+> **CAS is not a complete fix in full GROMACS runs either.** With a CAS loop for every float atomic in nbnxm, benchMEM with
+> update on the CPU and GPU buffer ops enabled still failed in 7/193 runs (3.6 %). Adding `GMX_GPU_DISABLE_BUFFER_OPS=1`
+> gave 0/150. Data: [GROMACS #5853](https://gitlab.com/gromacs/gromacs/-/issues/5853#note_4467571088).
 
 | # | Finding | Where it sits | Workaround |
 |---|---|---|---|
 | 1 | `atomicAdd(float)` on global memory always compiles to `global_atomic_add_f32` on gfx1201 and is ~11× slower than on gfx1101; PME spread is 54 % of the step | hardware / compiler | int32 fixed-point PME spread (gfx12 only): 1.5–1.95× over CAS, up to 1.34× faster than the 7800 XT |
 | A | +11–15 µs per kernel with 3 or more hardware queues (gfx1201 only; HIP, OpenCL and raw HSA alike) | CP / MES firmware | `GPU_MAX_HW_QUEUES=2` |
 | B | ~73–95 µs gap after kernels longer than ~16 µs on a queue with barrier packets (gfx1101: ~55 µs, only after ~87 µs kernels) | CP / MES firmware | none |
-| Crash | Wrong forces from the 3 i-force `atomicAdd` in `reduceForceIAtomics` (nbnxm) when other work (a copy or another kernel) runs at the same time, even with a single compute queue → SETTLE failures, segfaults, PME memory faults. 7/8–8/8 runs vs 0/1512 on gfx1101 | gfx1201 atomics under concurrency | In a reduced reproducer: CAS loop 0/70, `s_wait_storecnt 0x0` after each atomic 0/55. One wait after all three is not enough (20/78 failed) |
+| Crash | Wrong forces from the 3 i-force `atomicAdd` in `reduceForceIAtomics` (nbnxm) when other work (a copy or another kernel) runs at the same time, even with a single compute queue → SETTLE failures, segfaults, PME memory faults. 7/8–8/8 runs vs 0/1512 on gfx1101 | gfx1201 atomics under concurrency | In a reduced reproducer: CAS loop 0/70, `s_wait_storecnt 0x0` after each atomic 0/55. One wait after all three is not enough (20/78 failed). In GROMACS with update on the CPU: CAS for all nbnxm float atomics plus `GMX_GPU_DISABLE_BUFFER_OPS=1`, 0/150 (7/193 failed without that variable) |
 | T | GPU hotspot reaches 108–112 °C under compute loads at stock settings (97 °C in FurMark); the fan follows the edge sensor. See [THERMAL.md](THERMAL.md) | card cooling / fan control | hotspot-based fan curve + 250 W cap: 88 °C |
 
 OpenMM 8.7, which already accumulates PME in fixed point and uses few streams, runs 1.26–1.49× faster
