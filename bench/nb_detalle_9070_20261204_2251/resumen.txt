@@ -9,14 +9,14 @@
       490:        gmxAtomicAdd(&(result[aidx].x), input[0]);
       491:        gmxAtomicAdd(&(result[aidx].y), input[1]);
       492:        gmxAtomicAdd(&(result[aidx].z), input[2]);
-   OK: /home/bryan/gromacs-hip-cas-nbi
+   OK: ~/gromacs-hip-cas-nbi
 
 [1;36m[22:55:40] === 2b) Build cas-nbrest (CAS en todo nbnxm menos las sumas de fuerza i) ===[0m
    Sumas de fuerza i que quedan nativas:
       490:        atomicAdd(&(result[aidx].x), input[0]);
       491:        atomicAdd(&(result[aidx].y), input[1]);
       492:        atomicAdd(&(result[aidx].z), input[2]);
-   OK: /home/bryan/gromacs-hip-cas-nbrest
+   OK: ~/gromacs-hip-cas-nbrest
 
 [1;36m[23:01:09] === 3) cas-nbi con -pme cpu ===[0m
    d_nbi r1: rc=0 472.975 ns/día 
@@ -46,4 +46,4 @@
    intento 3: rc=0
    intento 4: rc=0
 
-[1;36m[23:10:05] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/nb_detalle_9070_20261204_2251/resumen.txt ===[0m
+[1;36m[23:10:05] === Listo. Resumen en ~/gromacs-bench/nb_detalle_9070_20261204_2251/resumen.txt ===[0m

@@ -34,4 +34,4 @@
    3 reescritura VALU, carga r2                   bad_cells=0      sumas_erroneas_est=0.0     (2100 ms)
    3 reescritura VALU, carga r3                   bad_cells=0      sumas_erroneas_est=0.0     (2033 ms)
 
-[1;36m[00:08:08] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/repro_9070_20261205_0007/resumen.txt ===[0m
+[1;36m[00:08:08] === Listo. Resumen en ~/gromacs-bench/repro_9070_20261205_0007/resumen.txt ===[0m

@@ -46,7 +46,7 @@
    water_rf_0384    all_gpu  hwq=default stock     78.2  fixed     75.9  fixed/stock 0.971
 
 [1;36m[18:03:13] === 3) Repro del Incidente 1 con escritorio (~10 min). Si la sesión se cae: reinicia antes de seguir. ===[0m
-   eventos (/home/bryan/Documents/gromacs-bench/incidente1_escritorio_20261204_1803):
+   eventos (~/gromacs-bench/incidente1_escritorio_20261204_1803):
      == intento 1 (18:03:13)
         rc=0 | última línea: ===== FP32 mul latency =====
      == intento 2 (18:06:09)
@@ -54,4 +54,4 @@
      == intento 3 (18:09:05)
         rc=0 | última línea: ===== FP32 mul latency =====
 
-[1;36m[18:12:08] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/pendientes_7800_20261204_1730/resumen.txt ===[0m
+[1;36m[18:12:08] === Listo. Resumen en ~/gromacs-bench/pendientes_7800_20261204_1730/resumen.txt ===[0m

@@ -1,10 +1,10 @@
           :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip
-Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0048
+Executable:   ~/gromacs-hip/bin/gmx
+Data prefix:  ~/gromacs-hip
+Working dir:  ~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0048
 Command line:
-  gmx grompp -f pme.mdp -c conf.gro -p topol.top -o '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_pme_0048.tpr' -po mdout_pme.mdp -maxwarn 2
+  gmx grompp -f pme.mdp -c conf.gro -p topol.top -o '~/gromacs-bench/tprs/water_pme_0048.tpr' -po mdout_pme.mdp -maxwarn 2
 
 Ignoring obsolete mdp entry 'title'
 Ignoring obsolete mdp entry 'cpp'

@@ -1,6 +1,6 @@
 
 [1;36m[22:14:48] === Build cas-nb (CAS solo en nbnxm) ===[0m
-   Copiando el árbol stock -> /home/bryan/Downloads/gromacs-4947-cas-nb
+   Copiando el árbol stock -> ~/Downloads/gromacs-4947-cas-nb
    Archivos parcheados en nbnxm: 5
       src/gromacs/nbnxm/hip/nbnxm_hip_kernel_pruneonly.cpp                 1
       src/gromacs/nbnxm/hip/nbnxm_hip_kernel_utils.h                       9
@@ -16,11 +16,11 @@
       src/gromacs/listed_forces/listed_forces_gpu_internal_hip.cpp
       src/gromacs/ewald/pme_solve_hip.cpp
       src/gromacs/ewald/pme_spread_hip.cpp
-   Compilando nb (log: /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/build_nb.log)
-   OK: /home/bryan/gromacs-hip-cas-nb
+   Compilando nb (log: ~/gromacs-bench/parcial_9070_20261204_2214/build_nb.log)
+   OK: ~/gromacs-hip-cas-nb
 
 [1;36m[22:19:08] === Build cas-pme (CAS solo en ewald) ===[0m
-   Copiando el árbol stock -> /home/bryan/Downloads/gromacs-4947-cas-pme
+   Copiando el árbol stock -> ~/Downloads/gromacs-4947-cas-pme
    Archivos parcheados en ewald: 2
       src/gromacs/ewald/pme_solve_hip.cpp                                  1
       src/gromacs/ewald/pme_spread_hip.cpp                                 3
@@ -36,8 +36,8 @@
       src/gromacs/nbnxm/hip/nbnxm_hip_kernel_sci_sort.cpp
       src/gromacs/nbnxm/hip/nbnxm_hip_kernel_body.h
       src/gromacs/listed_forces/listed_forces_gpu_internal_hip.cpp
-   Compilando pme (log: /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/build_pme.log)
-   OK: /home/bryan/gromacs-hip-cas-pme
+   Compilando pme (log: ~/gromacs-bench/parcial_9070_20261204_2214/build_pme.log)
+   OK: ~/gromacs-hip-cas-pme
 
 [1;36m[22:26:02] === cas-nb con PME en CPU (-pme cpu): stock aquí falla 8 de 8 ===[0m
    p_nb_pmecpu r1: rc=0 469.731 ns/día 
@@ -84,6 +84,6 @@
    >>> p_pme_pmegpu: fallas 7 de 8
 
 [1;36m[22:44:09] === Energías paso a paso hasta el crash: stock, -pme cpu (¿qué término explota primero?) ===[0m
-   grompp falló (ver /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/grompp.log)
+   grompp falló (ver ~/gromacs-bench/parcial_9070_20261204_2214/energias/grompp.log)
 
-[1;36m[22:44:09] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/resumen.txt ===[0m
+[1;36m[22:44:09] === Listo. Resumen en ~/gromacs-bench/parcial_9070_20261204_2214/resumen.txt ===[0m

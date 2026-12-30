@@ -75,9 +75,9 @@ amdrocm-jpeg10.2	10.2.0-2
 ### gmx --version
              :-) GROMACS - gmx, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip
-Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench
+Executable:   ~/gromacs-hip/bin/gmx
+Data prefix:  ~/gromacs-hip
+Working dir:  ~/gromacs-bench
 Command line:
   gmx --version
 

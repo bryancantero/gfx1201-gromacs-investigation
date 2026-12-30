@@ -49,4 +49,4 @@
    7 secuencia completa (4 + LDS) r3            bad_cells=36000  lanes_inactivos_est=-2304000.0 (382 ms)
    (lanes_inactivos_est > 0 = lanes apagados que igual sumaron: la atómica usó la máscara ya ampliada)
 
-[1;36m[00:11:34] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/repro_9070_20261205_0011/resumen.txt ===[0m
+[1;36m[00:11:34] === Listo. Resumen en ~/gromacs-bench/repro_9070_20261205_0011/resumen.txt ===[0m

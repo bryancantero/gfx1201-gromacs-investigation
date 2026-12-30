@@ -9,5 +9,5 @@ Total size: 3221.2 MB
 Using HIP device AMD Radeon RX 7800 XT
 Driver: 71726434
 Memory: DEFAULT
-HIP Error at /home/bryan/Downloads/hw-bench-src/BabelStream/src/hip/HIPStream.cpp:116: device kernel image is invalid (200)
+HIP Error at ~/Downloads/hw-bench-src/BabelStream/src/hip/HIPStream.cpp:116: device kernel image is invalid (200)
   hipGetLastError()

@@ -1,17 +1,17 @@
 ;
-;	File '/home/bryan/Documents/gromacs-bench/crash_9070_20261204_2019/em/em_out.mdp' was generated
-;	By user: bryan (1000)
-;	On host: bryan-B550M-K
+;	File '~/gromacs-bench/crash_9070_20261204_2019/em/em_out.mdp' was generated
+;	By user: user
+;	On host: bench-host
 ;	At date: Fri Dec  4 20:39:49 2026
 ;
 ;	Created by:
 ;	         :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 ;	
-;	Executable:   /home/bryan/gromacs-hip/bin/gmx
-;	Data prefix:  /home/bryan/gromacs-hip
-;	Working dir:  /home/bryan
+;	Executable:   ~/gromacs-hip/bin/gmx
+;	Data prefix:  ~/gromacs-hip
+;	Working dir:  ~
 ;	Command line:
-;	  gmx grompp -f /home/bryan/Documents/gromacs-bench/crash_9070_20261204_2019/em/em.mdp -c /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro -p /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/topol.top -o /home/bryan/Documents/gromacs-bench/crash_9070_20261204_2019/em/em.tpr -po /home/bryan/Documents/gromacs-bench/crash_9070_20261204_2019/em/em_out.mdp -maxwarn 2
+;	  gmx grompp -f ~/gromacs-bench/crash_9070_20261204_2019/em/em.mdp -c ~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro -p ~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/topol.top -o ~/gromacs-bench/crash_9070_20261204_2019/em/em.tpr -po ~/gromacs-bench/crash_9070_20261204_2019/em/em_out.mdp -maxwarn 2
 
 ; VARIOUS PREPROCESSING OPTIONS
 ; Preprocessor information: use cpp syntax.

@@ -13,4 +13,4 @@
    water_pme_0003   upd_cpu    hwq=2       nt=8  r3 -> 515.066 ns/día
 [1;36m[18:43:48][0m [5/5] | ETA 0 h 0 min
    benchSNC         upd_cpu    hwq=default nt=8  r3 -> FALLÓ 
-[1;36m[18:44:06][0m Matriz terminada. Resultados en /home/bryan/Documents/gromacs-bench/results/gromacs_runs.csv
+[1;36m[18:44:06][0m Matriz terminada. Resultados en ~/gromacs-bench/results/gromacs_runs.csv

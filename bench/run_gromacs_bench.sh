@@ -210,31 +210,27 @@ prepare() {
 # --------------------------------------------------------------------------- telemetría
 telemetry_loop() {
   local out=$1
-  echo "t,power_w,edge_c,junction_c,mem_c,sclk_mhz,mclk_mhz,busy_pct" >"$out"
+  echo "t,power_w,sclk_mhz,mclk_mhz,busy_pct" >"$out"
   [[ -z $HWMON ]] && return 0
   local pfile="$HWMON/power1_average"; [[ -r $pfile ]] || pfile="$HWMON/power1_input"
   while :; do
-    local p e j m s mc b
+    local p s mc b
     p=$(cat "$pfile" 2>/dev/null || echo 0)
-    e=$(cat "$HWMON/temp1_input" 2>/dev/null || echo 0)
-    j=$(cat "$HWMON/temp2_input" 2>/dev/null || echo 0)
-    m=$(cat "$HWMON/temp3_input" 2>/dev/null || echo 0)
     s=$(cat "$HWMON/freq1_input" 2>/dev/null || echo 0)
     mc=$(cat "$HWMON/freq2_input" 2>/dev/null || echo 0)
     b=$(cat "$GPUDEV/gpu_busy_percent" 2>/dev/null || echo 0)
-    echo "$(date +%s.%N),$((p/1000000)),$((e/1000)),$((j/1000)),$((m/1000)),$((s/1000000)),$((mc/1000000)),$b" >>"$out"
+    echo "$(date +%s.%N),$((p/1000000)),$((s/1000000)),$((mc/1000000)),$b" >>"$out"
     sleep 0.5
   done
 }
 
 # Estadísticas de la 2.ª mitad de la corrida (la que mide -resethway)
 tel_stats() {
-  awk -F, 'NR>1{n++;P[n]=$2;E[n]=$3;J[n]=$4;M[n]=$5;S[n]=$6;B[n]=$8}
-    END{ if(n<2){print ",,,,,";exit}
+  awk -F, 'NR>1{n++;P[n]=$2;S[n]=$3;B[n]=$5}
+    END{ if(n<2){print ",,";exit}
          s=int(n/2)+1; c=0
-         for(i=s;i<=n;i++){c++;p+=P[i];sc+=S[i];b+=B[i];
-           if(E[i]>me)me=E[i]; if(J[i]>mj)mj=J[i]; if(M[i]>mm)mm=M[i]}
-         printf "%.0f,%d,%d,%d,%.0f,%.0f", p/c,me,mj,mm,sc/c,b/c }' "$1"
+         for(i=s;i<=n;i++){c++;p+=P[i];sc+=S[i];b+=B[i]}
+         printf "%.0f,%.0f,%.0f", p/c,sc/c,b/c }' "$1"
 }
 
 # --------------------------------------------------------------------------- metadatos
@@ -260,7 +256,7 @@ write_meta() {
 }
 
 # --------------------------------------------------------------------------- corrida
-CSV_HEADER="timestamp,gpu,arch,build,system,natoms,mode,hwq,ntomp,rep,run_s,status,ns_day,avg_power_w,max_edge_c,max_junction_c,max_mem_c,avg_sclk_mhz,avg_busy_pct,note"
+CSV_HEADER="timestamp,gpu,arch,build,system,natoms,mode,hwq,ntomp,rep,run_s,status,ns_day,avg_power_w,avg_sclk_mhz,avg_busy_pct,note"
 
 run_one() {
   local sys=$1 mode=$2 hwq=$3 nt=$4 rep=$5

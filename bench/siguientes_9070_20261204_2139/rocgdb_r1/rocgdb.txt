@@ -3,17 +3,17 @@ warning: AMDGPU precise memory access reporting could not be enabled.
 Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
           :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip
-Working dir:  /home/bryan/Documents/gromacs-bench/siguientes_9070_20261204_2139/rocgdb_r1
+Executable:   ~/gromacs-hip/bin/gmx
+Data prefix:  ~/gromacs-hip
+Working dir:  ~/gromacs-bench/siguientes_9070_20261204_2139/rocgdb_r1
 Command line:
-  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update cpu -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+  gmx mdrun -s ~/gromacs-bench/tprs/water_pme_0003.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded auto -update cpu -nsteps -1 -maxh 0.0125 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
 
 [New Thread 0x7fffe63ff6c0 (LWP 18077)]
 [New Thread 0x7fffdffff6c0 (LWP 18078)]
 [New Thread 0x7fffe58ff6c0 (LWP 18079)]
 [Thread 0x7fffe58ff6c0 (LWP 18079) exited]
-Reading file /home/bryan/Documents/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
+Reading file ~/gromacs-bench/tprs/water_pme_0003.tpr, VERSION 2026.4-2026_HIP_ENABLEMENT-dev (single precision)
 Overriding nsteps with value passed on the command line: -1 steps
 Changing nstlist from 10 to 100, rlist from 1 to 1.173
 
@@ -59,7 +59,7 @@ GROMACS reminds you: "Some People Say Not to Worry About the Air" (The Talking H
 [Thread 0x7ffdcedfe740 (LWP 18080) exited]
 [Inferior 1 (process 18074) exited normally]
   Num  Description       Connection           Executable        
-* 1    <null>                                 /home/bryan/gromacs-hip/bin/gmx 
+* 1    <null>                                 ~/gromacs-hip/bin/gmx 
 No agents are currently active.
 No threads.
 No stack.

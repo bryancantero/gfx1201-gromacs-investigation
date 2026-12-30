@@ -46,4 +46,4 @@ OpenCL gfx1101 | driver 3686.0 (HSA1.1,LC) | HWQ=2 | modo lat | tag hwq2
   3   1024      14.02      -1.96       3.92
   4   1024      15.69       3.56       4.04
   8   1024      18.21       3.92       4.16
-[1;36m[13:23:45][0m Listo: /home/bryan/Documents/gromacs-bench/small-kernels/ocl_gfx1101_20261204_1323
+[1;36m[13:23:45][0m Listo: ~/gromacs-bench/small-kernels/ocl_gfx1101_20261204_1323

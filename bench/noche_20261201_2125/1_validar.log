@@ -32,4 +32,4 @@
      Temperature                 299.897         --          0          0  (K)
      Pressure                   -82.9683         --          0          0  (bar)
 (Las dos derivas deberían ser del mismo orden; Potential/Temperature promedio parecidos dentro del error.)
-Todo guardado en /home/bryan/Documents/AMD GPUs/gromacs-bench/fixedpoint-patch/validacion_20261201_2125
+Todo guardado en ~/gromacs-bench/fixedpoint-patch/validacion_20261201_2125

@@ -45,12 +45,12 @@ of the License, or (at your option) any later version.
                            Berk Hess and Erik Lindahl
 
 GROMACS:      gmx mdrun, version 2026.4-2026_HIP_ENABLEMENT-dev
-Executable:   /home/bryan/gromacs-hip-cas/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip-cas
-Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/despues_20261202_1231/2_pep_cas_r2
+Executable:   ~/gromacs-hip-cas/bin/gmx
+Data prefix:  ~/gromacs-hip-cas
+Working dir:  ~/gromacs-bench/despues_20261202_1231/2_pep_cas_r2
 Process ID:   3505874
 Command line:
-  gmx mdrun -s '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/benchPEP-h.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded cpu -update cpu -notunepme -nsteps -1 -maxh 0.050000 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+  gmx mdrun -s '~/gromacs-bench/tprs/benchPEP-h.tpr' -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded cpu -update cpu -notunepme -nsteps -1 -maxh 0.050000 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
 
 GROMACS version:     2026.4-2026_HIP_ENABLEMENT-dev
 Precision:           mixed
@@ -86,7 +86,7 @@ HIP driver/runtime:  7.17.26434
 
 
 Running on 1 node with total 8 cores, 16 processing units, 1 compatible GPU
-Hardware detected on host bryan-B550M-K:
+Hardware detected on host bench-host:
   CPU info:
     Vendor: AMD
     Brand:  AMD Ryzen 7 5700X 8-Core Processor             

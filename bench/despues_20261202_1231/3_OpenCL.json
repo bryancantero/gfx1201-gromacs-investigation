@@ -90,7 +90,7 @@
         }
     ],
     "system": {
-        "hostname": "bryan-B550M-K",
+        "hostname": "bench-host",
         "timestamp": "2026-12-02T18:05:19.746670+00:00",
         "openmm_version": "8.7.0.dev-Unknown",
         "cpuinfo": "AMD Ryzen 7 5700X 8-Core Processor",

@@ -23,10 +23,10 @@ sudo journalctl -k -f -o short-precise > "$OUT/kernel.log" 2>&1 & JPID=$!
       echo "[devcoredump guardado]" >> "$OUT/eventos.txt"; sleep 30
     fi; sleep 1
   done ) & DPID=$!
-# telemetría (temperaturas, para descartar lo térmico)
+# telemetría (potencia)
 HW=$(ls -d $CARD/hwmon/hwmon* | head -1)
-( echo "t,borde,union,mem,fan,W"; while :; do
-    echo "$(date +%T),$(( $(cat $HW/temp1_input)/1000 )),$(( $(cat $HW/temp2_input)/1000 )),$(( $(cat $HW/temp3_input)/1000 )),$(cat $HW/fan1_input),$(( $(cat $HW/power1_average)/1000000 ))"
+( echo "t,W"; while :; do
+    echo "$(date +%T),$(( $(cat $HW/power1_average)/1000000 ))"
     sleep 1; done ) > "$OUT/tele.csv" & TPID=$!
 trap 'kill $JPID $DPID $TPID 2>/dev/null; sudo pkill -f "journalctl -k -f" 2>/dev/null' EXIT
 

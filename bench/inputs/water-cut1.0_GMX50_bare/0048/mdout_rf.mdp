@@ -1,17 +1,17 @@
 ;
 ;	File 'mdout_rf.mdp' was generated
-;	By user: bryan (1000)
-;	On host: bryan-B550M-K
+;	By user: user
+;	On host: bench-host
 ;	At date: Sat Nov 28 17:02:19 2026
 ;
 ;	Created by:
 ;	         :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 ;	
-;	Executable:   /home/bryan/gromacs-hip/bin/gmx
-;	Data prefix:  /home/bryan/gromacs-hip
-;	Working dir:  /home/bryan/Documents/AMD GPUs/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0048
+;	Executable:   ~/gromacs-hip/bin/gmx
+;	Data prefix:  ~/gromacs-hip
+;	Working dir:  ~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0048
 ;	Command line:
-;	  gmx grompp -f rf.mdp -c conf.gro -p topol.top -o '/home/bryan/Documents/AMD GPUs/gromacs-bench/tprs/water_rf_0048.tpr' -po mdout_rf.mdp -maxwarn 2
+;	  gmx grompp -f rf.mdp -c conf.gro -p topol.top -o '~/gromacs-bench/tprs/water_rf_0048.tpr' -po mdout_rf.mdp -maxwarn 2
 
 ; VARIOUS PREPROCESSING OPTIONS
 ; Preprocessor information: use cpp syntax.

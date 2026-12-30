@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reaplica (después de cada reinicio) la protección térmica de la 9070 XT:
+# Reaplica (después de cada reinicio) los ajustes de ventilador y potencia de la 9070 XT:
 #   - sin modo 0 RPM
 #   - curva de ventilador por HOTSPOT (unión)
 #   - límite de potencia (por defecto 250 W; POWER_W=330 bash ventilador.sh para volver al de fábrica)
@@ -28,5 +28,3 @@ P=${POWER_W:-250}
 echo $(( P * 1000000 )) | sudo tee "$HW/power1_cap" >/dev/null
 sleep 3
 echo "== zero RPM: $(sed -n 2p "$D/fan_zero_rpm_enable")   límite: $(( $(cat "$HW/power1_cap") / 1000000 )) W"
-sed -n '2,6p' "$D/fan_curve"
-echo "== ahora: ventilador $(cat "$HW/fan1_input") RPM | borde $(( $(cat "$HW/temp1_input") / 1000 )) °C | unión $(( $(cat "$HW/temp2_input") / 1000 )) °C | memoria $(( $(cat "$HW/temp3_input") / 1000 )) °C"

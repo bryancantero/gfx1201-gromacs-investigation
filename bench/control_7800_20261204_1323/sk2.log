@@ -245,5 +245,5 @@ keep   bloq  iters    n    dur_us  hueco_med  hueco_p10  hueco_p90
    1    128   6144  300    119.08      53.56       6.48      54.52
    1    128   8192  300    159.21      53.71       6.52      54.60
    1    128  16384  300    318.40      53.33      30.87      54.47
-[1;36m[13:36:07][0m Listo: /home/bryan/Documents/gromacs-bench/small-kernels/sk2_7800XT_20261204_1323
+[1;36m[13:36:07][0m Listo: ~/gromacs-bench/small-kernels/sk2_7800XT_20261204_1323
 [1;36m[13:36:07][0m energía restaurada (auto, perfil 0)

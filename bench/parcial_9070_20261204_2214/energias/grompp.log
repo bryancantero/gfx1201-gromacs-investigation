@@ -1,13 +1,13 @@
           :-) GROMACS - gmx grompp, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip
-Working dir:  /home/bryan/Downloads/gromacs-4947-cas-pme/build
+Executable:   ~/gromacs-hip/bin/gmx
+Data prefix:  ~/gromacs-hip
+Working dir:  ~/Downloads/gromacs-4947-cas-pme/build
 Command line:
-  gmx grompp -f /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/md.mdp -c /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro -p /home/bryan/Documents/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/topol.top -o /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/e.tpr -po /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/mdout.mdp -maxwarn 2
+  gmx grompp -f ~/gromacs-bench/parcial_9070_20261204_2214/energias/md.mdp -c ~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/conf.gro -p ~/gromacs-bench/inputs/water-cut1.0_GMX50_bare/0003/topol.top -o ~/gromacs-bench/parcial_9070_20261204_2214/energias/e.tpr -po ~/gromacs-bench/parcial_9070_20261204_2214/energias/mdout.mdp -maxwarn 2
 
 
-ERROR 1 [file /home/bryan/Documents/gromacs-bench/parcial_9070_20261204_2214/energias/md.mdp, line 28]:
+ERROR 1 [file ~/gromacs-bench/parcial_9070_20261204_2214/energias/md.mdp, line 28]:
   Parameter "nstcalcenergy" doubly defined
 
 

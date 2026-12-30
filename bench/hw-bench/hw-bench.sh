@@ -142,7 +142,7 @@ done
 
 # ---------------------------------------------------------------- telemetría y relojes
 tele_start() {  # $1 = archivo csv
-  ( echo "t_s,sclk_mhz,mclk_mhz,power_w,busy_pct,edge_c"
+  ( echo "t_s,sclk_mhz,mclk_mhz,power_w,busy_pct"
     t0=$(date +%s.%N)
     while :; do
       t=$(awk -v a="$(date +%s.%N)" -v b="$t0" 'BEGIN{printf "%.1f", a-b}')
@@ -150,8 +150,7 @@ tele_start() {  # $1 = archivo csv
       m=$(( $(cat "$HWMON/freq2_input" 2>/dev/null || echo 0) / 1000000 ))
       p=$(( $(cat "$HWMON/power1_average" 2>/dev/null || cat "$HWMON/power1_input" 2>/dev/null || echo 0) / 1000000 ))
       u=$(cat "$CARD/gpu_busy_percent" 2>/dev/null || echo 0)
-      e=$(( $(cat "$HWMON/temp1_input" 2>/dev/null || echo 0) / 1000 ))
-      echo "$t,$s,$m,$p,$u,$e"; sleep 0.5
+      echo "$t,$s,$m,$p,$u"; sleep 0.5
     done ) > "$1" & TELE_PID=$!
   AGT_PID=""
   if [[ -n $AGT ]]; then "$AGT" -J -s 250 > "${1%.tele.csv}.amdgpu_top.jsonl" 2>/dev/null & AGT_PID=$!; fi

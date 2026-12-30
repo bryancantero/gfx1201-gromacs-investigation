@@ -31,7 +31,7 @@
    >>> nstcalcenergy=1: fallas 0 de 6
 
 [1;36m[23:27:31] === 2) Código de máquina gfx1201 de los kernels NB (stock vs cas-nbi) ===[0m
-   stock: 8 objetos NB en /home/bryan/Downloads/gromacs-4947-hip-feature-enablement/build
+   stock: 8 objetos NB en ~/Downloads/gromacs-4947-hip-feature-enablement/build
       nbnxm_hip_kernel_body_f_noprune.cpp.s                        add_f32=8512 cmpswap=0    bpermute=10752
       nbnxm_hip_kernel_body_f_prune.cpp.s                          add_f32=8512 cmpswap=0    bpermute=10752
       nbnxm_hip_kernel_body_fv_noprune.cpp.s                       add_f32=8960 cmpswap=0    bpermute=11200
@@ -40,7 +40,7 @@
       nbnxm_hip_kernel_pruneonly.cpp.s                             add_f32=0    cmpswap=0    bpermute=0   
       nbnxm_hip_kernel_sci_sort.cpp.s                              add_f32=0    cmpswap=0    bpermute=0   
       nbnxm_hip_kernel_sum.cpp.s                                   add_f32=10   cmpswap=0    bpermute=40  
-   nbi: 8 objetos NB en /home/bryan/Downloads/gromacs-4947-cas-nbi/build
+   nbi: 8 objetos NB en ~/Downloads/gromacs-4947-cas-nbi/build
       nbnxm_hip_kernel_body_f_noprune.cpp.s                        add_f32=3136 cmpswap=5376 bpermute=10752
       nbnxm_hip_kernel_body_f_prune.cpp.s                          add_f32=3136 cmpswap=5376 bpermute=10752
       nbnxm_hip_kernel_body_fv_noprune.cpp.s                       add_f32=3584 cmpswap=5376 bpermute=11200
@@ -49,6 +49,6 @@
       nbnxm_hip_kernel_pruneonly.cpp.s                             add_f32=0    cmpswap=0    bpermute=0   
       nbnxm_hip_kernel_sci_sort.cpp.s                              add_f32=0    cmpswap=0    bpermute=0   
       nbnxm_hip_kernel_sum.cpp.s                                   add_f32=10   cmpswap=0    bpermute=40  
-   Archivos .s en /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/isa/ (los reviso yo)
+   Archivos .s en ~/gromacs-bench/isa_control_9070_20261204_2319/isa/ (los reviso yo)
 
-[1;36m[23:33:03] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/isa_control_9070_20261204_2319/resumen.txt ===[0m
+[1;36m[23:33:03] === Listo. Resumen en ~/gromacs-bench/isa_control_9070_20261204_2319/resumen.txt ===[0m

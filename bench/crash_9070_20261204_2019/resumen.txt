@@ -60,4 +60,4 @@
    minimizado_upd_cpu r8: rc=0 320.469 ns/día 
    >>> minimizado_upd_cpu: fallas 5 de 8
 
-[1;36m[20:42:51] === Listo. Resumen en /home/bryan/Documents/gromacs-bench/crash_9070_20261204_2019/resumen.txt ===[0m
+[1;36m[20:42:51] === Listo. Resumen en ~/gromacs-bench/crash_9070_20261204_2019/resumen.txt ===[0m

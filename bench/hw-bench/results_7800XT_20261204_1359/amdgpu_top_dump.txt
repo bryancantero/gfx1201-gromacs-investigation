@@ -49,15 +49,10 @@ VRAM              : usage   620 MiB, total 16368 MiB (usable 16176 MiB)
 CPU-Visible VRAM  : usage   620 MiB, total 16368 MiB (usable 16176 MiB)
 GTT               : usage    45 MiB, total 15491 MiB (usable 15476 MiB)
 
-Edge Temp.      :  54 C (Current), 100 C (Critical), 105 C (Emergency)
-Junction Temp.  :  59 C (Current), 110 C (Critical), 115 C (Emergency)
-Memory Temp.    :  56 C (Current), 108 C (Critical), 113 C (Emergency)
 
 Power (Average)     :  10 W
 Power Cap.          : 212 W (190-280 W)
 Power Cap. (Default): 212 W
-Fan RPM (Max)       : 3300 RPM
-Fan RPM (Current)   : 614 RPM
 PCIe Link Speed (DPM, Min-Max): Gen1x1  - Gen4x16
 PCIe Link Speed (GPU, Max)    : Gen4x16
 PCIe Link Speed (System, Max) : Gen4x16

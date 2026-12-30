@@ -48,4 +48,4 @@ kernarg 32 B, group 0 B, private 0 B
   3      15.62      22.16      22.60
   4      11.78      -0.40      22.48
   8       8.65       3.48      21.08
-[1;36m[20:12:26][0m Listo: /home/bryan/Documents/gromacs-bench/small-kernels/hsa_gfx1201_20261204_2012
+[1;36m[20:12:26][0m Listo: ~/gromacs-bench/small-kernels/hsa_gfx1201_20261204_2012

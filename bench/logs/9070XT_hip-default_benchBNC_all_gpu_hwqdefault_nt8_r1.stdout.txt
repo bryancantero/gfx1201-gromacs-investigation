@@ -1,12 +1,12 @@
           :-) GROMACS - gmx mdrun, 2026.4-2026_HIP_ENABLEMENT-dev (-:
 
-Executable:   /home/bryan/gromacs-hip/bin/gmx
-Data prefix:  /home/bryan/gromacs-hip
-Working dir:  /home/bryan/Documents/gromacs-bench/runs/9070XT_hip-default_benchBNC_all_gpu_hwqdefault_nt8_r1
+Executable:   ~/gromacs-hip/bin/gmx
+Data prefix:  ~/gromacs-hip
+Working dir:  ~/gromacs-bench/runs/9070XT_hip-default_benchBNC_all_gpu_hwqdefault_nt8_r1
 Command line:
-  gmx mdrun -s /home/bryan/Documents/gromacs-bench/tprs/benchBNC.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded gpu -update gpu -nsteps -1 -maxh 0.012500 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
+  gmx mdrun -s ~/gromacs-bench/tprs/benchBNC.tpr -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -bonded gpu -update gpu -nsteps -1 -maxh 0.012500 -resethway -noconfout -cpt -1 -g md.log -e ener.edr
 
-Reading file /home/bryan/Documents/gromacs-bench/tprs/benchBNC.tpr, VERSION 2016.6-dev-20180216-a4def62-unknown (single precision)
+Reading file ~/gromacs-bench/tprs/benchBNC.tpr, VERSION 2016.6-dev-20180216-a4def62-unknown (single precision)
 Note: file tpx version 110, software tpx version 138
 Overriding nsteps with value passed on the command line: -1 steps
 Changing nstlist from 10 to 100, rlist from 1.2 to 1.346
