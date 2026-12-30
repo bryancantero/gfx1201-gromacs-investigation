@@ -7,12 +7,18 @@ This repo has the scripts, raw results, patches and reproducers behind the repor
 
 ## Findings in short
 
+> **Correction, 30 Dec 2026.** Earlier versions said that one `s_wait_storecnt 0x0` after the three i-force
+> atomics removes the crash (0/16). It does not: in later tests with a reduced GROMACS reproducer, 20/78 runs
+> still failed with that wait. With a wait after **every** i-force atomic, 0/55 failed, and with a CAS loop 0/70.
+> The failure also does not need a second compute queue: any work running at the same time as the kernel (a copy or
+> another kernel) can trigger it, even with `GPU_MAX_HW_QUEUES=1`. Data: [ROCm/TheRock#10537](https://github.com/ROCm/TheRock/issues/10537).
+
 | # | Finding | Where it sits | Workaround |
 |---|---|---|---|
 | 1 | `atomicAdd(float)` on global memory always compiles to `global_atomic_add_f32` on gfx1201 and is ~11× slower than on gfx1101; PME spread is 54 % of the step | hardware / compiler | int32 fixed-point PME spread (gfx12 only): 1.5–1.95× over CAS, up to 1.34× faster than the 7800 XT |
 | A | +11–15 µs per kernel with 3 or more hardware queues (gfx1201 only; HIP, OpenCL and raw HSA alike) | CP / MES firmware | `GPU_MAX_HW_QUEUES=2` |
 | B | ~73–95 µs gap after kernels longer than ~16 µs on a queue with barrier packets (gfx1101: ~55 µs, only after ~87 µs kernels) | CP / MES firmware | none |
-| Crash | Wrong forces from the 3 i-force `atomicAdd` in `reduceForceIAtomics` (nbnxm) when kernels overlap → SETTLE failures, segfaults, PME memory faults. 7/8–8/8 runs vs 0/1512 on gfx1101 | gfx1201 atomics under concurrency | `s_wait_storecnt 0x0` after those 3 atomics: 0/16 |
+| Crash | Wrong forces from the 3 i-force `atomicAdd` in `reduceForceIAtomics` (nbnxm) when other work (a copy or another kernel) runs at the same time, even with a single compute queue → SETTLE failures, segfaults, PME memory faults. 7/8–8/8 runs vs 0/1512 on gfx1101 | gfx1201 atomics under concurrency | In a reduced reproducer: CAS loop 0/70, `s_wait_storecnt 0x0` after each atomic 0/55. One wait after all three is not enough (20/78 failed) |
 | T | GPU hotspot reaches 108–112 °C under compute loads at stock settings (97 °C in FurMark); the fan follows the edge sensor. See [THERMAL.md](THERMAL.md) | card cooling / fan control | hotspot-based fan curve + 250 W cap: 88 °C |
 
 OpenMM 8.7, which already accumulates PME in fixed point and uses few streams, runs 1.26–1.49× faster
@@ -46,7 +52,7 @@ File and folder names are in Spanish; result folders are named `<test>_<gpu>_<YY
 | `results/` | `gromacs_runs.csv` (every run), `summary_gromacs.{md,csv}`, per-build metadata |
 | `cas-patch/`, `fixedpoint-patch/` | CAS and int32 fixed-point patches, build and validation scripts |
 | `atomic-bench/` | PME-spread atomics microbenchmark (native / CAS / int32 / int64) |
-| `atomic-race/` | Synthetic kernels that try to reproduce the crash (they do **not**) |
+| `atomic-race/` | First synthetic kernels that try to reproduce the crash (they do **not**; the later standalone program in ROCm/TheRock#10537 does) |
 | `launch-bench/`, `small-kernels/` | Launch-overhead tests: `sk`, `sk2` (HIP), `ocl_sk` (OpenCL), `hsa_sk.c` (raw HSA, hand-written AQL packets) for findings A and B |
 | `correlacion.sh`, `correlacion_analisis.py`, `prof/`, `rocprof_pme.sh` | rocprofv3 traces: GPU idle time vs dispatch |
 | `hw-bench/` | clpeak, BabelStream, mixbench, clamchowder; thermals and clocks |
