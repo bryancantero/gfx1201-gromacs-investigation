@@ -3,7 +3,7 @@
 Out of the box, GROMACS (HIP) runs PME systems 2–3× slower on an RX 9070 XT (RDNA 4) than on an
 RX 7800 XT (RDNA 3) in the same PC, and the stock build crashes intermittently on the 9070 XT.
 This repo has the scripts, raw results, patches and reproducers behind the reports linked below.
-**Full write-up with all tables: [REPORT.md](REPORT.md).**
+**Full write-up with all tables: [REPORT.md](REPORT.md).** Articles in English and Spanish: [bryancantero.github.io](https://bryancantero.github.io).
 
 ## Findings in short
 
@@ -27,6 +27,13 @@ This repo has the scripts, raw results, patches and reproducers behind the repor
 OpenMM 8.7, which already accumulates PME in fixed point and uses few streams, runs 1.26–1.49× faster
 on the 9070 XT than on the 7800 XT.
 
+## Articles with a DOI
+
+Each record on Zenodo has the PDF in English and in Spanish.
+
+- The RX 9070 XT sometimes adds the wrong value (crash): [10.5281/zenodo.25811268](https://doi.org/10.5281/zenodo.25811268), [web version](https://bryancantero.github.io/#atomicas)
+- Adding with integers speeds up GROMACS on RDNA 4 (fixed-point PME spread): [10.5281/zenodo.25811629](https://doi.org/10.5281/zenodo.25811629), [web version](https://bryancantero.github.io/#pme)
+
 ## Reports
 
 - GROMACS issue (crash): https://gitlab.com/gromacs/gromacs/-/issues/5853
@@ -35,7 +42,7 @@ on the 9070 XT than on the 7800 XT.
 - ROCm/TheRock follow-ups: https://github.com/ROCm/TheRock/issues/9483 (float atomics), https://github.com/ROCm/TheRock/issues/9297 (queues)
 - HIP runtime, default GPU_MAX_HW_QUEUES on gfx12: https://github.com/ROCm/rocm-systems/issues/17696
 - drm/amd (MEC pipe layout, one-off MES hang): https://gitlab.freedesktop.org/drm/amd/-/issues/6267
-- GROMACS merge request (fixed-point PME spread, draft): https://gitlab.com/gromacs/gromacs/-/merge_requests/6598
+- GROMACS merge request (fixed-point PME spread, open): https://gitlab.com/gromacs/gromacs/-/merge_requests/6598
 - GROMACS forum thread: https://gromacs.bioexcel.eu/t/problems-installing-gromacs-2025-2-on-amd-9070xt-gpu-with-hip/12165
 
 ## Setup
@@ -79,4 +86,5 @@ File and folder names are in Spanish; result folders are named `<test>_<gpu>_<YY
 
 ## Citing
 
-See [CITATION.cff](CITATION.cff), or use "Cite this repository" on GitHub.
+To cite the scripts or data, see [CITATION.cff](CITATION.cff) or use "Cite this repository" on GitHub. To cite an
+article, use its DOI above.
